@@ -2,6 +2,128 @@
  "note": "每日马股速报。每天由排程任务根据公开新闻整理，摘要为 12Invest 自行撰写，每条附来源。",
  "days": [
   {
+   "date": "2026-11-30",
+   "title": "马股上周五涨18.26点收1,589.24点；分析员看本周1,570至1,600点，今日留意中国PMI",
+   "market": {
+    "index": "FBM KLCI",
+    "date": "2026-11-27",
+    "close": "1,589.24",
+    "change": "+18.26（+1.16%）",
+    "breadth": "涨 727 / 跌 363 / 平 474",
+    "turnover": "31.7亿股，RM2.64 billion",
+    "note": "综指上周五跟随区域股市走高，终场涨18.26点至1,589.24点，工业产品与服务及公用事业领域部分重量股获买盘；全周累涨32.73点，结束两周跌势。",
+    "source": {
+     "name": "Focus Malaysia（Bernama）",
+     "url": "https://focusmalaysia.my/bursa-malaysia-ends-higher-ci-up-1-16-in-sync-with-regional-gains/"
+    }
+   },
+   "items": [
+    {
+     "tag": "环球",
+     "title": "美股上周五续涨，标普500指数全周大涨5.6%",
+     "text": "美股上周五（11月27日）全面走高，道指涨591.99点或1.2%至50,774.94点，标普500指数涨1.6%至7,297.49点，纳斯达克指数涨2.3%至24,129.50点，科技及AI股领涨。感恩节缩短的一周内，标普500累涨5.6%，为2025年4月以来最大周涨幅；布伦特原油跌1.4%至每桶90.42美元，美国10年期公债收益率升至4.94%。",
+     "tickers": [],
+     "source": {
+      "name": "Associated Press（Yahoo Finance）",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-184551517.html"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "分析员：马股本周料在1,570至1,600点徘徊，留意年底粉饰橱窗",
+     "text": "乐天证券（Rakuten Trade）预计富时综指本周在1,570至1,600点区间波动，对后市保持审慎乐观但选择性布局，认为年底粉饰橱窗或带来动力，看好银行、消费及AI风险较低的内需股。综指上周累涨32.73点，全周成交154.5亿股、值 RM14.19 billion。",
+     "tickers": [],
+     "source": {
+      "name": "Malay Mail（Bernama）",
+      "url": "https://www.malaymail.com/news/money/2026/11/28/bursa-malaysia-braces-for-data-heavy-week-eyes-year-end-buying/245093"
+     }
+    },
+    {
+     "tag": "环球",
+     "title": "今日焦点：中国11月制造业PMI，周五美国非农数据",
+     "text": "中国今日（11月30日）公布11月制造业采购经理人指数（PMI）；美国11月就业数据则于周五（12月4日）大马时间晚上9时30分出炉，料左右本周区域市场情绪。",
+     "tickers": [],
+     "source": {
+      "name": "Malay Mail（Bernama）",
+      "url": "https://www.malaymail.com/news/money/2026/11/28/bursa-malaysia-braces-for-data-heavy-week-eyes-year-end-buying/245093"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "槟城科技集团押注医疗科技及机器人，明年起向卫生部供货",
+     "text": "槟城科技集团（Pentamaster）医疗器材业务占总营收40%，惟医疗保健领域最新一季录得 RM6.4 million 税前亏损，主席预计明年转亏为盈；医疗器材厂使用率约60%，目标明年底满载，并已获卫生部资格认证，料明年开始供货。集团亦已投入逾 RM50 million 研发先进封装测试设备，并开始研发人形机器人生产设备。AmInvestment Bank 指其订单按季减5%至 RM520 million。",
+     "tickers": [
+      "PENTA"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/30/pentamaster-bets-on-medtech-robotics"
+     }
+    },
+    {
+     "tag": "IPO",
+     "title": "Emits 明日登陆 ACE 市场，SCA Solutions 今日抽签",
+     "text": "Emits 公众部分获6.43倍超额认购，明日（12月1日）以每股16仙在 ACE 市场挂牌；SCA Solutions（每股28仙）今日（11月30日）抽签，订于12月9日上市。EMPG（28仙）及 KK Mart（最高55仙）的公开申购均于12月2日截止。",
+     "tickers": [
+      "EMITS",
+      "SCA",
+      "EMPG",
+      "KKMART"
+     ],
+     "source": {
+      "name": "Dagang News",
+      "url": "https://www.dagangnews.com/article/terkini/saham-impact-capital-dibuka-32-sen-premium-4545-pada-penampilan-sulung-di-pasaran-ace-78133"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "原棕油期货上周微涨，分析员看法分歧",
+     "text": "大马衍生产品交易所12月原棕油期货上周累涨 RM28 至每公吨 RM4,068，主要因技术性调整；但能源价格走软、10月底库存创下362万公吨新高及出口疲弱限制涨幅。有交易员预料本周在 RM3,800 至 RM3,900 之间交易，另一分析员则看 RM4,100 至 RM4,400。",
+     "tickers": [],
+     "source": {
+      "name": "Bernama",
+      "url": "https://www.bernama.com/en/market/news.php?id=2640666"
+     }
+    }
+   ],
+   "en": {
+    "title": "KLCI rose 18.26 points to 1,589.24 last Friday; analysts see 1,570–1,600 this week, China PMI due today",
+    "note": "The KLCI tracked regional gains last Friday, closing up 18.26 points at 1,589.24, with buying in some industrial products and services and utilities heavyweights. It gained 32.73 points for the week, ending a two-week losing streak.",
+    "items": [
+     {
+      "tagEn": "Global",
+      "title": "Wall Street extends gains on Friday; S&P 500 up 5.6% for the week",
+      "text": "US stocks rose broadly on Friday (Nov 27). The Dow gained 591.99 points or 1.2% to 50,774.94, the S&P 500 rose 1.6% to 7,297.49 and the Nasdaq added 2.3% to 24,129.50, led by tech and AI stocks. In the Thanksgiving-shortened week the S&P 500 climbed 5.6%, its biggest weekly gain since April 2025. Brent crude fell 1.4% to US$90.42 a barrel and the 10-year Treasury yield rose to 4.94%."
+     },
+     {
+      "tagEn": "Market",
+      "title": "Analysts see KLCI at 1,570–1,600 this week, with year-end window dressing in focus",
+      "text": "Rakuten Trade expects the FBM KLCI to trade between 1,570 and 1,600 this week. It stays cautiously optimistic but selective, sees year-end window dressing as a possible boost and prefers banking, consumer and domestic stocks with limited AI exposure. The index rose 32.73 points last week on turnover of 15.45 billion shares worth RM14.19 billion."
+     },
+     {
+      "tagEn": "Global",
+      "title": "In focus: China's November manufacturing PMI today, US jobs data on Friday",
+      "text": "China releases its November manufacturing purchasing managers' index today (Nov 30), while US November employment data is due on Friday (Dec 4) at 9.30pm Malaysian time, likely to steer regional sentiment this week."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Pentamaster bets on medtech and robotics, to start supplying Health Ministry next year",
+      "text": "Medical devices make up 40% of Pentamaster's revenue, but its healthcare segment posted a RM6.4 million pre-tax loss in the latest quarter; the chairman expects a turnaround next year. The medical device plant runs at about 60% utilisation, targeting full use by end-2027, and the group has been qualified by the Health Ministry with supply expected next year. It has invested over RM50 million in advanced packaging test equipment and begun R&D on humanoid robot manufacturing equipment. AmInvestment Bank says its order book fell 5% quarter-on-quarter to RM520 million."
+     },
+     {
+      "tagEn": "IPO",
+      "title": "Emits debuts on ACE Market tomorrow; SCA Solutions balloting today",
+      "text": "Emits, whose public portion was oversubscribed 6.43 times, lists on the ACE Market tomorrow (Dec 1) at 16 sen a share. SCA Solutions (28 sen) holds its balloting today (Nov 30) ahead of its Dec 9 listing. Public applications for EMPG (28 sen) and KK Mart (up to 55 sen) both close on Dec 2."
+     },
+     {
+      "tagEn": "Market",
+      "title": "CPO futures edge up last week as analysts split on outlook",
+      "text": "The December crude palm oil futures contract rose RM28 last week to RM4,068 per tonne, mainly on a technical correction, while weaker energy prices, record end-October stocks of 3.62 million tonnes and sluggish exports capped gains. One trader expects RM3,800–RM3,900 this week; another sees RM4,100–RM4,400."
+     }
+    ]
+   }
+  },
+  {
    "kind": "weekly",
    "date": "2026-11-28",
    "title": "马股本周涨32.73点收1,589.24点，结束两周跌势；业绩季高峰，国油化学、云顶表现受压",
