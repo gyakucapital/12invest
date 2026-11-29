@@ -104,17 +104,48 @@ function newsCaption(d){
   return `${head}${mk}\n\n${lines.join("\n")}${link}${ref}${tags}`;
 }
 // Poll wording. A post (or news edition) can set its own: "poll": {"question": "...", "options": ["...", "..."]}, or "poll": false to skip.
-function postPoll(p){
-  if (p.poll && p.poll.question) return p.poll;
+// Same company within 3 days: never ask the same thing again. If another post on this ticker got a poll in the last
+// 3 days, any question already asked (hand-written or generated) is swapped for the next unused angle from the bank.
+// a question's "angle", so a reworded repeat (认购 vs 申购, same company) still counts as the same question
+const ANGLES = [["apply", /(认购|申购|申请).*吗/], ["size", /多少股/], ["factor", /看重|最在意|关键/], ["plan", /抽中.*(打算|怎么)/], ["ballot", /抽中了吗/],
+  ["debut", /首日/], ["buyafter", /上市后.*买/], ["action", /怎么做|会怎么/], ["valuation", /估值/], ["view", /看法|怎么看/]];
+const normQ = q => { const t = String(q || ""); const m = ANGLES.find(([, re]) => re.test(t)); return m ? m[0] : t.replace(/[^\p{L}\p{N}]/gu, "").toLowerCase(); };
+function pollBank(p, name){
   const ipo = (IPOS || []).find(i => i.ticker === p.ticker);
-  const name = (ipo && ipo.name) || p.ticker || String(p.title).replace(/^【.*?】\s*/, "").slice(0, 30);
   const isIpo = ipo || /IPO/i.test(String(p.category || "") + (p.tags || []).join(" "));
   if (isIpo && !(ipo && ipo.listing && todayMY >= ipo.listing)){
     const closed = ipo && ipo.close && todayMY > ipo.close;
-    if (!closed) return { question: `📊 投票：你会申购 ${name} 吗？`, options: ["会，已申购或准备申购 ✅", "观望，上市后再看 👀", "不会，这只没兴趣 🙅"] };
-    return { question: `📊 投票：你觉得 ${name} 上市首日会？`, options: ["上涨 📈", "持平 ➖", "下跌 📉"] };
+    if (!closed) return [
+      { question: `📊 投票：你会申购 ${name} 吗？`, options: ["会，已申购或准备申购 ✅", "观望，上市后再看 👀", "不会，这只没兴趣 🙅"] },
+      { question: `📊 投票：${name} 这次 IPO，你最看重哪一点？`, options: ["业务增长 📈", "估值 💰", "股息 🎁", "品牌和规模 🏷️"] },
+      { question: `📊 投票：如果抽中 ${name}，你打算怎么做？`, options: ["上市首日就卖 ⚡", "持有一段时间 ⏳", "长期持有收息 💰", "还没想好 🤔"] },
+      { question: `📊 投票：你觉得 ${name} 上市首日会？`, options: ["上涨 📈", "持平 ➖", "下跌 📉"] },
+      { question: `📊 投票：这次 ${name} IPO，你打算申购多少股？`, options: ["5,000 股以下 🪙", "5,000 至 20,000 股 💵", "20,000 股以上 💰", "不申购 🙅"] }];
+    return [
+      { question: `📊 投票：你觉得 ${name} 上市首日会？`, options: ["上涨 📈", "持平 ➖", "下跌 📉"] },
+      { question: `📊 投票：这次 ${name} 你抽中了吗？`, options: ["抽中了 🎉", "没抽中 😢", "没有申购 🙅"] },
+      { question: `📊 投票：${name} 上市后，你会在市场买入吗？`, options: ["会，开盘就买 🚀", "等回调再买 👀", "不会 🙅"] }];
   }
-  return { question: `📊 投票：看完这篇，你对 ${name} 的看法是？`, options: ["看好 📈", "中立 ➖", "不看好 📉"] };
+  return [
+    { question: `📊 投票：看完这篇，你对 ${name} 的看法是？`, options: ["看好 📈", "中立 ➖", "不看好 📉"] },
+    { question: `📊 投票：现在的 ${name}，你会怎么做？`, options: ["买入 🛒", "继续持有 🤝", "卖出 💸", "观望 👀"] },
+    { question: `📊 投票：你觉得 ${name} 现在的估值？`, options: ["偏低 💎", "合理 ⚖️", "偏高 🎈"] }];
+}
+function basePoll(p, name){
+  if (p.poll && p.poll.question) return p.poll;
+  return pollBank(p, name)[0];
+}
+function postPoll(p){
+  const ipo = (IPOS || []).find(i => i.ticker === p.ticker);
+  const name = (ipo && ipo.name) || p.ticker || String(p.title).replace(/^【.*?】\s*/, "").slice(0, 30);
+  const q = basePoll(p, name);
+  if (!p.ticker) return q;
+  const at = Date.parse(p.publishedAt || 0) || Date.now();
+  const used = new Set(posts.filter(o => o.id !== p.id && o.ticker === p.ticker && state.polls.includes(pollKey("post", o.id))
+      && Math.abs(at - (Date.parse(o.publishedAt || 0) || 0)) <= 3 * 864e5)
+    .map(o => normQ((state.pollQ && state.pollQ[pollKey("post", o.id)]) || basePoll(o, name).question)));
+  if (!used.size || !used.has(normQ(q.question))) return q;
+  return pollBank(p, name).find(b => !used.has(normQ(b.question))) || q;
 }
 function newsPoll(d){
   if (d.poll && d.poll.question) return d.poll;
@@ -133,6 +164,7 @@ async function sendPoll(q, key){
   if (!j.ok && (j.unsure || (j.error_code || r.status) >= 500)) markUnsure(`poll ${key}`, j); // may be posted: never resend
   else if (!j.ok) { console.error(`Telegram: poll failed for ${key}: ${j.description}`); process.exitCode = 1; return; }
   state.polls.push(key);
+  state.pollQ = state.pollQ || {}; state.pollQ[key] = body.question; // remembered so later posts on the same company ask something new
   fs.writeFileSync(stateFile, JSON.stringify(state, null, 1) + "\n");
   console.log(`Telegram: poll sent for ${key}`);
   await sleep(2000);
