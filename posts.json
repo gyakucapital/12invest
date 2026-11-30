@@ -2,6 +2,63 @@
  "updated": "2026-11-14T04:00:00.000Z",
  "posts": [
   {
+   "id": "2026-11-30-kkmart-interview",
+   "title": "【 专访 】从街角小店到 1,106 家门店 KK Mart 完整专访 2028 年冲刺 1,500 家",
+   "category": "IPO 新股",
+   "excerpt": "12Invest 的 KK Mart 完整专访上线，聊 24 小时生意怎么做、每月开 20 家店的扩张计划，以及上市后的下一步。IPO 每股 55 仙，12 月 2 日下午 5 点截止申购，12 月 15 日主板上市。",
+   "cover": "img/2026-11-30-kkmart-interview-li.jpg",
+   "ogImage": "img/2026-11-30-kkmart-interview-li.jpg",
+   "ticker": "KKMART",
+   "tags": [
+    "KKMART",
+    "KK Mart",
+    "专访",
+    "IPO",
+    "新股",
+    "主板",
+    "12INVEST"
+   ],
+   "publishedAt": "2026-11-30T10:30:00.000Z",
+   "updatedAt": "2026-11-30T10:30:00.000Z",
+   "telegram": "🎬 KK Mart 完整专访上线！\n\n从街角小店到全马 1,106 家门店，KK Mart 在主板上市前，和 12Invest 聊了 24 小时生意怎么做、每月开 20 家店的扩张计划，以及 2028 年冲刺 1,500 家门店的目标。\n\n▶️ 观看完整专访（约 31 分钟）：https://www.youtube.com/watch?v=V3mdctn2eZg\n\n📊 IPO 每股 55 仙｜2026 财年营业额 RM1.77b｜税后盈利 RM102.5m｜派息政策 40% 至 60%\n\n🗓 申购 12 月 2 日下午 5 点截止 · 12 月 15 日主板上市",
+   "poll": {
+    "question": "📊 投票：看完 KK Mart 专访，你最看重哪一点？",
+    "options": [
+     "开店扩张速度 🏪",
+     "估值比同行低 💰",
+     "24 小时生意模式 🌙",
+     "派息政策 🎁"
+    ]
+   },
+   "financials": {
+    "title": "KK Mart 营业额与税后盈利",
+    "theme": 5,
+    "unit": "RM m",
+    "periods": [
+     "FY23",
+     "FY24",
+     "FY25",
+     "FY26"
+    ],
+    "revenue": [
+     1254.9,
+     1454.9,
+     1567.2,
+     1770.0
+    ],
+    "revenueLabel": "营业额",
+    "profit": [
+     98.7,
+     101.6,
+     97.0,
+     102.5
+    ],
+    "profitLabel": "税后盈利",
+    "source": "KK Mart 招股书及媒体报道（FYE 6 月）"
+   },
+   "body": "半夜肚子饿，你第一个想到的是不是街角那家亮着红色招牌的 KK Super Mart？\n\n12Invest 的 **KK Mart 完整专访**已经上线，全长约 31 分钟。\n\n▶️ [点击观看 KK Mart 完整专访](https://www.youtube.com/watch?v=V3mdctn2eZg)\n\n这家公司从一家小店起步，发展成今天全马超过 1,106 家门店的迷你市场连锁，并将在 12 月 15 日登陆主板。\n\n在上市前，我们和 KK Mart 聊了几个散户最关心的问题。\n\n🏪 KK Mart 的 24 小时生意怎么做？为什么超过一半的销售，是在晚上 10 点到早上 10 点之间完成的？\n\n📈 三年多开出 460 家店之后，怎么做到在 2028 年 6 月前达到约 1,500 家门店？\n\n🗺️ 接下来要怎么进军登嘉楼、玻璃市、吉兰丹和沙巴这些新市场？\n\n🚚 这次 IPO 筹得的资金，为什么有超过四成用在物流中心？\n\n我们看数字最直接；KK Mart 在 2026 财年的营业额为 **RM1.77 billion**，税后盈利 **RM102.5 million**。\n\n{{financials}}\n\n📊 这次 IPO 的散户价格为每股 55 仙，一共发售 8.4 亿股，包括 2.1 亿股新股和 6.3 亿股旧股；公司的派息政策是把 40% 至 60% 的税后盈利派给股东。\n\n📅 散户申购在 **12 月 2 日下午 5 点**截止，12 月 4 日抽签，12 月 15 日主板上市（股票代号 5360）。\n\n想看招股书的完整分析，可以阅读我们较早前的 [KK Mart IPO 分析](https://12invest.com.my/p/2026-11-29-kkmart-ipo/)。\n\n**各位投资者们，看完专访，你会认购 KK Mart 这次的 IPO 吗？欢迎在下面留言让我们知道！**"
+  },
+  {
    "id": "2026-11-30-techbond-1q27",
    "title": "【 业绩速报 】Techbond 首季净利 RM6.61 million 创历史新高 按年大涨 37.7% 再派息 1 仙",
    "category": "业绩速报",
