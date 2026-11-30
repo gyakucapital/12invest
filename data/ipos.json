@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-30",
  "note": "Malaysian IPO calendar. Dates are Malaysia time from prospectus / company press releases / news. Keep every entry sourced.",
  "ipos": [
   {
@@ -514,7 +514,7 @@
     "Emits Berhad prospectus dated 6 November 2026",
     "https://www.klsescreener.com/v2/stocks/view/0486/emits-berhad"
    ],
-   "checked": "2026-11-28",
+   "checked": "2026-11-30",
    "code": "0486",
    "result": {
     "oversub": 6.43,
@@ -541,8 +541,14 @@
     "https://www.thestar.com.my/business/business-news/2026/11/18/sca-solutions-expects-to-raise-rm3192mil-from-ipo-for-business-expansion",
     "https://rates.my/ipo/sca-solutions"
    ],
-   "checked": "2026-11-28",
-   "code": "0487"
+   "checked": "2026-11-30",
+   "code": "0487",
+   "result": {
+    "oversub": 2.67,
+    "sources": [
+     "https://www.dagangnews.com/article/terkini/ipo-sca-solutions-terlebih-langgan-267-kali-menjelang-penyenaraian-di-pasaran-ace-78531"
+    ]
+   }
   },
   {
    "ticker": "KKMART",
@@ -560,7 +566,7 @@
     "https://ciscom.ai/ipos/kk-mart-retail",
     "https://www.businesstoday.com.my/2026/11/26/kk-mart-launches-ipo-at-rm0-55-sen-targets-dec-15-main-market-listing/"
    ],
-   "checked": "2026-11-28",
+   "checked": "2026-11-30",
    "code": "5360",
    "ballot": "2026-12-04"
   },
@@ -582,7 +588,7 @@
     "https://www.thestar.com.my/business/business-news/2026/10/01/empg-group-signs-underwriting-deal-for-ace-market-ipo",
     "https://www.moomoo.com/community/feed/empg-launches-prospectus-for-ace-market-ipo-to-raise-rm34-117665098039306"
    ],
-   "checked": "2026-11-28",
+   "checked": "2026-11-30",
    "ballot": "2026-12-04",
    "code": "0488"
   }
