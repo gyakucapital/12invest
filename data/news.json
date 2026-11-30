@@ -3,18 +3,18 @@
  "days": [
   {
    "date": "2026-11-30",
-   "title": "马股上周五涨18.26点收1,589.24点；分析员看本周1,570至1,600点，今日留意中国PMI",
+   "title": "马股今日涨20.16点收1,609.40点；分析员看本周1,570至1,600点，今日留意中国PMI",
    "market": {
     "index": "FBM KLCI",
-    "date": "2026-11-27",
-    "close": "1,589.24",
-    "change": "+18.26（+1.16%）",
-    "breadth": "涨 727 / 跌 363 / 平 474",
-    "turnover": "31.7亿股，RM2.64 billion",
-    "note": "综指上周五跟随区域股市走高，终场涨18.26点至1,589.24点，工业产品与服务及公用事业领域部分重量股获买盘；全周累涨32.73点，结束两周跌势。",
+    "date": "2026-11-30",
+    "close": "1,609.40",
+    "change": "+20.16（+1.27%）",
+    "breadth": "涨 756 / 跌 406 / 平 439",
+    "turnover": "36.2亿股，RM4.48 billion",
+    "note": "综指今日高开2.79点后一度回落至1,590.80点，尾盘买盘涌入银行及公用事业股，推动指数以全日最高点挂收，站上1,600点关口；成交额增至RM44.8亿。",
     "source": {
-     "name": "Focus Malaysia（Bernama）",
-     "url": "https://focusmalaysia.my/bursa-malaysia-ends-higher-ci-up-1-16-in-sync-with-regional-gains/"
+     "name": "Free Malaysia Today（Bernama）",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/11/30/bursa-ends-at-intraday-high-as-late-buying-lifts-banking-utility-stocks"
     }
    },
    "items": [
@@ -87,8 +87,8 @@
     }
    ],
    "en": {
-    "title": "KLCI rose 18.26 points to 1,589.24 last Friday; analysts see 1,570–1,600 this week, China PMI due today",
-    "note": "The KLCI tracked regional gains last Friday, closing up 18.26 points at 1,589.24, with buying in some industrial products and services and utilities heavyweights. It gained 32.73 points for the week, ending a two-week losing streak.",
+    "title": "KLCI rises 20.16 points to 1,609.40; analysts see 1,570–1,600 this week, China PMI due today",
+    "note": "The index opened 2.79 points higher and dipped to 1,590.80 mid-morning before late buying in banking and utility stocks lifted it to close at its intraday high, above 1,600; turnover rose to RM4.48 billion.",
     "items": [
      {
       "tagEn": "Global",
