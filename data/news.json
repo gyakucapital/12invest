@@ -2,6 +2,152 @@
  "note": "每日马股速报。每天由排程任务根据公开新闻整理，摘要为 12Invest 自行撰写，每条附来源。",
  "days": [
   {
+   "date": "2026-12-02",
+   "title": "马股昨跌1.03点收1,608.37点；Kinergy获 RM85.5 million 数据中心合约，马交所公布NEXT30蓝图",
+   "market": {
+    "index": "FBM KLCI",
+    "date": "2026-12-01",
+    "close": "1,608.37",
+    "change": "-1.03（-0.06%）",
+    "breadth": "涨 631 / 跌 398 / 平 513",
+    "turnover": "32.4亿股，RM2.51 billion",
+    "note": "综指今日高开至1,610.18点后遭获利回吐，一度跌至1,593.34点，所幸国能及杨忠礼机构走高抵消部分跌幅，终场微跌1.03点；不过涨股多于跌股，成交额从前一日的 RM4.48 billion 降至 RM2.51 billion。",
+    "source": {
+     "name": "Free Malaysia Today（Bernama）",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/01/bursa-malaysia-ends-slightly-lower-on-profit-taking"
+    }
+   },
+   "items": [
+    {
+     "tag": "合约",
+     "title": "Kinergy获Gamuda Engineering颁发 RM85.5 million 数据中心合约",
+     "text": "Kinergy Advancement 宣布接获两项与数据中心相关的合约，总值 RM85.5 million，发包方为 Gamuda Engineering Sdn Bhd。",
+     "tickers": [
+      "KINERGY",
+      "GAMUDA"
+     ],
+     "source": {
+      "name": "Lumi News",
+      "url": "https://luminews.my/news/4917537"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "Astro子公司获兴业银行 RM130 million 融资",
+     "text": "Astro 旗下独资子公司 MEASAT Broadcast Network Systems 获兴业银行（RHB Bank）提供最高 RM130 million 的无抵押融资，包括 RM90 million 定期贷款及 RM40 million 定期兼循环信贷。资金将用于内容制作及版权采购、机顶盒、广播传输资产及软件平台等资本开销。",
+     "tickers": [
+      "ASTRO",
+      "RHBBANK"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/01/astro-secures-rm130mil-bank-facilities-from-rhb"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "IWCity以 RM16.9 million 脱售新山1.06公顷地段",
+     "text": "Iskandar Waterfront City（IWCity）旗下子公司将新山Mukim Pulai一块1.06公顷永久地契空地，以 RM16.9 million 售予 Nexa Southern，其中 RM11.5 million 以现金支付、RM5.4 million 以三间商业单位抵付。该地于2015年以 RM12.4 million 购入，截至9月30日账面净值 RM13.98 million；交易预计2027年第二季完成，无需股东批准。",
+     "tickers": [
+      "IWCITY"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/01/iwcity-sells-johor-baru-land-for-rm169mil"
+     }
+    },
+    {
+     "tag": "业绩",
+     "title": "兴业银行第三季净利按年跌11.5%，多家研究机构下调目标价",
+     "text": "兴业银行第三季净利 RM800.4 million，按季跌0.8%、按年跌11.5%，首九个月累计 RM2.5 billion。由于国内净利息赚幅受压及存款竞争激烈，丰隆研究将目标价下调至 RM8.20，联昌研究降至 RM8.55，TA研究则将评级降至“持有”、目标价从 RM8.34 降至 RM7.83。",
+     "tickers": [
+      "RHBBANK"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/01/keen-deposit-competition-seen-to-weigh-on-rhb-bank"
+     }
+    },
+    {
+     "tag": "业绩",
+     "title": "丰隆研究降IHH评级至“持有”，目标价下调至 RM7.94",
+     "text": "丰隆投资银行研究预计 IHH 医疗第四季营收及盈利按季大致持平，马来西亚及土耳其 Acibadem 的增长料被新加坡及印度业务放缓抵消，因此将评级从“买进”降至“持有”，目标价从 RM9.10 降至 RM7.94。IHH 首九个月核心净利按年增22.1%至 RM1.59 billion；肯纳格研究则维持“超越大市”评级及 RM9.10 目标价。",
+     "tickers": [
+      "IHH"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/01/ihh-healthcare-4q-performance-forecast-to-be-flat"
+     }
+    },
+    {
+     "tag": "政策",
+     "title": "马交所NEXT30蓝图：2027至2030年科技开销最高 RM450 million",
+     "text": "马交所公布 NEXT30 路线图，2027至2030年累计科技资本开销介于 RM350 million 至 RM450 million，用于提升交易、结算基础设施并建立数字资产基础设施。马交所目标2030年底大马股市总市值达 RM2.8 trillion 至 RM2.9 trillion，非交易收入年复合增长12%至13%。",
+     "tickers": [
+      "BURSA"
+     ],
+     "source": {
+      "name": "TNGlobal",
+      "url": "https://technode.global/2026/12/01/malaysia-to-develop-digital-asset-infrastructure-under-109m-technology-plan/"
+     }
+    },
+    {
+     "tag": "IPO",
+     "title": "SCA Solutions订12月9日上ACE市场",
+     "text": "SCA Solutions 公众部分获2.67倍超额认购，以每股28仙发售，订于12月9日在ACE市场挂牌，上市市值 RM159.5 million。",
+     "tickers": [
+      "SCA"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/30/sca-solutions-ipo-oversubscribed-by-267-times"
+     }
+    }
+   ],
+   "en": {
+    "title": "KLCI slipped 1.03 points to 1,608.37; Kinergy wins RM85.5 million data centre jobs, Bursa unveils NEXT30 plan",
+    "note": "The index opened higher at 1,610.18 but profit-taking after the recent rebound pulled it as low as 1,593.34; gains in Tenaga Nasional and YTL Corporation limited the decline to 1.03 points. Gainers still outnumbered losers, and turnover fell to RM2.51 billion from RM4.48 billion on Monday.",
+    "items": [
+     {
+      "tagEn": "Contract",
+      "title": "Kinergy wins RM85.5 million data centre contracts from Gamuda Engineering",
+      "text": "Kinergy Advancement has secured two data centre-related contracts worth a combined RM85.5 million from Gamuda Engineering Sdn Bhd."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Astro unit secures RM130 million financing from RHB Bank",
+      "text": "Astro's wholly-owned subsidiary MEASAT Broadcast Network Systems has obtained clean facilities of up to RM130 million from RHB Bank, comprising a RM90 million term loan and a RM40 million term/revolving credit facility. The funds will go to capital expenditure such as content production and licensing, set-top boxes, broadcast and transmission assets, and software platforms."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "IWCity sells 1.06ha Johor Baru land for RM16.9 million",
+      "text": "An IWCity subsidiary is selling 1.06ha of vacant freehold land in Mukim Pulai, Johor Baru, to Nexa Southern for RM16.9 million: RM11.5 million in cash and RM5.4 million in the form of three commercial units. The land was bought in 2015 for RM12.4 million and had a net book value of RM13.98 million as at Sept 30; completion is expected in 2Q2027 and no shareholder approval is required."
+     },
+     {
+      "tagEn": "Results",
+      "title": "RHB Bank's 3Q net profit down 11.5% y-o-y; research houses cut targets",
+      "text": "RHB Bank's 3Q net profit was RM800.4 million, down 0.8% q-o-q and 11.5% y-o-y, bringing nine-month earnings to RM2.5 billion. Citing domestic margin compression and stiff deposit competition, HLIB cut its target price to RM8.20 and CIMB Research to RM8.55, while TA Research downgraded the stock to hold with a target of RM7.83, from RM8.34."
+     },
+     {
+      "tagEn": "Results",
+      "title": "HLIB downgrades IHH to hold, cuts target to RM7.94",
+      "text": "HLIB Research expects IHH Healthcare's 4Q revenue and earnings to be broadly flat q-o-q, as growth in Malaysia and Acibadem is offset by softer Singapore and India operations; it downgraded the stock to hold from buy and cut its target to RM7.94 from RM9.10. IHH's nine-month core net profit rose 22.1% to RM1.59 billion; Kenanga Research kept its outperform call and RM9.10 target."
+     },
+     {
+      "tagEn": "Policy",
+      "title": "Bursa's NEXT30 plan: up to RM450 million tech spending over 2027–2030",
+      "text": "Bursa Malaysia unveiled its NEXT30 roadmap with cumulative technology capex of RM350 million to RM450 million over 2027–2030 to upgrade trading, clearing and settlement systems and build digital asset infrastructure. It targets a total market capitalisation of RM2.8 trillion to RM2.9 trillion by end-2030 and 12%–13% annual growth in non-trading revenue."
+     },
+     {
+      "tagEn": "IPO",
+      "title": "SCA Solutions to list on ACE Market on Dec 9",
+      "text": "SCA Solutions, whose public portion was oversubscribed 2.67 times, is offering shares at 28 sen and is scheduled to list on the ACE Market on Dec 9 with a market capitalisation of RM159.5 million."
+     }
+    ]
+   }
+  },
+  {
    "date": "2026-12-01",
    "title": "马股今日跌1.03点收1,608.37点；MN Holdings首季净利增79%，SCA获2.67倍超购",
    "market": {
