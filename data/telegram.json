@@ -58,7 +58,8 @@
   "2026-11-27",
   "weekly-2026-11-28",
   "2026-11-30",
-  "2026-12-01"
+  "2026-12-01",
+  "2026-12-02"
  ],
  "polls": [
   "post:2026-11-05-ioipgreit",
@@ -111,7 +112,8 @@
   "post:2026-11-30-techbond-1q27",
   "post:2026-11-30-kkmart-interview",
   "news:2026-12-01",
-  "post:2026-12-01-lgms-investors-day"
+  "post:2026-12-01-lgms-investors-day",
+  "news:2026-12-02"
  ],
  "links": {
   "2026-11-14-senfong": "https://t.me/public12invest/3799",
@@ -151,6 +153,7 @@
   "post:2026-11-30-techbond-1q27": "📊 投票：看完 Techbond 这份创新高的成绩单，你怎么看？",
   "post:2026-11-30-kkmart-interview": "📊 投票：看完 KK Mart 专访，你最看重哪一点？",
   "news:2026-12-01": "📊 投票：今天马股（FBM KLCI）你怎么看？",
-  "post:2026-12-01-lgms-investors-day": "📊 投票：你怎么看 LGMS 的 AI 转型？"
+  "post:2026-12-01-lgms-investors-day": "📊 投票：你怎么看 LGMS 的 AI 转型？",
+  "news:2026-12-02": "📊 投票：今天马股（FBM KLCI）你怎么看？"
  }
 }
