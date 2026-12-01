@@ -3,18 +3,18 @@
  "days": [
   {
    "date": "2026-12-01",
-   "title": "马股昨涨20.16点收1,609.40点重返1,600点；MN Holdings首季净利增79%，SCA获2.67倍超购",
+   "title": "马股今日跌1.03点收1,608.37点；MN Holdings首季净利增79%，SCA获2.67倍超购",
    "market": {
     "index": "FBM KLCI",
-    "date": "2026-11-30",
-    "close": "1,609.40",
-    "change": "+20.16（+1.27%）",
-    "breadth": "涨 756 / 跌 406 / 平 439",
-    "turnover": "36.2亿股，RM4.48 billion",
-    "note": "区域股市走高，加上美股上周五科技股领涨带动半导体及AI相关股回补，尾盘银行与公用事业股买盘涌入，综指以全日最高点挂收，重夺1,600点；成交额从上周五的 RM2.64 billion 增至 RM4.48 billion。",
+    "date": "2026-12-01",
+    "close": "1,608.37",
+    "change": "-1.03（-0.06%）",
+    "breadth": "涨 631 / 跌 398 / 平 513",
+    "turnover": "32.4亿股，RM2.51 billion",
+    "note": "综指今日高开至1,610.18点后遭获利回吐，一度跌至1,593.34点，所幸国能及杨忠礼机构走高抵消部分跌幅，终场微跌1.03点；不过涨股多于跌股，成交额从前一日的 RM4.48 billion 降至 RM2.51 billion。",
     "source": {
-     "name": "Malay Mail（Bernama）",
-     "url": "https://www.malaymail.com/news/money/2026/11/30/bursa-malaysia-ends-november-with-a-bang-reclaiming-the-1600-mark/245400"
+     "name": "Free Malaysia Today（Bernama）",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/01/bursa-malaysia-ends-slightly-lower-on-profit-taking"
     }
    },
    "items": [
@@ -106,8 +106,8 @@
     }
    ],
    "en": {
-    "title": "KLCI rose 20.16 points to 1,609.40, back above 1,600; MN Holdings' 1Q profit up 79%, SCA IPO oversubscribed 2.67 times",
-    "note": "Regional gains and renewed buying in semiconductor and AI-related stocks after Wall Street's tech-led rally on Friday, plus late buying in banking and utility stocks, lifted the index to close at its intraday high, back above 1,600. Turnover rose to RM4.48 billion from RM2.64 billion on Friday.",
+    "title": "KLCI eases 1.03 points to 1,608.37; MN Holdings' 1Q profit up 79%, SCA IPO oversubscribed 2.67 times",
+    "note": "The index opened higher at 1,610.18 but profit-taking after the recent rebound pulled it as low as 1,593.34; gains in Tenaga Nasional and YTL Corporation limited the decline to 1.03 points. Gainers still outnumbered losers, and turnover fell to RM2.51 billion from RM4.48 billion on Monday.",
     "items": [
      {
       "tagEn": "Market",
