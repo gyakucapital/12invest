@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "note": "Malaysian IPO calendar. Dates are Malaysia time from prospectus / company press releases / news. Keep every entry sourced.",
  "ipos": [
   {
@@ -514,13 +514,16 @@
     "Emits Berhad prospectus dated 6 November 2026",
     "https://www.klsescreener.com/v2/stocks/view/0486/emits-berhad"
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "code": "0486",
    "result": {
     "oversub": 6.43,
     "sources": [
-     "https://www.thestar.com.my/business/business-news/2026/11/23/emits-ipo-oversubscribed-by-643-times-ahead-of-ace-market-debut"
-    ]
+     "https://www.thestar.com.my/business/business-news/2026/11/23/emits-ipo-oversubscribed-by-643-times-ahead-of-ace-market-debut",
+     "https://www.dagangnews.com/article/terkini/saham-emits-dibuka-165-sen-pada-penampilan-pertama-di-pasaran-ace-78550",
+     "https://berita.rtm.gov.my/niaga/senarai-berita-niaga/senarai-artikel/dagangan-sulung-emits-bhd-di-pasaran-ace-bursa-malaysia/"
+    ],
+    "open": 0.165
    }
   },
   {
