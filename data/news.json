@@ -2,6 +2,165 @@
  "note": "每日马股速报。每天由排程任务根据公开新闻整理，摘要为 12Invest 自行撰写，每条附来源。",
  "days": [
   {
+   "date": "2026-12-03",
+   "title": "马股昨跌5.67点收1,602.70点；Cypark获 RM250 million 太阳能合约，Zetrix AI逾期未付伊斯兰债券款项",
+   "market": {
+    "index": "FBM KLCI",
+    "date": "2026-12-02",
+    "close": "1,602.70",
+    "change": "-5.67（-0.35%）",
+    "breadth": "涨 573 / 跌 446 / 平 542",
+    "turnover": "28.7亿股，RM2.57 billion",
+    "note": "综指周三（12月2日）低开至1,606.54点，盘中一度跌破1,600点心理关口至1,595.77点，终场守稳1,600点之上，收跌5.67点；资金转向小型股，涨股多于跌股，成交额从前一日的 RM2.51 billion 增至 RM2.57 billion。",
+    "source": {
+     "name": "Free Malaysia Today（Bernama）",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/02/bursa-ends-lower-as-buying-shifts-to-small-cap-stocks"
+    }
+   },
+   "items": [
+    {
+     "tag": "合约",
+     "title": "Cypark获 RM250 million 大型太阳能电站EPCC合约",
+     "text": "Cypark Resources 旗下子公司获 SunPark (Pasir Panjang) 颁发 RM250 million 合约，为森美兰波德申一座99.99MWac大型太阳能电站进行工程、采购、建筑及试运行（EPCC），属LSS5+计划，为期16个月，预计2028年2月29日完工。该合约令集团订单总额增至约 RM2.65 billion。",
+     "tickers": [
+      "CYPARK"
+     ],
+     "source": {
+      "name": "Business Today",
+      "url": "https://www.businesstoday.com.my/2026/12/01/cypark-secures-rm250-million-solar-contract-in-negeri-sembilan/"
+     }
+    },
+    {
+     "tag": "合约",
+     "title": "AWC获东海岸铁路 RM8.36 million 维修合约",
+     "text": "AWC 接获 ECRL Operation 颁发的东海岸铁路（ECRL）建筑、供水及排水设备检查与小型维修合约，总值 RM8.36 million，为期两年，自12月2日起生效。",
+     "tickers": [
+      "AWC"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/02/awc-secures-rm836mil-ecrl-maintenance-contract"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "Zetrix AI逾期未付两批伊斯兰债券共 RM2.87 million",
+     "text": "Zetrix AI 未能在11月30日支付两批 Sukuk Wakalah 共 RM2.87 million 款项；该公司此前已于11月6日未能偿付其 RM2 billion 伊斯兰债券计划下的 RM25 million，债券因违反契约而面临解散事件。",
+     "tickers": [
+      "ZETRIX"
+     ],
+     "source": {
+      "name": "The Edge Malaysia",
+      "url": "https://theedgemalaysia.com/node/828138"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "国油贸易否认向亚航额外提供信贷",
+     "text": "国油贸易（Petronas Dagangan）否认向亚航集团（AirAsia Group）提供额外信贷。此前路透社报道称，国油贸易批准约 RM120 million 的非正式信贷；亚航已连续三个季度亏损。",
+     "tickers": [
+      "PETDAG"
+     ],
+     "source": {
+      "name": "The Edge Malaysia",
+      "url": "https://theedgemalaysia.com/node/828138"
+     }
+    },
+    {
+     "tag": "扩张",
+     "title": "Datasonic斥 RM49.5 million 建身份证件制造厂",
+     "text": "Datasonic 将投资 RM49.5 million 在莎阿南 Glenmarie 设立安全身份证件制造设施，并向 Trioxen 收购一项2.3英亩永久地契产业。新厂目标2027年投入运作，年产能将从1,460万份增至逾2,700万份身份证件。",
+     "tickers": [
+      "DSONIC"
+     ],
+     "source": {
+      "name": "The Edge Malaysia",
+      "url": "https://theedgemalaysia.com/node/828138"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "EcoWorld售Puncak Alam工业地予台湾葡萄王",
+     "text": "EcoWorld 旗下公司将 Puncak Alam 一块2.324英亩租赁地契工业地售予台湾上市的葡萄王生技（Grape King Bio），后者将投资 RM62.5 million 设厂，预计2027年交地、2030年量产；地价未披露。",
+     "tickers": [
+      "ECOWLD"
+     ],
+     "source": {
+      "name": "The Edge Malaysia",
+      "url": "https://theedgemalaysia.com/node/828138"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "马银行与中型企业联盟签署备忘录",
+     "text": "马银行（Maybank）与马来西亚中型企业联盟（MCMTC）签署谅解备忘录，为中型企业及其生态链中小企业提供融资、交易银行及咨询服务，涵盖IPO集资、可持续融资及供应链融资，初期聚焦供应链融资。",
+     "tickers": [
+      "MAYBANK"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/02/maybank-in-mcmtc-tie-up-to-support-mid-tier-companies-growth"
+     }
+    },
+    {
+     "tag": "环球",
+     "title": "黄仁勋承认部分Nvidia芯片流入中国",
+     "text": "Nvidia 总裁黄仁勋在美国众议院外交事务委员会闭门问询中宣誓承认，部分 Nvidia AI 芯片曾被转运至中国，推翻公司多年来的否认；Nvidia AI 加速器自2022年起受美国出口管制。",
+     "tickers": [],
+     "source": {
+      "name": "The Star（Bloomberg）",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/02/huang-says-nvidia-chips-were-diverted-to-china-reversing-denials"
+     }
+    }
+   ],
+   "en": {
+    "title": "KLCI fell 5.67 points to 1,602.70; Cypark wins RM250 million solar job, Zetrix AI misses sukuk payments",
+    "note": "The index opened lower at 1,606.54 and briefly slipped below the psychological 1,600 level to 1,595.77 before closing 5.67 points down, still above 1,600. Buying shifted to small-cap stocks, gainers outnumbered losers, and turnover rose to RM2.57 billion from RM2.51 billion the previous day.",
+    "items": [
+     {
+      "tagEn": "Contract",
+      "title": "Cypark wins RM250 million large-scale solar EPCC job",
+      "text": "A Cypark Resources subsidiary has been awarded a RM250 million EPCC contract by SunPark (Pasir Panjang) for a 99.99MWac large-scale solar plant in Port Dickson, Negeri Sembilan, under the LSS5+ programme. The 16-month job is due for completion on Feb 29, 2028, lifting the group's order book to about RM2.65 billion."
+     },
+     {
+      "tagEn": "Contract",
+      "title": "AWC wins RM8.36 million ECRL maintenance contract",
+      "text": "AWC has accepted a RM8.36 million award from ECRL Operation for inspection and minor repair works on the East Coast Rail Link's building, water supply and drainage equipment, for two years starting Dec 2."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Zetrix AI misses RM2.87 million sukuk payments",
+      "text": "Zetrix AI failed to pay RM2.87 million due on Nov 30 on two Sukuk Wakalah tranches. It had already defaulted on RM25 million due Nov 6 under its RM2 billion sukuk programme, which faces a dissolution event following a covenant breach."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Petronas Dagangan denies extending extra credit to AirAsia",
+      "text": "Petronas Dagangan has denied giving AirAsia Group additional credit, after a Reuters report said it had approved about RM120 million in informal credit. AirAsia has posted three straight quarterly losses."
+     },
+     {
+      "tagEn": "Expansion",
+      "title": "Datasonic to invest RM49.5 million in identity document plant",
+      "text": "Datasonic will invest RM49.5 million in a secure identity manufacturing facility in Glenmarie, Shah Alam, buying a 2.3-acre freehold property from Trioxen. The plant is targeted for 2027 and will lift annual capacity from 14.6 million to more than 27 million identity documents."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "EcoWorld sells Puncak Alam industrial land to Taiwan's Grape King",
+      "text": "An EcoWorld unit is selling a 2.324-acre leasehold industrial plot in Puncak Alam to Taiwan-listed Grape King Bio, which will invest RM62.5 million in a plant, with land handover in 2027 and mass production targeted for 2030. The land price was not disclosed."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Maybank signs MoU with mid-tier companies consortium",
+      "text": "Maybank has signed an MoU with the Malaysian Consortium of Mid-Tier Companies (MCMTC) to provide financing, transaction banking and advisory services, including IPO fundraising, sustainable financing and supply chain financing, with an initial focus on supply chain financing."
+     },
+     {
+      "tagEn": "Global",
+      "title": "Jensen Huang admits some Nvidia chips were diverted to China",
+      "text": "Nvidia CEO Jensen Huang said under oath, in a closed-door session with the US House Foreign Affairs Committee, that some of the company's AI chips had been diverted to China, reversing years of denials. Nvidia's AI accelerators have been under US export controls since 2022."
+     }
+    ]
+   }
+  },
+  {
    "date": "2026-12-02",
    "title": "马股今跌5.67点收1,602.70点；Kinergy获 RM85.5 million 数据中心合约，马交所公布NEXT30蓝图",
    "market": {
