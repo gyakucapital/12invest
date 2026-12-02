@@ -3,18 +3,18 @@
  "days": [
   {
    "date": "2026-12-02",
-   "title": "马股昨跌1.03点收1,608.37点；Kinergy获 RM85.5 million 数据中心合约，马交所公布NEXT30蓝图",
+   "title": "马股今跌5.67点收1,602.70点；Kinergy获 RM85.5 million 数据中心合约，马交所公布NEXT30蓝图",
    "market": {
     "index": "FBM KLCI",
-    "date": "2026-12-01",
-    "close": "1,608.37",
-    "change": "-1.03（-0.06%）",
-    "breadth": "涨 631 / 跌 398 / 平 513",
-    "turnover": "32.4亿股，RM2.51 billion",
-    "note": "综指今日高开至1,610.18点后遭获利回吐，一度跌至1,593.34点，所幸国能及杨忠礼机构走高抵消部分跌幅，终场微跌1.03点；不过涨股多于跌股，成交额从前一日的 RM4.48 billion 降至 RM2.51 billion。",
+    "date": "2026-12-02",
+    "close": "1,602.70",
+    "change": "-5.67（-0.35%）",
+    "breadth": "涨 573 / 跌 446 / 平 542",
+    "turnover": "28.7亿股，RM2.57 billion",
+    "note": "综指今日低开至1,606.54点，盘中一度跌破1,600点心理关口至1,595.77点，终场守稳1,600点之上，收跌5.67点；资金转向小型股，涨股多于跌股，成交额从前一日的 RM2.51 billion 增至 RM2.57 billion。",
     "source": {
      "name": "Free Malaysia Today（Bernama）",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/01/bursa-malaysia-ends-slightly-lower-on-profit-taking"
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/02/bursa-ends-lower-as-buying-shifts-to-small-cap-stocks"
     }
    },
    "items": [
@@ -106,8 +106,8 @@
     }
    ],
    "en": {
-    "title": "KLCI slipped 1.03 points to 1,608.37; Kinergy wins RM85.5 million data centre jobs, Bursa unveils NEXT30 plan",
-    "note": "The index opened higher at 1,610.18 but profit-taking after the recent rebound pulled it as low as 1,593.34; gains in Tenaga Nasional and YTL Corporation limited the decline to 1.03 points. Gainers still outnumbered losers, and turnover fell to RM2.51 billion from RM4.48 billion on Monday.",
+    "title": "KLCI fell 5.67 points to 1,602.70; Kinergy wins RM85.5 million data centre jobs, Bursa unveils NEXT30 plan",
+    "note": "The index opened lower at 1,606.54 and briefly slipped below the psychological 1,600 level to 1,595.77 before closing 5.67 points down, still above 1,600. Buying shifted to small-cap stocks, gainers outnumbered losers, and turnover rose to RM2.57 billion from RM2.51 billion on Tuesday.",
     "items": [
      {
       "tagEn": "Contract",
