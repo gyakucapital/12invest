@@ -60,7 +60,8 @@
   "weekly-2026-11-28",
   "2026-11-30",
   "2026-12-01",
-  "2026-12-02"
+  "2026-12-02",
+  "2026-12-03"
  ],
  "polls": [
   "post:2026-11-05-ioipgreit",
@@ -115,7 +116,8 @@
   "news:2026-12-01",
   "post:2026-12-01-lgms-investors-day",
   "news:2026-12-02",
-  "post:2026-12-02-adnex-investors-briefing"
+  "post:2026-12-02-adnex-investors-briefing",
+  "news:2026-12-03"
  ],
  "links": {
   "2026-11-14-senfong": "https://t.me/public12invest/3799",
@@ -158,6 +160,7 @@
   "news:2026-12-01": "📊 投票：今天马股（FBM KLCI）你怎么看？",
   "post:2026-12-01-lgms-investors-day": "📊 投票：你怎么看 LGMS 的 AI 转型？",
   "news:2026-12-02": "📊 投票：今天马股（FBM KLCI）你怎么看？",
-  "post:2026-12-02-adnex-investors-briefing": "📊 投票：你怎么看 Adnex 转攻新加坡的策略？"
+  "post:2026-12-02-adnex-investors-briefing": "📊 投票：你怎么看 Adnex 转攻新加坡的策略？",
+  "news:2026-12-03": "📊 投票：今天马股（FBM KLCI）你怎么看？"
  }
 }
