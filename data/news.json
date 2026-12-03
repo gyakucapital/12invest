@@ -3,18 +3,18 @@
  "days": [
   {
    "date": "2026-12-03",
-   "title": "马股昨跌5.67点收1,602.70点；Cypark获 RM250 million 太阳能合约，Zetrix AI逾期未付伊斯兰债券款项",
+   "title": "马股今跌6.65点收1,596.05点；Cypark获 RM250 million 太阳能合约，Zetrix AI逾期未付伊斯兰债券款项",
    "market": {
     "index": "FBM KLCI",
-    "date": "2026-12-02",
-    "close": "1,602.70",
-    "change": "-5.67（-0.35%）",
-    "breadth": "涨 573 / 跌 446 / 平 542",
-    "turnover": "28.7亿股，RM2.57 billion",
-    "note": "综指周三（12月2日）低开至1,606.54点，盘中一度跌破1,600点心理关口至1,595.77点，终场守稳1,600点之上，收跌5.67点；资金转向小型股，涨股多于跌股，成交额从前一日的 RM2.51 billion 增至 RM2.57 billion。",
+    "date": "2026-12-03",
+    "close": "1,596.05",
+    "change": "-6.65（-0.41%）",
+    "breadth": "涨 570 / 跌 446 / 平 538",
+    "turnover": "29.7亿股，RM2.21 billion",
+    "note": "综指周四（12月3日）高开于1,603.37点后转跌，在周末前持续的获利了结压力下失守1,600点关口，全天介于1,594.36至1,604.16点之间，终场收跌6.65点；涨股仍多于跌股，成交额从前一日的 RM2.57 billion 降至 RM2.21 billion。",
     "source": {
      "name": "Free Malaysia Today（Bernama）",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/02/bursa-ends-lower-as-buying-shifts-to-small-cap-stocks"
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/03/bursa-ends-lower-on-continued-profit-taking"
     }
    },
    "items": [
@@ -114,8 +114,8 @@
     }
    ],
    "en": {
-    "title": "KLCI fell 5.67 points to 1,602.70; Cypark wins RM250 million solar job, Zetrix AI misses sukuk payments",
-    "note": "The index opened lower at 1,606.54 and briefly slipped below the psychological 1,600 level to 1,595.77 before closing 5.67 points down, still above 1,600. Buying shifted to small-cap stocks, gainers outnumbered losers, and turnover rose to RM2.57 billion from RM2.51 billion the previous day.",
+    "title": "KLCI fell 6.65 points to 1,596.05; Cypark wins RM250 million solar job, Zetrix AI misses sukuk payments",
+    "note": "The index opened higher at 1,603.37 but turned lower on continued profit-taking ahead of the weekend, slipping below the 1,600 level within a 1,594.36–1,604.16 range and closing 6.65 points down. Gainers still outnumbered losers, while turnover fell to RM2.21 billion from RM2.57 billion the previous day.",
     "items": [
      {
       "tagEn": "Contract",
