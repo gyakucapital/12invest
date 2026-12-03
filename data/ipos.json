@@ -597,6 +597,22 @@
    "checked": "2026-11-30",
    "ballot": "2026-12-04",
    "code": "0488"
+  },
+  {
+   "ticker": "UNIOLEO",
+   "name": "Unioleo",
+   "company": "Unioleo Holdings Berhad",
+   "board": "ACE Market",
+   "price": "RM0.20",
+   "cap": "约 RM100m",
+   "open": "2026-12-02",
+   "close": "2026-12-09",
+   "ballot": "2026-12-11",
+   "listing": "2026-12-22",
+   "sources": [
+    "Unioleo Holdings Berhad prospectus dated 2 December 2026"
+   ],
+   "checked": "2026-12-03"
   }
  ]
 }
