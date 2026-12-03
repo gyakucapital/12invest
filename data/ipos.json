@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "note": "Malaysian IPO calendar. Dates are Malaysia time from prospectus / company press releases / news. Keep every entry sourced.",
  "ipos": [
   {
@@ -610,7 +610,9 @@
    "ballot": "2026-12-11",
    "listing": "2026-12-22",
    "sources": [
-    "Unioleo Holdings Berhad prospectus dated 2 December 2026"
+    "Unioleo Holdings Berhad prospectus dated 2 December 2026",
+    "https://thesun.my/business/unioleo-eyes-rm20m-from-ace-market-ipo/",
+    "https://www.thestar.com.my/business/business-news/2026/11/18/unioleo-inks-underwriting-deal-for-ace-market-ipo"
    ],
    "checked": "2026-12-03"
   }
