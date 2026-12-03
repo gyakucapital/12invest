@@ -34,7 +34,8 @@
   "2026-11-30-techbond-1q27",
   "2026-11-30-kkmart-interview",
   "2026-12-01-lgms-investors-day",
-  "2026-12-02-adnex-investors-briefing"
+  "2026-12-02-adnex-investors-briefing",
+  "2026-12-03-unioleo-ipo"
  ],
  "news": [
   "2026-11-03",
@@ -117,7 +118,8 @@
   "post:2026-12-01-lgms-investors-day",
   "news:2026-12-02",
   "post:2026-12-02-adnex-investors-briefing",
-  "news:2026-12-03"
+  "news:2026-12-03",
+  "post:2026-12-03-unioleo-ipo"
  ],
  "links": {
   "2026-11-14-senfong": "https://t.me/public12invest/3799",
@@ -141,7 +143,8 @@
   "2026-11-30-techbond-1q27": "https://t.me/public12invest/3859",
   "2026-11-30-kkmart-interview": "https://t.me/public12invest/3861",
   "2026-12-01-lgms-investors-day": "https://t.me/public12invest/3865",
-  "2026-12-02-adnex-investors-briefing": "https://t.me/public12invest/3869"
+  "2026-12-02-adnex-investors-briefing": "https://t.me/public12invest/3869",
+  "2026-12-03-unioleo-ipo": "https://t.me/public12invest/3873"
  },
  "photoRev": {
   "2026-11-18-wtk": 1,
@@ -161,6 +164,7 @@
   "post:2026-12-01-lgms-investors-day": "📊 投票：你怎么看 LGMS 的 AI 转型？",
   "news:2026-12-02": "📊 投票：今天马股（FBM KLCI）你怎么看？",
   "post:2026-12-02-adnex-investors-briefing": "📊 投票：你怎么看 Adnex 转攻新加坡的策略？",
-  "news:2026-12-03": "📊 投票：今天马股（FBM KLCI）你怎么看？"
+  "news:2026-12-03": "📊 投票：今天马股（FBM KLCI）你怎么看？",
+  "post:2026-12-03-unioleo-ipo": "📊 投票：你会认购 Unioleo 的 IPO 吗？"
  }
 }
