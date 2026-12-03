@@ -2,6 +2,190 @@
  "note": "每日马股速报。每天由排程任务根据公开新闻整理，摘要为 12Invest 自行撰写，每条附来源。",
  "days": [
   {
+   "date": "2026-12-04",
+   "title": "马股周四跌6.65点收1,596.05点；综指12月21日扩至50只成分股，Eco-Shop、Top Glove等20股入列",
+   "market": {
+    "index": "FBM KLCI",
+    "date": "2026-12-03",
+    "close": "1,596.05",
+    "change": "-6.65（-0.41%）",
+    "breadth": "涨 570 / 跌 446 / 平 538",
+    "turnover": "29.7亿股，RM2.21 billion",
+    "note": "综指周四（12月3日）在周末前获利了结下失守1,600点，全天介于1,594.36至1,604.16点，收跌6.65点；成交量增至29.7亿股，但成交额从前一日的 RM2.57 billion 降至 RM2.21 billion。分析员指美国国债收益率高企限制短期涨幅，预料综指本周末在1,590至1,610点间波动。",
+    "source": {
+     "name": "Malay Mail（Bernama）",
+     "url": "https://www.malaymail.com/news/money/2026/12/03/bursa-malaysia-falls-below-1600-points-as-profit-taking-continues/245804"
+    }
+   },
+   "items": [
+    {
+     "tag": "大市",
+     "title": "综指12月21日扩至50只成分股，Eco-Shop、KPJ、Top Glove等20股入列",
+     "text": "马交所与富时罗素联合宣布，富时隆综指（FBM KLCI）将于12月21日由30只成分股扩大至50只，新增的20只股项首阶段按最终权重的50%纳入，其余50%于2027年6月检讨时补足；扩容后指数涵盖约70.5%主板市值（原为约58.8%）。入列名单包括 Eco-Shop、IJM、KPJ、森那美、Top Glove、安联银行、Dialog、Frontken、Gas Malaysia、IGB REIT、Inari、Malayan Cement、MPI、QL、森那美产业、双威建筑、TIME dotCom、联合种植、ViTrox 及 Westports；马交所、云顶大马、双威REIT、UWC 和 Yinson 列为后备名单。",
+     "tickers": [
+      "ECOSHOP",
+      "IJM",
+      "KPJ",
+      "SIME",
+      "TOPGLOV",
+      "ABMB",
+      "DIALOG",
+      "FRONTKN",
+      "GASMSIA",
+      "IGBREIT",
+      "INARI",
+      "MCEMENT",
+      "MPI",
+      "QL",
+      "SIMEPROP",
+      "SUNCON",
+      "TIMECOM",
+      "UTDPLT",
+      "VITROX",
+      "WPRTS",
+      "BURSA",
+      "GENM",
+      "SUNREIT",
+      "UWC",
+      "YINSON"
+     ],
+     "source": {
+      "name": "Malay Mail（Bernama）",
+      "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810"
+     }
+    },
+    {
+     "tag": "合约",
+     "title": "Adnex获 RM28.54 million 国能金大厦装修合约",
+     "text": "Adnex 旗下 Adnex Interior Solution 获 Cushman & Wakefield Malaysia 颁发吉隆坡 Menara TNB Gold 室内装修合约，总值 RM28.54 million；订单总额从9月底的 RM34 million 增加84%至 RM62.5 million。",
+     "tickers": [
+      "ADNEX"
+     ],
+     "source": {
+      "name": "Mercury Securities Daily Newswatch（i3investor）",
+      "url": "https://klse.i3investor.com/web/blog/detail/mercurysec/2026-12-03-story-h503210884-Daily_Newswatch_3_Dec_2026"
+     }
+    },
+    {
+     "tag": "合约",
+     "title": "LAC Med获卫生部 RM24.65 million 心导管室设备合约",
+     "text": "LAC Med 旗下 LAC Medical Supplies 接获卫生部合约，为雪州沙登一家公立医院的两间心血管介入实验室供应及安装医疗设备，总值 RM24.65 million，为期24个月（2027年1月1日至2028年12月31日），涵盖测试调试、系统整合、临床培训及保修期维护。订单总额截至11月30日增至 RM334.1 million。",
+     "tickers": [
+      "LACMED"
+     ],
+     "source": {
+      "name": "The Edge Malaysia",
+      "url": "https://theedgemalaysia.com/node/828258"
+     }
+    },
+    {
+     "tag": "能源",
+     "title": "Solarvest旗下公司与美国科技企业签20年绿电购电协议",
+     "text": "Solarvest 间接持股51%的 Vesfiel Angelim 于12月2日与一家美国跨国科技公司签署为期20年的购电协议，属企业再生能源供应计划（CRESS），涉及森美兰一座114MW附电池储能的太阳能电站；客户名称、合约价值及电价未披露。",
+     "tickers": [
+      "SLVEST"
+     ],
+     "source": {
+      "name": "Mercury Securities Daily Newswatch（i3investor）",
+      "url": "https://klse.i3investor.com/web/blog/detail/mercurysec/2026-12-03-story-h503210884-Daily_Newswatch_3_Dec_2026"
+     }
+    },
+    {
+     "tag": "扩张",
+     "title": "WTS承诺五年斥 RM1.39 billion 租用日本AI数据中心容量",
+     "text": "前身为 Systech 的 WTS 签署四项租赁及四项运营维护协议，承诺在五年内投入 RM1.39 billion 取得日本AI数据中心容量；该公司市值约 RM113.1 million。",
+     "tickers": [
+      "WTS"
+     ],
+     "source": {
+      "name": "Mercury Securities Daily Newswatch（i3investor）",
+      "url": "https://klse.i3investor.com/web/blog/detail/mercurysec/2026-12-03-story-h503210884-Daily_Newswatch_3_Dec_2026"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "PPB联号Wilmar将在第四季多计约 RM1.1 billion 拨备",
+     "text": "PPB 持股18.8%的联号公司 Wilmar International 披露，安徽法院驳回旗下益海（广州）粮油的上诉后，将在2026年第四季额外入账约人民币16.17亿元（约 RM1.1 billion）的费用。",
+     "tickers": [
+      "PPB"
+     ],
+     "source": {
+      "name": "Mercury Securities Daily Newswatch（i3investor）",
+      "url": "https://klse.i3investor.com/web/blog/detail/mercurysec/2026-12-03-story-h503210884-Daily_Newswatch_3_Dec_2026"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "MSM付 RM1.1 million 与Ranhill旗下公司和解诉讼",
+     "text": "MSM 旗下 MSM Johor 与 Ranhill Utilities 旗下 Ranhill Water Technologies 在新山高庭达成同意判决，以 RM1.1 million 和解丹绒士兰工业废水处理厂提升工程（原合约值 RM6.1 million）终止引发的诉讼，双方不承认责任。MSM 表示事件对截至2026年12月31日财年无重大财务影响。",
+     "tickers": [
+      "MSM",
+      "RANHILL"
+     ],
+     "source": {
+      "name": "The Edge Malaysia",
+      "url": "https://theedgemalaysia.com/node/828359"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "第三季零售额按年跌1.8%，全年增长预测下调至2.4%",
+     "text": "大马零售集团（RGM）报告显示，第三季零售额按年下跌1.8%，远低于业者预期的增长4.7%，主要受去年同期SARA援助带来的高基数及8至10月烟霾影响；超市及霸级市场跌10.7%。RGM 将2026年零售增长预测从3.8%下调至2.4%，第四季预测为增长3.2%。",
+     "tickers": [],
+     "source": {
+      "name": "Malay Mail",
+      "url": "https://www.malaymail.com/news/money/2026/12/03/economy-strong-wallets-tight-malaysian-retail-sales-shrink-18pc-in-q3-defying-robust-gdp-growth/245748"
+     }
+    }
+   ],
+   "en": {
+    "title": "KLCI fell 6.65 points to 1,596.05; index to expand to 50 stocks on Dec 21 with 20 new names including Eco-Shop and Top Glove",
+    "note": "The index slipped below 1,600 on Thursday (Dec 3) on profit-taking ahead of the weekend, trading between 1,594.36 and 1,604.16 before closing 6.65 points lower. Volume rose to 2.97 billion shares but value fell to RM2.21 billion from RM2.57 billion. An analyst said elevated US Treasury yields would cap near-term gains, seeing the index in a 1,590–1,610 range towards the weekend.",
+    "items": [
+     {
+      "tagEn": "Market",
+      "title": "KLCI to expand to 50 stocks on Dec 21, with Eco-Shop, KPJ, Top Glove among 20 additions",
+      "text": "Bursa Malaysia and FTSE Russell said the FBM KLCI will grow from 30 to 50 constituents on Dec 21. The 20 new names enter at 50% of their final weights in the first phase, with the rest added at the June 2027 review; the expanded index will cover about 70.5% of Main Market capitalisation, up from about 58.8%. The additions are Eco-Shop, IJM, KPJ, Sime Darby, Top Glove, Alliance Bank, Dialog, Frontken, Gas Malaysia, IGB REIT, Inari, Malayan Cement, MPI, QL, Sime Darby Property, Sunway Construction, TIME dotCom, United Plantations, ViTrox and Westports, while Bursa Malaysia, Genting Malaysia, Sunway REIT, UWC and Yinson form the reserve list."
+     },
+     {
+      "tagEn": "Contract",
+      "title": "Adnex wins RM28.54 million Menara TNB Gold fit-out contract",
+      "text": "Adnex's unit Adnex Interior Solution has received a RM28.54 million letter of award from Cushman & Wakefield Malaysia for fit-out works at Menara TNB Gold in Kuala Lumpur, lifting its order book by 84% to RM62.5 million from RM34 million at end-September."
+     },
+     {
+      "tagEn": "Contract",
+      "title": "LAC Med wins RM24.65 million MOH cardiac lab contract",
+      "text": "LAC Med's unit LAC Medical Supplies has accepted a RM24.65 million Ministry of Health contract to supply and install equipment for two invasive cardiovascular laboratories at a public hospital in Serdang, Selangor, over 24 months from Jan 1, 2027 to Dec 31, 2028, including commissioning, systems integration, training and warranty maintenance. Its order book stood at RM334.1 million as at Nov 30."
+     },
+     {
+      "tagEn": "Energy",
+      "title": "Solarvest unit signs 20-year green power deal with US tech firm",
+      "text": "Solarvest's indirect 51%-owned Vesfiel Angelim signed a 20-year power purchase agreement on Dec 2 with a US multinational technology company under the Corporate Renewable Energy Supply Scheme (CRESS), covering a 114MW solar farm with battery storage in Negeri Sembilan. The customer, contract value and tariff were not disclosed."
+     },
+     {
+      "tagEn": "Expansion",
+      "title": "WTS commits RM1.39 billion over five years for Japan AI data centre capacity",
+      "text": "WTS, formerly Systech, has signed four lease and four operation-and-maintenance agreements committing RM1.39 billion over five years for AI data centre capacity in Japan. The company's market capitalisation is about RM113.1 million."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "PPB associate Wilmar to book about RM1.1 billion extra charge in 4Q",
+      "text": "Wilmar International, an 18.8%-owned associate of PPB, will book an additional charge of about RMB1.617 billion (about RM1.1 billion) in the fourth quarter of 2026 after an Anhui court dismissed an appeal by Yihai (Guangzhou) Oils & Grains."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "MSM pays RM1.1 million to settle suit with Ranhill unit",
+      "text": "MSM's unit MSM Johor and Ranhill Utilities' unit Ranhill Water Technologies recorded a consent judgement at the Johor Bahru High Court, settling for RM1.1 million a dispute over the termination of a RM6.1 million effluent treatment plant upgrade in Tanjung Langsat, without admission of liability. MSM said there is no material financial impact for the year ending Dec 31, 2026."
+     },
+     {
+      "tagEn": "Market",
+      "title": "Q3 retail sales fall 1.8% y/y; 2026 growth forecast cut to 2.4%",
+      "text": "Retail Group Malaysia (RGM) said retail sales fell 1.8% year-on-year in the third quarter, well short of the 4.7% growth retailers had expected, weighed by the high base from SARA aid a year earlier and haze from August to October; supermarkets and hypermarkets fell 10.7%. RGM cut its 2026 retail growth forecast to 2.4% from 3.8% and expects 3.2% growth in the fourth quarter."
+     }
+    ]
+   }
+  },
+  {
    "date": "2026-12-03",
    "title": "马股今跌6.65点收1,596.05点；Cypark获 RM250 million 太阳能合约，Zetrix AI逾期未付伊斯兰债券款项",
    "market": {
