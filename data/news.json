@@ -3,18 +3,18 @@
  "days": [
   {
    "date": "2026-12-04",
-   "title": "马股周四跌6.65点收1,596.05点；综指12月21日扩至50只成分股，Eco-Shop、Top Glove等20股入列",
+   "title": "马股周五跌13.64点收1,582.41点；综指12月21日扩至50只成分股，Eco-Shop、Top Glove等20股入列",
    "market": {
     "index": "FBM KLCI",
-    "date": "2026-12-03",
-    "close": "1,596.05",
-    "change": "-6.65（-0.41%）",
-    "breadth": "涨 570 / 跌 446 / 平 538",
-    "turnover": "29.7亿股，RM2.21 billion",
-    "note": "综指周四（12月3日）在周末前获利了结下失守1,600点，全天介于1,594.36至1,604.16点，收跌6.65点；成交量增至29.7亿股，但成交额从前一日的 RM2.57 billion 降至 RM2.21 billion。分析员指美国国债收益率高企限制短期涨幅，预料综指本周末在1,590至1,610点间波动。",
+    "date": "2026-12-04",
+    "close": "1,582.41",
+    "change": "-13.64（-0.85%）",
+    "breadth": "涨 337 / 跌 747 / 平 457",
+    "turnover": "29.8亿股，RM2.25 billion",
+    "note": "综指周五（12月4日）随区域股市普遍走低而连续第四个交易日下挫，全天介于1,578.48至1,600.76点，收跌13.64点，全周累计下跌6.83点；跌股以747对337远多于涨股，令吉兑美元仍徘徊在接近一年低点。",
     "source": {
-     "name": "Malay Mail（Bernama）",
-     "url": "https://www.malaymail.com/news/money/2026/12/03/bursa-malaysia-falls-below-1600-points-as-profit-taking-continues/245804"
+     "name": "The Star",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/04/bursa-malaysia-extends-losses-as-over-700-stocks-end-in-the-red"
     }
    },
    "items": [
@@ -139,8 +139,8 @@
     }
    ],
    "en": {
-    "title": "KLCI fell 6.65 points to 1,596.05; index to expand to 50 stocks on Dec 21 with 20 new names including Eco-Shop and Top Glove",
-    "note": "The index slipped below 1,600 on Thursday (Dec 3) on profit-taking ahead of the weekend, trading between 1,594.36 and 1,604.16 before closing 6.65 points lower. Volume rose to 2.97 billion shares but value fell to RM2.21 billion from RM2.57 billion. An analyst said elevated US Treasury yields would cap near-term gains, seeing the index in a 1,590–1,610 range towards the weekend.",
+    "title": "KLCI fell 13.64 points to 1,582.41; index to expand to 50 stocks on Dec 21 with 20 new names including Eco-Shop and Top Glove",
+    "note": "The KLCI fell for a fourth straight session on Friday (Dec 4) amid a broad regional sell-off, trading between 1,578.48 and 1,600.76 before closing 13.64 points lower, for a weekly loss of 6.83 points. Losers outnumbered gainers 747 to 337, while the ringgit hovered near a one-year low against the US dollar.",
     "items": [
      {
       "tagEn": "Market",
