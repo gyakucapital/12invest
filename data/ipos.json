@@ -575,7 +575,14 @@
    ],
    "checked": "2026-12-04",
    "code": "5360",
-   "ballot": "2026-12-04"
+   "ballot": "2026-12-04",
+   "result": {
+    "oversub": 11.33,
+    "final": 0.53,
+    "sources": [
+     "https://www.dagangnews.com/article/terkini/ipo-kk-mart-terlebih-langgan-1133-kali-harga-akhir-ditetapkan-pada-53-sen-sesaham-78883"
+    ]
+   }
   },
   {
    "ticker": "EMPG",
