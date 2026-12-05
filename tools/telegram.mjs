@@ -129,7 +129,10 @@ function pollBank(p, name){
   return [
     { question: `📊 投票：看完这篇，你对 ${name} 的看法是？`, options: ["看好 📈", "中立 ➖", "不看好 📉"] },
     { question: `📊 投票：现在的 ${name}，你会怎么做？`, options: ["买入 🛒", "继续持有 🤝", "卖出 💸", "观望 👀"] },
-    { question: `📊 投票：你觉得 ${name} 现在的估值？`, options: ["偏低 💎", "合理 ⚖️", "偏高 🎈"] }];
+    { question: `📊 投票：你觉得 ${name} 现在的估值？`, options: ["偏低 💎", "合理 ⚖️", "偏高 🎈"] },
+    { question: `📊 投票：用一个词形容 ${name}，你会选？`, options: ["稳 🧱", "成长 🌱", "便宜 💎", "刺激 🎢"] },
+    { question: `📊 投票：${name} 下一份季度业绩，你预计会？`, options: ["更好 📈", "差不多 ➖", "更差 📉", "不追踪 🤷"] },
+    { question: `📊 投票：你手上有 ${name} 吗？`, options: ["有，继续拿 🤝", "以前有，已卖 👋", "没有，在观察 👀", "没兴趣 🙅"] }];
 }
 function basePoll(p, name){
   if (p.poll && p.poll.question) return p.poll;
@@ -147,11 +150,57 @@ function postPoll(p){
   if (!used.size || !used.has(normQ(q.question))) return q;
   return pollBank(p, name).find(b => !used.has(normQ(b.question))) || q;
 }
+// News / weekly polls: never the same question twice in a row. The edition can carry its own "poll" (written by the
+// daily job around that day's biggest story); if it repeats a recent one, or is missing, a rotating bank is used instead,
+// skipping every question asked in the last 7 news/weekly polls (numbers ignored, so "昨收 1,582 点" and "昨收 1,596 点" count as one).
+const cut = (s, n = 34) => { const a = [...String(s || "").replace(/<[^>]+>/g, "").trim()]; return a.length > n ? a.slice(0, n - 1).join("") + "…" : a.join(""); };
+const num = s => { const m = String(s || "").replace(/,/g, "").match(/-?\d+(\.\d+)?/); return m ? Number(m[0]) : NaN; };
+const fmt = n => n.toLocaleString("en-US", { maximumFractionDigits: 0 });
+function recentNewsQ(){
+  const q = state.pollQ || {};
+  return Object.keys(q).filter(k => /^(news|weekly):/.test(k)).sort((a, b) => b.split(":")[1].localeCompare(a.split(":")[1])).slice(0, 7).map(k => q[k]);
+}
+function newsBank(d){
+  const weekly = d.kind === "weekly";
+  const close = num(d.market && d.market.close);
+  const items = (d.items || []).map(it => it.title).filter(Boolean);
+  const pickN = items.slice(0, 4).map((t, i) => `${["🥇", "🥈", "🥉", "🏅"][i]} ${cut(t)}`);
+  const band = w => { const lo = Math.floor((close - w) / 5) * 5, hi = Math.ceil((close + w) / 5) * 5;
+    return [`${fmt(lo)} 点以下 📉`, `${fmt(lo)}–${fmt(hi)} 点 ➖`, `${fmt(hi)} 点以上 📈`]; };
+  const b = [];
+  if (weekly){
+    if (close) b.push({ id: "w-band", question: `📊 投票：本周 KLCI 收 ${fmt(close)} 点。下周五收盘，你猜会落在哪里？`, options: band(15) });
+    if (pickN.length >= 2) b.push({ id: "w-story", question: "📊 投票：这一周，哪一则新闻最让你在意？", options: pickN });
+    b.push({ id: "w-pnl", question: "📊 投票：这一周你的户口是什么颜色？", options: ["一片绿，赚到笑 😎", "红绿各半，打平 😐", "一片红，不敢看 🙈", "空仓，看戏中 🍿"] });
+    b.push({ id: "w-homework", question: "📊 投票：这个周末，你会做哪种投资功课？", options: ["研究新 IPO 📑", "看季度业绩 📊", "检查自己的组合 🔍", "什么都不做，好好休息 🛌"] });
+    b.push({ id: "w-sector", question: "📊 投票：下周你最想留意哪个板块？", options: ["科技和半导体 💻", "建筑和数据中心 🏗️", "银行 🏦", "消费和零售 🛒", "能源和公用 ⚡"] });
+    b.push({ id: "w-cash", question: "📊 投票：现在你手上的现金比例大概是？", options: ["几乎全仓 🔥", "三成左右现金 💵", "一半一半 ⚖️", "大部分是现金 🏦"] });
+    return b;
+  }
+  if (pickN.length >= 2) b.push({ id: "d-story", question: "📊 投票：今天这几则新闻，哪一则最影响你的操作？", options: pickN });
+  if (close) b.push({ id: "d-band", question: `📊 投票：KLCI 昨收 ${fmt(close)} 点。今天收盘，你猜会是？`, options: band(5) });
+  b.push({ id: "d-open", question: "📊 投票：今天开市，你会怎么做？", options: ["趁低吸 🛒", "追强势股 🚀", "按兵不动 🧘", "先喝杯咖啡再说 ☕"] });
+  b.push({ id: "d-sector", question: "📊 投票：今天你最想盯哪个板块？", options: ["科技和半导体 💻", "建筑和数据中心 🏗️", "银行 🏦", "消费和零售 🛒", "IPO 新股 🆕"] });
+  b.push({ id: "d-position", question: "📊 投票：你现在的仓位大概几成？", options: ["满仓 🔥", "七成左右 💪", "一半 ⚖️", "三成以下 🧊", "空仓 💵"] });
+  b.push({ id: "d-mood", question: "📊 投票：用一个表情形容你最近的马股户口？", options: ["😎 赚到笑", "😐 不上不下", "😭 亏到哭", "🙈 不敢打开"] });
+  b.push({ id: "d-hold", question: "📊 投票：你一只股通常持有多久？", options: ["当天进出 ⚡", "几个星期 📅", "几个月 🗓️", "一年以上 🌳"] });
+  b.push({ id: "d-ipo", question: "📊 投票：今年到现在，你申购了几次 IPO？", options: ["0 次 🙅", "1 至 3 次 🎯", "4 至 10 次 📑", "每只都申购 🎰"] });
+  b.push({ id: "d-pick", question: "📊 投票：选股时，你最先看什么？", options: ["盈利增长 📈", "股息 🎁", "估值 💰", "新闻和题材 📰", "图表走势 📉"] });
+  b.push({ id: "d-foreign", question: "📊 投票：外资最近的动向，你怎么解读？", options: ["外资回流，好兆头 🌏", "还在撤，要小心 ⚠️", "我不太看外资 🤷"] });
+  return b;
+}
+const nq = q => String(q || "").replace(/📊\s*投票：/, "").replace(/[^\p{L}]/gu, "");
 function newsPoll(d){
-  if (d.poll && d.poll.question) return d.poll;
-  return d.kind === "weekly"
-    ? { question: "📊 投票：下周马股（FBM KLCI）你怎么看？", options: ["上涨 📈", "横摆 ➖", "下跌 📉"] }
-    : { question: "📊 投票：今天马股（FBM KLCI）你怎么看？", options: ["上涨 📈", "横摆 ➖", "下跌 📉"] };
+  const used = new Set(recentNewsQ().map(nq));
+  if (d.poll && d.poll.question && !used.has(nq(d.poll.question))) return d.poll;
+  const bank = newsBank(d);
+  // rotate by date so consecutive days start from different angles, then skip anything asked recently
+  const seed = [...d.date].reduce((s, c) => s + c.charCodeAt(0), 0);
+  for (let i = 0; i < bank.length; i++){
+    const q = bank[(seed + i) % bank.length];
+    if (!used.has(nq(q.question))) return q;
+  }
+  return bank[seed % bank.length];
 }
 async function sendPoll(q, key){
   // channel polls are always anonymous; Telegram limits: question ≤300 chars, 2–10 options of ≤100 chars
