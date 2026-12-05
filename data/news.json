@@ -2,6 +2,225 @@
  "note": "每日马股速报。每天由排程任务根据公开新闻整理，摘要为 12Invest 自行撰写，每条附来源。",
  "days": [
   {
+   "kind": "weekly",
+   "date": "2026-12-05",
+   "title": "马股本周跌6.83点收1,582.41点，周一重返1,600点后四连跌；综指12月21日扩至50只成分股",
+   "market": {
+    "index": "FBM KLCI",
+    "range": "11月30日–12月4日",
+    "close": "1,582.41",
+    "change": "-6.83（-0.43%）",
+    "note": "综指周一在银行及公用事业股尾盘买盘带动下大涨20.16点，重返1,600点之上，但随后连续四个交易日遭获利了结，周五随区域股市走低收1,582.41点，较上周五的1,589.24点下跌6.83点。令吉兑美元仍徘徊在接近一年低点，周五跌股以747对337远多于涨股，市场情绪偏向谨慎。",
+    "source": {
+     "name": "The Star",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/04/bursa-malaysia-extends-losses-as-over-700-stocks-end-in-the-red"
+    }
+   },
+   "items": [
+    {
+     "tag": "IPO",
+     "title": "本周新股：Emits首日收涨12.5%，KK Mart获11.33倍超购、终价53仙",
+     "text": "Emits 周二（12月1日）登陆 ACE 市场，以16.5仙开盘，终场收18仙，较16仙招股价高12.5%。SCA Solutions 公众部分获2.67倍超购，订12月9日上市；KK Mart 公众部分获11.33倍超购，最终发售价定于53仙（最高价55仙），12月15日登陆主板；EMPG（28仙）周五抽签，12月21日上 ACE 市场；Unioleo 本周推出每股20仙的 ACE 市场新股，12月9日截止申购，12月22日挂牌。",
+     "tickers": [
+      "EMITS",
+      "SCA",
+      "KKMART",
+      "EMPG",
+      "UNIOLEO"
+     ],
+     "source": {
+      "name": "Dagang News",
+      "url": "https://www.dagangnews.com/article/terkini/ipo-kk-mart-terlebih-langgan-1133-kali-harga-akhir-ditetapkan-pada-53-sen-sesaham-78883"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "综指12月21日扩至50只成分股，Eco-Shop、Top Glove等20股入列",
+     "text": "马交所与富时罗素宣布，富时隆综指将于12月21日由30只扩大至50只成分股，新增20只股项先按最终权重的一半纳入，余下部分在2027年6月检讨时补足，扩容后指数覆盖约70.5%主板市值。入列名单包括 Eco-Shop、IJM、KPJ、森那美、Top Glove、安联银行、Dialog、Frontken、Inari、双威建筑、ViTrox 及 Westports 等；马交所、云顶大马、双威REIT、UWC 和 Yinson 列为后备。",
+     "tickers": [
+      "ECOSHOP",
+      "IJM",
+      "KPJ",
+      "SIME",
+      "TOPGLOV",
+      "ABMB",
+      "DIALOG",
+      "FRONTKN",
+      "GASMSIA",
+      "IGBREIT",
+      "INARI",
+      "MCEMENT",
+      "MPI",
+      "QL",
+      "SIMEPROP",
+      "SUNCON",
+      "TIMECOM",
+      "UTDPLT",
+      "VITROX",
+      "WPRTS",
+      "BURSA",
+      "GENM",
+      "SUNREIT",
+      "UWC",
+      "YINSON"
+     ],
+     "source": {
+      "name": "Malay Mail（Bernama）",
+      "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810"
+     }
+    },
+    {
+     "tag": "合约",
+     "title": "Cypark获 RM250 million 森州大型太阳能电站合约",
+     "text": "Cypark Resources 子公司获 SunPark (Pasir Panjang) 颁发价值 RM250 million 的 EPCC 合约，在波德申兴建一座99.99MWac的LSS5+大型太阳能电站，工期16个月；集团订单总额随之增至约 RM2.65 billion。",
+     "tickers": [
+      "CYPARK"
+     ],
+     "source": {
+      "name": "Business Today",
+      "url": "https://www.businesstoday.com.my/2026/12/01/cypark-secures-rm250-million-solar-contract-in-negeri-sembilan/"
+     }
+    },
+    {
+     "tag": "合约",
+     "title": "Kinergy获金务大工程 RM85.5 million 数据中心合约",
+     "text": "Kinergy Advancement 接获 Gamuda Engineering 颁发的两项数据中心相关合约，总值 RM85.5 million。",
+     "tickers": [
+      "KINERGY",
+      "GAMUDA"
+     ],
+     "source": {
+      "name": "Lumi News",
+      "url": "https://luminews.my/news/4917537"
+     }
+    },
+    {
+     "tag": "业绩",
+     "title": "MN Holdings首季净利增79%至 RM38.66 million",
+     "text": "MN Holdings 2027财年首季营业额由 RM214.09 million 增至 RM514.59 million，净利由 RM21.57 million 升至 RM38.66 million，主要受变电站工程业务带动；集团手握约 RM2.62 billion 订单。",
+     "tickers": [
+      "MNHLDG"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/30/mn-holdings039-1q-net-profit-rises-to-rm3866mil"
+     }
+    },
+    {
+     "tag": "业绩",
+     "title": "兴业银行第三季净利按年跌11.5%，多家研究机构下调目标价",
+     "text": "兴业银行第三季净利 RM800.4 million，按年跌11.5%，首九个月累计 RM2.5 billion。由于净利息赚幅受压、存款竞争激烈，丰隆研究、联昌研究及TA研究先后下调目标价，TA研究并将评级降至“持有”。",
+     "tickers": [
+      "RHBBANK"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/01/keen-deposit-competition-seen-to-weigh-on-rhb-bank"
+     }
+    },
+    {
+     "tag": "政策",
+     "title": "马交所公布NEXT30蓝图，四年科技开销最高 RM450 million",
+     "text": "马交所 NEXT30 路线图计划在2027至2030年间投入 RM350 million 至 RM450 million 科技资本开销，用于提升交易及结算系统并建立数字资产基础设施，目标2030年底大马股市总市值达 RM2.8 trillion 至 RM2.9 trillion。",
+     "tickers": [
+      "BURSA"
+     ],
+     "source": {
+      "name": "TNGlobal",
+      "url": "https://technode.global/2026/12/01/malaysia-to-develop-digital-asset-infrastructure-under-109m-technology-plan/"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "Zetrix AI再度逾期未付伊斯兰债券款项",
+     "text": "Zetrix AI 未能在11月30日支付两批 Sukuk Wakalah 共 RM2.87 million 款项；该公司11月6日已未能偿付 RM2 billion 伊斯兰债券计划下的 RM25 million，债券因违约面临解散事件。",
+     "tickers": [
+      "ZETRIX"
+     ],
+     "source": {
+      "name": "The Edge Malaysia",
+      "url": "https://theedgemalaysia.com/node/828138"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "第三季零售额按年跌1.8%，全年增长预测下调至2.4%",
+     "text": "大马零售集团（RGM）报告显示，第三季零售额按年下跌1.8%，远逊业者预期的增长4.7%，去年同期援助带来的高基数及8至10月烟霾为主因。RGM 将2026年零售增长预测由3.8%下调至2.4%。",
+     "tickers": [],
+     "source": {
+      "name": "Malay Mail",
+      "url": "https://www.malaymail.com/news/money/2026/12/03/economy-strong-wallets-tight-malaysian-retail-sales-shrink-18pc-in-q3-defying-robust-gdp-growth/245748"
+     }
+    },
+    {
+     "tag": "环球",
+     "title": "传英伟达暂停向大马等四国运送服务器，数据中心前景受关注",
+     "text": "据报道，英伟达已暂停向马来西亚及另外三个东南亚国家运送服务器，市场关注本地数据中心热潮会否降温，包括招聘、需求及大型投资计划可能受影响。",
+     "tickers": [],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/30/is-malaysia039s-data-centre-boom-already-over"
+     }
+    }
+   ],
+   "en": {
+    "title": "KLCI falls 6.83 points this week to 1,582.41, sliding for four days after reclaiming 1,600 on Monday; index to expand to 50 stocks on 21 December",
+    "note": "The KLCI jumped 20.16 points on Monday on late buying in banking and utility stocks to reclaim 1,600, but then fell for four straight sessions on profit-taking, closing Friday at 1,582.41 in line with weaker regional markets, down 6.83 points from the previous Friday's 1,589.24. The ringgit hovered near a one-year low against the US dollar and decliners outnumbered gainers 747 to 337 on Friday, keeping sentiment cautious.",
+    "items": [
+     {
+      "tagEn": "IPO",
+      "title": "IPO round-up: Emits closes 12.5% higher on debut; KK Mart 11.33 times oversubscribed, final price 53 sen",
+      "text": "Emits debuted on the ACE Market on Tuesday (1 December), opening at 16.5 sen and closing at 18 sen, 12.5% above its 16 sen IPO price. SCA Solutions' public portion was oversubscribed 2.67 times ahead of its 9 December listing; KK Mart's public portion was oversubscribed 11.33 times and its final price was set at 53 sen (from a maximum of 55 sen) ahead of its 15 December Main Market debut; EMPG (28 sen) balloted on Friday and lists on the ACE Market on 21 December; and Unioleo launched a 20 sen ACE Market IPO this week, with applications closing on 9 December and listing on 22 December."
+     },
+     {
+      "tagEn": "Market",
+      "title": "KLCI to expand to 50 constituents on 21 December; Eco-Shop, Top Glove among 20 additions",
+      "text": "Bursa Malaysia and FTSE Russell said the FBM KLCI will grow from 30 to 50 constituents on 21 December, with the 20 new stocks first added at half their final weight and the rest phased in at the June 2027 review, lifting the index's coverage to about 70.5% of Main Market capitalisation. Additions include Eco-Shop, IJM, KPJ, Sime Darby, Top Glove, Alliance Bank, Dialog, Frontken, Inari, Sunway Construction, ViTrox and Westports, with Bursa Malaysia, Genting Malaysia, Sunway REIT, UWC and Yinson on the reserve list."
+     },
+     {
+      "tagEn": "Contracts",
+      "title": "Cypark wins RM250 million large-scale solar contract in Negeri Sembilan",
+      "text": "A Cypark Resources unit won a RM250 million EPCC contract from SunPark (Pasir Panjang) to build a 99.99MWac LSS5+ solar plant in Port Dickson over 16 months, taking the group's order book to about RM2.65 billion."
+     },
+     {
+      "tagEn": "Contracts",
+      "title": "Kinergy wins RM85.5 million data centre jobs from Gamuda Engineering",
+      "text": "Kinergy Advancement received two data centre-related contracts worth RM85.5 million in total from Gamuda Engineering."
+     },
+     {
+      "tagEn": "Results",
+      "title": "MN Holdings' first-quarter net profit rises 79% to RM38.66 million",
+      "text": "MN Holdings' FY2027 first-quarter revenue rose to RM514.59 million from RM214.09 million and net profit climbed to RM38.66 million from RM21.57 million, driven by its substation engineering business; its order book stands at about RM2.62 billion."
+     },
+     {
+      "tagEn": "Results",
+      "title": "RHB Bank's third-quarter net profit falls 11.5%; research houses cut target prices",
+      "text": "RHB Bank earned RM800.4 million in the third quarter, down 11.5% year on year, for a nine-month total of RM2.5 billion. With net interest margins under pressure and stiff competition for deposits, Hong Leong, CIMB and TA research cut their target prices, and TA downgraded the stock to hold."
+     },
+     {
+      "tagEn": "Policy",
+      "title": "Bursa Malaysia unveils NEXT30 blueprint with up to RM450 million in tech spending",
+      "text": "Bursa Malaysia's NEXT30 roadmap plans RM350 million to RM450 million of technology capex over 2027–2030 to upgrade trading and settlement systems and build digital asset infrastructure, targeting a total Malaysian market capitalisation of RM2.8 trillion to RM2.9 trillion by end-2030."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Zetrix AI misses more sukuk payments",
+      "text": "Zetrix AI failed to pay RM2.87 million due on 30 November on two tranches of its Sukuk Wakalah, after missing a RM25 million payment under its RM2 billion sukuk programme on 6 November, leaving the notes facing a dissolution event."
+     },
+     {
+      "tagEn": "Market",
+      "title": "Third-quarter retail sales fall 1.8%; full-year growth forecast cut to 2.4%",
+      "text": "Retail Group Malaysia said third-quarter retail sales fell 1.8% year on year, well short of the 4.7% growth retailers expected, blaming a high base from last year's cash aid and the August–October haze. It cut its 2026 retail growth forecast to 2.4% from 3.8%."
+     },
+     {
+      "tagEn": "Global",
+      "title": "Nvidia reportedly halts server shipments to Malaysia and three other countries",
+      "text": "Nvidia has reportedly paused server shipments to Malaysia and three other Southeast Asian countries, raising questions over whether the local data centre boom is cooling, with hiring, demand and big investment plans possibly affected."
+     }
+    ]
+   }
+  },
+  {
    "date": "2026-12-04",
    "title": "马股周五跌13.64点收1,582.41点；综指12月21日扩至50只成分股，Eco-Shop、Top Glove等20股入列",
    "market": {
