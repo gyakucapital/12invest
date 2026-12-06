@@ -2,6 +2,135 @@
  "note": "每日马股速报。每天由排程任务根据公开新闻整理，摘要为 12Invest 自行撰写，每条附来源。",
  "days": [
   {
+   "date": "2026-12-07",
+   "title": "马股上周五跌13.64点收1,582.41点；美股AI抛售、美国芯片限制成本周焦点",
+   "market": {
+    "index": "FBM KLCI",
+    "date": "2026-12-04",
+    "close": "1,582.41",
+    "change": "-13.64（-0.85%）",
+    "breadth": "涨 337 / 跌 747 / 平 457",
+    "turnover": "29.8亿股，RM2.25 billion",
+    "note": "综指周五（12月4日）随区域股市普遍走低而连续第四个交易日下挫，全天介于1,578.48至1,600.76点，收跌13.64点，全周累计下跌6.83点；跌股以747对337远多于涨股，令吉兑美元仍徘徊在接近一年低点。",
+    "source": {
+     "name": "The Star",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/04/bursa-malaysia-extends-losses-as-over-700-stocks-end-in-the-red"
+    }
+   },
+   "items": [
+    {
+     "tag": "环球",
+     "title": "美股周五重挫，纳指跌2.37%，AI股抛售加剧",
+     "text": "美国三大指数上周五（12月4日）全线收低：道指跌0.77%至50,760.79点，标普500指数跌1.47%至7,297.07点，纳指重挫2.37%至24,186.78点；11个板块中有6个下跌，其中科技板块跌3.84%，医疗与房地产板块则逆市上涨。",
+     "tickers": [],
+     "source": {
+      "name": "The Star（Xinhua）",
+      "url": "https://www.thestar.com.my/news/world/2026/12/05/us-stocks-close-lower"
+     }
+    },
+    {
+     "tag": "政策",
+     "title": "美国芯片出口限制：首相指示贸工部及财政部评估冲击",
+     "text": "首相安华表示，美国针对半导体对华贸易的限制可能波及数以万计的本地员工，已指示贸工部长和第二财政部长直接与半导体业者了解影响，并称目前局势仍受控、谈判仍在进行。他已与新加坡总理黄循财讨论，并认为东盟应考虑采取共同立场；大马对美出口约值 RM100 billion。",
+     "tickers": [],
+     "source": {
+      "name": "Malay Mail",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/06/us-chip-export-curbs-anwar-orders-miti-finance-ministry-to-assess-impact-as-thousands-of-workers-could-feel-the-pinch/246190"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "本周焦点：美联储周三议息、周四公布通胀数据",
+     "text": "Rakuten Trade 股票研究副总裁方百龄预计，本周综指将在1,570至1,600点之间波动，1,600点为即时阻力；他指出近期买盘动能转弱，外围环境要求投资者更具选择性，偏向盈利前景改善、估值吸引的公司。本周重点包括美联储周三的利率决议及周四的美国通胀数据。",
+     "tickers": [],
+     "source": {
+      "name": "The Star（Bernama）",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/06/bursa-malaysia-expected-to-trade-cautiously-from-monday-dec-7-amid-us-data-and-fed-decision"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "上周中小型股逆势走强，ACE指数周涨180点",
+     "text": "尽管综指上周累计下跌6.83点，FBM ACE 指数全周大涨180.71点至4,835.38点，FBM Mid 70 指数涨439.50点至16,458.24点，金融服务指数涨39.80点；种植指数则跌239.77点至8,565.37点。上周总成交量157亿股，值 RM14.04 billion。",
+     "tickers": [],
+     "source": {
+      "name": "The Star（Bernama）",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/06/bursa-malaysia-expected-to-trade-cautiously-from-monday-dec-7-amid-us-data-and-fed-decision"
+     }
+    },
+    {
+     "tag": "IPO",
+     "title": "本周新股：SCA Solutions周三上市，Unioleo同日截止申购",
+     "text": "SCA Solutions 公众部分获2.67倍超购，订12月9日（周三）上市；Unioleo 每股20仙的 ACE 市场新股同日截止申购，12月22日挂牌。KK Mart 以53仙终价于12月15日登陆主板，EMPG 则订12月21日上 ACE 市场。",
+     "tickers": [
+      "SCA",
+      "UNIOLEO",
+      "KKMART",
+      "EMPG"
+     ],
+     "source": {
+      "name": "Dagang News",
+      "url": "https://www.dagangnews.com/article/terkini/ipo-kk-mart-terlebih-langgan-1133-kali-harga-akhir-ditetapkan-pada-53-sen-sesaham-78883"
+     }
+    },
+    {
+     "tag": "环球",
+     "title": "美国就业意外萎缩，日韩股市上周五重挫",
+     "text": "美国11月非农就业意外减少6,000个职位，远逊预期的增加9万个，市场同时忧虑AI投资回报，英伟达盘中一度跌逾8%。日本日经225指数上周五跌2.7%，韩国Kospi指数重挫5%；美国10年期国债收益率由5.07%降至5.00%，市场仍普遍预期美联储本周升息。",
+     "tickers": [],
+     "source": {
+      "name": "Anchorage Daily News（AP）",
+      "url": "https://www.adn.com/business-economy/2026/12/04/nvidia-other-ai-stocks-drag-down-wall-street-even-as-most-stocks-rise/"
+     }
+    }
+   ],
+   "en": {
+    "title": "KLCI fell 13.64 points to 1,582.41 on Friday; Wall Street's AI sell-off and US chip curbs in focus this week",
+    "note": "The KLCI fell for a fourth straight session on Friday (Dec 4) amid a broad regional sell-off, trading between 1,578.48 and 1,600.76 before closing 13.64 points lower, for a weekly loss of 6.83 points. Losers outnumbered gainers 747 to 337, while the ringgit hovered near a one-year low against the US dollar.",
+    "items": [
+     {
+      "tagEn": "Global",
+      "title": "Wall Street slumps on Friday; Nasdaq falls 2.37% as AI sell-off deepens",
+      "text": "All three major US indices closed lower on Friday (Dec 4): the Dow fell 0.77% to 50,760.79, the S&P 500 lost 1.47% to 7,297.07 and the Nasdaq slid 2.37% to 24,186.78. Six of 11 sectors ended lower, led by technology (-3.84%), while healthcare and real estate gained."
+     },
+     {
+      "tagEn": "Policy",
+      "title": "US chip export curbs: PM orders MITI and Finance Ministry to assess impact",
+      "text": "Prime Minister Anwar Ibrahim said US restrictions on semiconductor trade with China could affect tens of thousands of local workers, and he has asked the MITI minister and the second finance minister to ask chipmakers directly about the impact. He said the situation remains under control with negotiations ongoing, has discussed it with Singapore PM Lawrence Wong, and believes ASEAN should consider a common position. Malaysia's exports to the US are worth about RM100 billion."
+     },
+     {
+      "tagEn": "Market",
+      "title": "Week ahead: Fed decision on Wednesday, US inflation data on Thursday",
+      "text": "Rakuten Trade's Thong Pak Leng expects the KLCI to trade between 1,570 and 1,600 this week, with 1,600 as immediate resistance. He noted weakening buying momentum and urged a more selective approach favouring companies with improving earnings and attractive valuations. Key events are the Fed rate decision on Wednesday and US inflation data on Thursday."
+     },
+     {
+      "tagEn": "Market",
+      "title": "Small caps outperformed last week; ACE index up 180 points",
+      "text": "While the KLCI lost 6.83 points last week, the FBM ACE Index jumped 180.71 points to 4,835.38 and the FBM Mid 70 rose 439.50 points to 16,458.24; the financial services index gained 39.80 points, while plantations fell 239.77 points to 8,565.37. Weekly turnover was 15.70 billion shares worth RM14.04 billion."
+     },
+     {
+      "tagEn": "IPO",
+      "title": "IPOs this week: SCA Solutions lists Wednesday as Unioleo's offer closes",
+      "text": "SCA Solutions, whose public portion was 2.67 times oversubscribed, lists on Dec 9 (Wednesday), the same day Unioleo's 20-sen ACE Market IPO closes ahead of its Dec 22 listing. KK Mart debuts on the Main Market on Dec 15 at a final price of 53 sen, and EMPG lists on the ACE Market on Dec 21."
+     },
+     {
+      "tagEn": "Global",
+      "title": "US payrolls unexpectedly shrink; Japan and Korea slump on Friday",
+      "text": "US employers cut 6,000 jobs on net last month, against expectations of a 90,000 gain, while worries over returns on AI spending sent Nvidia down more than 8% at one point. Japan's Nikkei 225 fell 2.7% and South Korea's Kospi tumbled 5% on Friday; the US 10-year Treasury yield eased to 5.00% from 5.07%, though the Fed is still widely expected to raise rates this week."
+     }
+    ]
+   },
+   "poll": {
+    "question": "📊 投票：美国芯片限制+AI抛售，本周哪个最牵动马股？",
+    "options": [
+     "美国芯片出口限制 🇺🇸",
+     "美联储周三议息 🏦",
+     "AI股抛售潮 🤖",
+     "都还好，看个股 🔍"
+    ]
+   }
+  },
+  {
    "kind": "weekly",
    "date": "2026-12-05",
    "title": "马股本周跌6.83点收1,582.41点，周一重返1,600点后四连跌；综指12月21日扩至50只成分股",
