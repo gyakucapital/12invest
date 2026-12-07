@@ -2,6 +2,157 @@
  "note": "每日马股速报。每天由排程任务根据公开新闻整理，摘要为 12Invest 自行撰写，每条附来源。",
  "days": [
   {
+   "date": "2026-12-08",
+   "title": "综指连跌五天挫17.01点收1,565.40点；美股科技股续挫，美联储今明两天议息",
+   "market": {
+    "index": "FBM KLCI",
+    "date": "2026-12-07",
+    "close": "1,565.40",
+    "change": "-17.01（-1.07%）",
+    "breadth": "涨 350 / 跌 693 / 平 502",
+    "turnover": "27.1亿股，RM2.04 billion",
+    "note": "综指周一（12月7日）高开后掉头，全天介于1,561.41至1,584.04点，收跌17.01点，为连续第五个交易日下滑；马银行、大众银行、国家能源及联昌等权值股走低，金融指数跌270.72点。Rakuten Trade 指出AI投资忧虑、美国非农意外萎缩及10年期美债收益率企于5%以上打击情绪，预计本周综指在1,550至1,580点间波动。",
+    "source": {
+     "name": "The Star（Bernama）",
+     "url": "https://www.thestar.com.my/business/2026/12/07/bursa-malaysia-ends-lower-amid-subdued-trading"
+    }
+   },
+   "items": [
+    {
+     "tag": "环球",
+     "title": "美股周一全线下跌，纳指跌1.49%，特斯拉、英伟达重挫",
+     "text": "美国三大指数周一（12月7日）收低：道指跌0.67%至50,420.61点，标普500指数跌1.02%至7,222.54点，纳指跌1.49%至23,826.04点。特斯拉在与SpaceX合并谈判终止后暴跌10.37%，英伟达因延迟提交季报跌5.76%，费城半导体相关的SOXX指数跌4.17%。",
+     "tickers": [],
+     "source": {
+      "name": "The Company Chronicle",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-1-percent-tesla-10-percent-nvidia-5-8-percent-december-7-2026"
+     }
+    },
+    {
+     "tag": "环球",
+     "title": "美联储周三议息，市场普遍预期升息25基点",
+     "text": "美联储本周举行议息会议，市场普遍预期周三宣布升息25个基点；美国11月通胀数据周四出炉。英伟达须在周三前提交延迟的季报（10-Q），总裁黄仁勋周四将出席美国众议院情报委员会闭门听证。",
+     "tickers": [],
+     "source": {
+      "name": "Kitco（Reuters）",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-07/stocks-fall-nvidia-earnings-fed-meeting"
+     }
+    },
+    {
+     "tag": "合约",
+     "title": "ES Sunlogy 旗下子公司获国能 RM57.47 million 合约",
+     "text": "ES Sunlogy 通过独资子公司 Savelite Engineering 获国家能源颁发价值 RM57.47 million 的合约，为英特尔槟城厂兴建275kV变电站（GIS）及大宗供电设施，工期540天，自12月4日起算。该子公司早前也曾获国能一项 RM12.72 million 的输电工程。",
+     "tickers": [
+      "SUNLOGY",
+      "TENAGA"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/07/es-sunlogy-unit-bags-rm5747mil-tnb-contract"
+     }
+    },
+    {
+     "tag": "合约",
+     "title": "WCT 获 RM388.4 million 南北大道柔佛段扩宽工程",
+     "text": "WCT 获得价值 RM388.4 million 的南北大道柔佛路段扩宽工程合约，订2026年12月动工，36个月内完成。",
+     "tickers": [
+      "WCT"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/07/trading-ideas-yinson-batu-kawan-lion-wct-ql-zetrix-capital-a-airasia-privasia-ptt-nexg-orkim-permaju-kk-mart-hb-global"
+     }
+    },
+    {
+     "tag": "扩张",
+     "title": "QL 颁发 RM332.9 million 霹雳食品园建筑合约",
+     "text": "QL Resources 为位于霹雳的 QL InnoFood Park 颁发价值 RM332.9 million 的建筑合约，该项目属于集团 RM1.3 billion 扩张计划的一部分。",
+     "tickers": [
+      "QL"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/07/trading-ideas-yinson-batu-kawan-lion-wct-ql-zetrix-capital-a-airasia-privasia-ptt-nexg-orkim-permaju-kk-mart-hb-global"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "Lion Industries 拟以 RM394.9 million 脱售闲置万津铁厂",
+     "text": "Lion Industries 建议以 RM394.9 million 现金脱售位于万津（Banting）的闲置炼铁厂，预计可录得约 RM332.4 million 一次性收益，交易仍须获股东批准。",
+     "tickers": [
+      "LIONIND"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/07/trading-ideas-yinson-batu-kawan-lion-wct-ql-zetrix-capital-a-airasia-privasia-ptt-nexg-orkim-permaju-kk-mart-hb-global"
+     }
+    },
+    {
+     "tag": "IPO",
+     "title": "SCA Solutions 明天上市，EMPG 公众部分获1.54倍超购",
+     "text": "SCA Solutions 以每股28仙于12月9日（周三）登陆 ACE 市场，其公众部分早前获2.67倍超购；同日也是 Unioleo 每股20仙新股的截止申购日。EMPG 的公众部分获1.54倍超购，订12月21日上 ACE 市场。",
+     "tickers": [
+      "SCA",
+      "UNIOLEO",
+      "EMPG"
+     ],
+     "source": {
+      "name": "Max-Infos",
+      "url": "https://www.max-infos.com/2026/12/07/ipo-empg-group-berhad-terlebih-langgan-1-54-kali-sedia-disenarai-di-pasaran-ace-21-disember/"
+     }
+    }
+   ],
+   "en": {
+    "title": "KLCI falls 17.01 points to 1,565.40 in fifth straight loss; US tech slides further as the Fed meets",
+    "note": "The KLCI opened higher on Monday (Dec 7) but reversed to trade between 1,561.41 and 1,584.04, closing 17.01 points lower for a fifth straight losing session. Heavyweights Maybank, Public Bank, Tenaga and CIMB fell, and the financial services index lost 270.72 points. Rakuten Trade cited AI investment worries, an unexpected contraction in US payrolls and the 10-year US Treasury yield staying above 5%, and expects the KLCI to trade between 1,550 and 1,580 this week.",
+    "items": [
+     {
+      "tagEn": "Global",
+      "title": "Wall Street falls across the board on Monday; Nasdaq down 1.49% as Tesla and Nvidia slump",
+      "text": "All three major US indices closed lower on Monday (Dec 7): the Dow fell 0.67% to 50,420.61, the S&P 500 lost 1.02% to 7,222.54 and the Nasdaq slid 1.49% to 23,826.04. Tesla tumbled 10.37% after merger talks with SpaceX ended, Nvidia dropped 5.76% over its delayed quarterly filing, and the SOXX semiconductor ETF fell 4.17%."
+     },
+     {
+      "tagEn": "Global",
+      "title": "Fed decision due Wednesday, with a 25bp hike widely expected",
+      "text": "The Federal Reserve meets this week, with markets widely expecting a 25-basis-point rate hike on Wednesday; US November inflation data is due on Thursday. Nvidia must file its delayed 10-Q by Wednesday, and CEO Jensen Huang will appear at a closed-door House Intelligence Committee session on Thursday."
+     },
+     {
+      "tagEn": "Contract",
+      "title": "ES Sunlogy unit wins RM57.47 million TNB contract",
+      "text": "ES Sunlogy, via wholly owned Savelite Engineering, won a RM57.47 million contract from Tenaga Nasional to build a 275kV switching station (GIS) and bulk power supply for Intel's Penang operations. The 540-day job started on Dec 4. The unit earlier won a RM12.72 million TNB transmission job."
+     },
+     {
+      "tagEn": "Contract",
+      "title": "WCT wins RM388.4 million North-South Expressway widening job in Johor",
+      "text": "WCT secured a RM388.4 million contract to widen a Johor stretch of the North-South Expressway. Work begins in December 2026 and is to be completed within 36 months."
+     },
+     {
+      "tagEn": "Expansion",
+      "title": "QL awards RM332.9 million construction contract for Perak food park",
+      "text": "QL Resources awarded a RM332.9 million construction contract for QL InnoFood Park in Perak, part of the group's RM1.3 billion expansion plan."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Lion Industries proposes RM394.9 million sale of idle Banting iron plant",
+      "text": "Lion Industries proposed to sell its idle iron plant in Banting for RM394.9 million cash, with an estimated one-off gain of about RM332.4 million. The deal requires shareholder approval."
+     },
+     {
+      "tagEn": "IPO",
+      "title": "SCA Solutions lists tomorrow; EMPG public portion 1.54 times oversubscribed",
+      "text": "SCA Solutions debuts on the ACE Market on Dec 9 (Wednesday) at 28 sen a share after its public portion was 2.67 times oversubscribed; the same day, Unioleo's 20-sen IPO closes. EMPG's public portion was 1.54 times oversubscribed, ahead of its Dec 21 ACE Market listing."
+     }
+    ]
+   },
+   "poll": {
+    "question": "📊 投票：Lion Industries 拟以 RM394.9 million 卖掉闲置万津铁厂，你怎么看？",
+    "options": [
+     "盘活闲置资产 👍",
+     "一次性收益而已 🤷",
+     "更关心钱怎么用 💰"
+    ]
+   }
+  },
+  {
    "date": "2026-12-07",
    "title": "马股上周五跌13.64点收1,582.41点；美股AI抛售、美国芯片限制成本周焦点",
    "market": {
