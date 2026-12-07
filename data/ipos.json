@@ -607,7 +607,13 @@
    ],
    "checked": "2026-12-07",
    "ballot": "2026-12-04",
-   "code": "0488"
+   "code": "0488",
+   "result": {
+    "oversub": 1.54,
+    "sources": [
+     "https://www.max-infos.com/2026/12/07/ipo-empg-group-berhad-terlebih-langgan-1-54-kali-sedia-disenarai-di-pasaran-ace-21-disember/"
+    ]
+   }
   },
   {
    "ticker": "UNIOLEO",
