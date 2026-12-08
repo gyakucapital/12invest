@@ -2,6 +2,138 @@
  "note": "每日马股速报。每天由排程任务根据公开新闻整理，摘要为 12Invest 自行撰写，每条附来源。",
  "days": [
   {
+   "date": "2026-12-09",
+   "title": "综指连跌六天挫18.10点收1,547.30点；SCA Solutions 今天上市，美联储今晚议息",
+   "market": {
+    "index": "FBM KLCI",
+    "date": "2026-12-08",
+    "close": "1,547.30",
+    "change": "-18.10（-1.15%）",
+    "breadth": "涨 348 / 跌 613 / 平 536",
+    "turnover": "24.7亿股，RM2.22 billion",
+    "note": "综指周二（12月8日）全天介于1,542.68至1,568.49点之间，收跌18.10点，连续第六个交易日下滑，与区域股市普遍走高背道而驰；种植指数重挫285.18点，原棕油价格走低及库存料增加拖累种植股，马银行、大众银行、联昌、IHH 及国家能源等权值股也走低。Rakuten Trade 认为区域情绪改善下抛压仍持续，反映投资信心疲弱，市场在美联储议息前保持谨慎。",
+    "source": {
+     "name": "Malay Mail（Bernama）",
+     "url": "https://www.malaymail.com/news/money/2026/12/08/bursa-malaysia-falls-for-sixth-straight-day-as-klci-drops-115pc-to-154730-while-regional-markets-rise/246491"
+    }
+   },
+   "items": [
+    {
+     "tag": "环球",
+     "title": "美股周二反弹，纳指涨0.84%，道指结束三连跌",
+     "text": "美国三大指数周二（12月8日）收高：道指涨0.63%至50,738.80点，标普500指数涨0.48%至7,257.08点，纳指涨0.84%至24,026.11点；网络安全股领涨，特斯拉再跌约0.9%。",
+     "tickers": [],
+     "source": {
+      "name": "Vista Partners",
+      "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+     }
+    },
+    {
+     "tag": "环球",
+     "title": "美联储今晚公布议息结果，市场预期升息25基点",
+     "text": "美联储将于美国时间周三下午公布利率决定，联邦基金期货反映约95%概率升息25个基点，把目标区间调高至4.00%至4.25%；市场更关注点阵图透露的2027年利率走向。",
+     "tickers": [],
+     "source": {
+      "name": "Vista Partners",
+      "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+     }
+    },
+    {
+     "tag": "IPO",
+     "title": "SCA Solutions 今天以每股28仙登陆 ACE 市场",
+     "text": "机电工程服务商 SCA Solutions 今天上市，发售价28仙，初始市值约 RM159.5 million，公开发售集资 RM31.9 million，其中 RM26.4 million 用于业务扩张及营运资金。截至2026年9月杪九个月，净利 RM12.5 million，营业额 RM84.9 million；今天也是 Unioleo 新股截止申购日。",
+     "tickers": [
+      "SCA",
+      "UNIOLEO"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/04/sca-solutions-eyes-higher-value-projects-ahead-of-ace-market-listing"
+     }
+    },
+    {
+     "tag": "合约",
+     "title": "Vantris Energy 联营公司获巴西国油 RM1.78 billion 合约",
+     "text": "Vantris Energy 与 Paratus Energy Services 各持50%的合伙企业旗下 Seagems Offshore，获巴西国家石油公司颁发价值4.27亿美元（约 RM1.78 billion）的铺管支援船合约，以 Seagems Jade 船提供海底工程及安装服务，为期四年，约于2028年1月开始。",
+     "tickers": [
+      "VANTNRG"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/08/vantris-jv-bags-rm178bil-pipe-laying-support-contract-in-brazil"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "HCK Capital 拟以 RM60 million 脱售 Privilege Consortium 50%股权",
+     "text": "HCK Capital 子公司拟以 RM60 million 现金，把 Privilege Consortium 的50%股权售予 Oakfine Development，料录得约 RM63.97 million 收益；所得款项中 RM30 million 用于产业发展、RM10 million 还贷、RM20 million 作营运资金，负债率料从0.79倍降至0.68倍。",
+     "tickers": [
+      "HCK"
+     ],
+     "source": {
+      "name": "The Star（Bernama）",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/08/hck-capital-to-sell-50-privilege-consortium-stake-for-rm60mil"
+     }
+    },
+    {
+     "tag": "合约",
+     "title": "Haily 旗下子公司获云顶产业 RM28.8 million 古来建筑合约",
+     "text": "Haily Group 独资子公司 Haily Construction 获 Genting Property 颁发价值 RM28.8 million 的合约，在柔佛古来兴建120间双层排屋及一座国能变电站，2027年6月1日接手工地，2028年8月31日竣工。",
+     "tickers": [
+      "HAILY"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/08/haily-unit-bags-rm288mil-construction-job-in-kulai"
+     }
+    }
+   ],
+   "en": {
+    "title": "KLCI drops 18.10 points to 1,547.30 in sixth straight loss; SCA Solutions debuts today as the Fed decides tonight",
+    "note": "The KLCI traded between 1,542.68 and 1,568.49 on Tuesday (Dec 8) and closed 18.10 points lower, its sixth straight decline, bucking mostly higher regional markets. The plantation index slumped 285.18 points on lower crude palm oil prices and expectations of higher inventories, while heavyweights Maybank, Public Bank, CIMB, IHH and Tenaga also fell. Rakuten Trade said persistent selling despite better regional sentiment reflects weak investor confidence, with the market cautious ahead of the Fed decision.",
+    "items": [
+     {
+      "tagEn": "Global",
+      "title": "Wall Street rebounds on Tuesday; Nasdaq up 0.84% and the Dow ends a three-day slide",
+      "text": "All three major US indices closed higher on Tuesday (Dec 8): the Dow rose 0.63% to 50,738.80, the S&P 500 gained 0.48% to 7,257.08 and the Nasdaq added 0.84% to 24,026.11. Cybersecurity stocks led, while Tesla slipped about 0.9% more."
+     },
+     {
+      "tagEn": "Global",
+      "title": "Fed decision due tonight, with a 25bp hike expected",
+      "text": "The Federal Reserve announces its rate decision on Wednesday afternoon US time. Fed funds futures price about a 95% chance of a 25-basis-point hike to a 4.00%-4.25% target range, and markets are watching the dot plot for the 2027 rate path."
+     },
+     {
+      "tagEn": "IPO",
+      "title": "SCA Solutions lists on the ACE Market today at 28 sen",
+      "text": "M&E engineering firm SCA Solutions debuts today at 28 sen a share, for an initial market cap of about RM159.5 million. Its public issue raised RM31.9 million, of which RM26.4 million goes to expansion and working capital. For the nine months to September 2026 it earned RM12.5 million on revenue of RM84.9 million. Today is also the closing date for Unioleo's IPO applications."
+     },
+     {
+      "tagEn": "Contract",
+      "title": "Vantris Energy JV wins RM1.78 billion Petrobras contract",
+      "text": "Seagems Offshore, under a 50:50 partnership between Vantris Energy and Paratus Energy Services, won a US$427 million (about RM1.78 billion) pipe-laying support vessel contract from Petrobras. The Seagems Jade will provide subsea engineering and installation services for four years from around January 2028."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "HCK Capital to sell 50% of Privilege Consortium for RM60 million",
+      "text": "An HCK Capital unit will sell a 50% stake in Privilege Consortium to Oakfine Development for RM60 million cash, with an estimated gain of about RM63.97 million. Of the proceeds, RM30 million goes to property development, RM10 million to repaying borrowings and RM20 million to working capital; gearing is expected to fall from 0.79 to 0.68 times."
+     },
+     {
+      "tagEn": "Contract",
+      "title": "Haily unit wins RM28.8 million Kulai building job from Genting Property",
+      "text": "Haily Group's wholly owned Haily Construction won a RM28.8 million contract from Genting Property to build 120 double-storey terrace houses and a TNB substation in Kulai, Johor. Site possession is on June 1, 2027, with completion by Aug 31, 2028."
+     }
+    ]
+   },
+   "poll": {
+    "question": "📊 投票：SCA Solutions 今天以28仙上市，你猜首日收盘会？",
+    "options": [
+     "高过 28 仙 📈",
+     "刚好 28 仙 ➖",
+     "跌破 28 仙 📉"
+    ]
+   }
+  },
+  {
    "date": "2026-12-08",
    "title": "综指连跌五天挫17.01点收1,565.40点；美股科技股续挫，美联储今明两天议息",
    "market": {
