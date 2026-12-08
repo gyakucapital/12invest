@@ -653,6 +653,22 @@
     "https://ipomalaysia.com/ipo/advance"
    ],
    "checked": "2026-12-08"
+  },
+  {
+   "ticker": "ATA",
+   "name": "ATA",
+   "company": "Advance Technologies Asia Berhad",
+   "board": "ACE Market",
+   "price": "RM0.23",
+   "cap": "约 RM104.42m",
+   "open": "2026-12-07",
+   "close": "2026-12-28",
+   "ballot": "2026-12-30",
+   "listing": "2027-01-11",
+   "sources": [
+    "Advance Technologies Asia Berhad prospectus dated 7 December 2026"
+   ],
+   "checked": "2026-12-08"
   }
  ]
 }
