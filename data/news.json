@@ -2,6 +2,160 @@
  "note": "每日马股速报。每天由排程任务根据公开新闻整理，摘要为 12Invest 自行撰写，每条附来源。",
  "days": [
   {
+   "date": "2026-12-10",
+   "title": "综指连跌七天挫8.51点收1,538.79点；美联储升息并暗示明年再升，Zetrix AI 股息案今天过堂",
+   "market": {
+    "index": "FBM KLCI",
+    "date": "2026-12-09",
+    "close": "1,538.79",
+    "change": "-8.51（-0.55%）",
+    "breadth": "涨 319 / 跌 663 / 平 485",
+    "turnover": "25.3亿股，RM2.29 billion",
+    "note": "综指周三（12月9日）全天介于1,531.04至1,545.02点之间，收跌8.51点，连续第七个交易日下滑；投资者在美联储议息前保持观望，加上AI相关忧虑未散，区域股市也多数走低。花莎尼、荷兰乳业、MPI 及马化控股等领跌，雀巢、联合种植、吉隆坡甲洞及 Press Metal 则逆市走高；首日上市的 SCA Solutions 跌8.93%至25.5仙。令吉兑美元微跌0.11%至4.1505。",
+    "source": {
+     "name": "The Star",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/09/bursa-malaysia-sees-red-as-investors-brace-for-us-rate-hike"
+    }
+   },
+   "items": [
+    {
+     "tag": "环球",
+     "title": "美联储升息25基点至4.00%至4.25%，暗示2027年至少再升两次",
+     "text": "美联储周三一致投票升息25个基点，把联邦基金利率目标区间调高至4.00%至4.25%，为今年第二次升息；点阵图显示2027年至少还有两次升息。美股收市几乎持平：道指微跌0.01%至50,735.17点，标普500指数微涨0.01%至7,258.07点，纳指涨0.16%至24,063.38点；美光涨11.13%，美国10年期公债收益率报4.937%。",
+     "tickers": [],
+     "source": {
+      "name": "Vista Partners",
+      "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "Zetrix AI 未派 RM105.2 million 股息案，今天法庭过堂",
+     "text": "大马交易所起诉 Zetrix AI 及其股票过户处子公司 GAP Advisory，指其未支付每股2.89仙、原定11月23日派发的股息，涉及50个股东户口共 RM105.2 million；交易所寻求宣判违反主板上市条例并下令两个工作日内付款，案件今天（12月10日）过堂。Zetrix AI 股价报5仙，今年来累跌93.8%。",
+     "tickers": [
+      "ZETRIX"
+     ],
+     "source": {
+      "name": "The Edge Malaysia",
+      "url": "https://theedgemalaysia.com/node/828971"
+     }
+    },
+    {
+     "tag": "扩张",
+     "title": "Proton 明年产能扩大50%，2027年销量目标27万辆",
+     "text": "DRB-HICOM 持股50.1%的宝腾（Proton），丹绒马林厂将于2027年首季暂停运作进行升级，产能（现为每年25万辆）将扩大50%；今年头11个月售出202,668辆，全年料约22万辆，2027年目标27万辆，并计划未来五年再投资 RM5 billion。",
+     "tickers": [
+      "DRBHCOM"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/proton-to-raise-production-capacity-by-50-next-year"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "Sime Darby 推三年计划 DRIVE29，目标2029财年核心净利 RM2 billion",
+     "text": "Sime Darby 的 DRIVE29 计划目标在2029财年（截至6月30日）取得 RM2 billion 核心净利及10%核心股本回酬率，2026财年基数为 RM1.55 billion 及8%；集团计划变现部分产业及非核心资产，每年资本开销低于 RM1 billion。",
+     "tickers": [
+      "SIME"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/sime-darby-banks-on-drive29-to-boost-returns"
+     }
+    },
+    {
+     "tag": "政策",
+     "title": "报道：大马同意美方要求，RM2 billion AI 项目选用美国阵营",
+     "text": "彭博报道指，大马已同意美国就一项 RM2 billion 主权人工智能项目提出的要求，由 IBM、Nvidia 及亚马逊云端服务（AWS）等组成的美国财团参与；美方将为第二个主权 AI 计划提供5,000万美元，大马或同时运作两套系统。",
+     "tickers": [],
+     "source": {
+      "name": "The Star（Bloomberg）",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/malaysia-said-to-grant-us-request-on-ai-project-to-counter-china"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "CelcomDigi 联手 AWS，向用户推出 AI 助手 Quick",
+     "text": "CelcomDigi 与亚马逊云端服务合作，向旗下2,000万名用户提供 AI 助手 AWS Quick，并称是美国以外首家提供该服务的电讯商；具体功能及配套将稍后公布。",
+     "tickers": [
+      "CDB"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/celcomdigi-partners-aws-to-bring-ai-assistant-quick-to-malaysian-users"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "本地科技股较近期高位跌约21%，HLIB 料明年盈利增38%",
+     "text": "丰隆研究指本地科技股较近期高位回落约21%，环球同业跌约36%，预计不包括电子制造服务（EMS）的本地科技股盈利在2027及2028年分别增长38%及22%；Inari 因光通讯新业务开办成本逊预期，Greatech 订单达创新高的 RM2 billion。风险包括2028年AI开销不确定、美国芯片出口限制及美债收益率走高。",
+     "tickers": [
+      "INARI",
+      "GREATEC",
+      "VITROX",
+      "UNISEM",
+      "FRONTKN",
+      "DNEX"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/tech-stocks-look-beyond-ai-jitters"
+     }
+    }
+   ],
+   "en": {
+    "title": "KLCI falls 8.51 points to 1,538.79 in seventh straight loss; Fed hikes and signals more, Zetrix AI dividend case in court today",
+    "note": "The KLCI traded between 1,531.04 and 1,545.02 on Wednesday (Dec 9) and closed 8.51 points lower, its seventh straight decline, as investors stayed cautious ahead of the Fed decision amid lingering AI concerns, with most regional markets also lower. F&N, Dutch Lady, MPI and Malayan Cement led the decliners, while Nestle, United Plantations, KLK and Press Metal gained. SCA Solutions fell 8.93% to 25.5 sen on its debut, and the ringgit eased 0.11% to 4.1505 against the US dollar.",
+    "items": [
+     {
+      "tagEn": "Global",
+      "title": "Fed hikes 25bp to 4.00%-4.25% and signals at least two more hikes in 2027",
+      "text": "The Fed voted unanimously on Wednesday to raise the fed funds target range by 25 basis points to 4.00%-4.25%, its second hike this year, with the dot plot pointing to at least two more in 2027. US stocks ended nearly flat: the Dow slipped 0.01% to 50,735.17, the S&P 500 edged up 0.01% to 7,258.07 and the Nasdaq rose 0.16% to 24,063.38. Micron jumped 11.13% and the 10-year Treasury yield stood at 4.937%."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Zetrix AI's RM105.2 million unpaid dividend case comes up in court today",
+      "text": "Bursa Malaysia has sued Zetrix AI and its share-registrar unit GAP Advisory over the unpaid 2.89 sen dividend due Nov 23, involving RM105.2 million across 50 shareholder accounts. Bursa seeks a declaration of a Main Market Listing Requirements breach and an order to pay within two working days; case management is today (Dec 10). The stock last closed at 5 sen, down 93.8% year to date."
+     },
+     {
+      "tagEn": "Expansion",
+      "title": "Proton to lift capacity by 50% next year, targets 270,000 sales in 2027",
+      "text": "Proton, 50.1% owned by DRB-HICOM, will temporarily shut its Tanjung Malim plant in 1Q2027 for upgrades that lift its 250,000-unit annual capacity by 50%. It sold 202,668 units in the first 11 months, expects about 220,000 for 2026, targets 270,000 in 2027 and plans another RM5 billion investment over five years."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Sime Darby's DRIVE29 plan targets RM2 billion core net profit by FY2029",
+      "text": "Sime Darby's three-year DRIVE29 plan targets core net profit of RM2 billion and core ROE of 10% by FY2029 (ending June 30), from RM1.55 billion and 8% in FY2026. It plans to monetise selected property and non-core assets, with annual capex below RM1 billion."
+     },
+     {
+      "tagEn": "Policy",
+      "title": "Report: Malaysia grants US request on RM2 billion AI project",
+      "text": "Bloomberg reported that Malaysia has agreed to a US request on a RM2 billion sovereign AI project involving a US-led consortium of IBM, Nvidia and Amazon Web Services. The US would provide US$50 million for a second sovereign AI initiative, and Malaysia may run two separate systems."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "CelcomDigi teams up with AWS to offer AI assistant Quick",
+      "text": "CelcomDigi is working with Amazon Web Services to offer the AWS Quick AI assistant to its 20 million customers, saying it is the first telco outside the US to do so. Features and packages will be announced later."
+     },
+     {
+      "tagEn": "Market",
+      "title": "Local tech stocks about 21% off recent highs; HLIB sees 38% earnings growth next year",
+      "text": "HLIB Research said local tech stocks are about 21% below recent highs versus 36% for global peers, and expects ex-EMS earnings to grow 38% in 2027 and 22% in 2028. Inari missed expectations on datacom photonics start-up costs, while Greatech's order book hit a record RM2 billion. Risks include uncertain 2028 AI spending, US chip export curbs and higher Treasury yields."
+     }
+    ]
+   },
+   "poll": {
+    "question": "📊 投票：Proton 喊出2028年超越 Perodua 当一哥，你觉得？",
+    "options": [
+     "2028年做得到 🏆",
+     "要更久才行 ⏳",
+     "Perodua 稳坐一哥 🛡️",
+     "两个都不关我事 🛵"
+    ]
+   }
+  },
+  {
    "date": "2026-12-09",
    "title": "综指连跌六天挫18.10点收1,547.30点；SCA Solutions 今天上市，美联储今晚议息",
    "market": {
