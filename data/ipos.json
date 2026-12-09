@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "note": "Malaysian IPO calendar. Dates are Malaysia time from prospectus / company press releases / news. Keep every entry sourced.",
  "ipos": [
   {
@@ -547,13 +547,15 @@
     "https://www.thestar.com.my/business/business-news/2026/11/18/sca-solutions-expects-to-raise-rm3192mil-from-ipo-for-business-expansion",
     "https://rates.my/ipo/sca-solutions"
    ],
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "code": "0487",
    "result": {
     "oversub": 2.67,
     "sources": [
-     "https://www.dagangnews.com/article/terkini/ipo-sca-solutions-terlebih-langgan-267-kali-menjelang-penyenaraian-di-pasaran-ace-78531"
-    ]
+     "https://www.dagangnews.com/article/terkini/ipo-sca-solutions-terlebih-langgan-267-kali-menjelang-penyenaraian-di-pasaran-ace-78531",
+     "https://www.dagangnews.com/article/terkini/saham-sca-solutions-dibuka-23-sen-pada-penampilan-pertama-di-pasaran-ace-79046"
+    ],
+    "open": 0.23
    }
   },
   {
@@ -573,7 +575,7 @@
     "https://www.businesstoday.com.my/2026/11/26/kk-mart-launches-ipo-at-rm0-55-sen-targets-dec-15-main-market-listing/",
     "https://ipomalaysia.com/ipo/kkmart"
    ],
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "code": "5360",
    "ballot": "2026-12-04",
    "result": {
@@ -603,9 +605,10 @@
     "https://www.thestar.com.my/business/business-news/2026/10/01/empg-group-signs-underwriting-deal-for-ace-market-ipo",
     "https://www.moomoo.com/community/feed/empg-launches-prospectus-for-ace-market-ipo-to-raise-rm34-117665098039306",
     "https://theedgemalaysia.com/node/828014",
-    "https://mahersaham.com/blogs/empg-group-ipo-ace-market"
+    "https://mahersaham.com/blogs/empg-group-ipo-ace-market",
+    "https://ipomalaysia.com/"
    ],
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "ballot": "2026-12-04",
    "code": "0488",
    "result": {
@@ -631,9 +634,10 @@
     "https://thesun.my/business/unioleo-eyes-rm20m-from-ace-market-ipo/",
     "https://www.thestar.com.my/business/business-news/2026/11/18/unioleo-inks-underwriting-deal-for-ace-market-ipo",
     "https://www.thestar.com.my/business/business-news/2026/12/03/unioleo-aims-to-raise-rm20mil-from-impending-ipo",
-    "https://www.businesstoday.com.my/2026/12/02/unioleo-holding-launches-ipo-at-20-sen-targets-listing-on-december-22/"
+    "https://www.businesstoday.com.my/2026/12/02/unioleo-holding-launches-ipo-at-20-sen-targets-listing-on-december-22/",
+    "https://ipomalaysia.com/"
    ],
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   {
    "ticker": "ADVANCE",
@@ -652,7 +656,7 @@
     "https://www.thestar.com.my/business/business-news/2026/12/08/advance-technologies-sees-longer-term-growth-in-ai",
     "https://ipomalaysia.com/ipo/advance"
    ],
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   }
  ]
 }
