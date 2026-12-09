@@ -36,7 +36,8 @@
   "2026-12-01-lgms-investors-day",
   "2026-12-02-adnex-investors-briefing",
   "2026-12-03-unioleo-ipo",
-  "2026-12-08-ata-ipo"
+  "2026-12-08-ata-ipo",
+  "2026-12-09-skyechip-warrants"
  ],
  "news": [
   "2026-11-03",
@@ -131,7 +132,8 @@
   "news:2026-12-07",
   "news:2026-12-08",
   "post:2026-12-08-ata-ipo",
-  "news:2026-12-09"
+  "news:2026-12-09",
+  "post:2026-12-09-skyechip-warrants"
  ],
  "links": {
   "2026-11-14-senfong": "https://t.me/public12invest/3799",
@@ -157,7 +159,8 @@
   "2026-12-01-lgms-investors-day": "https://t.me/public12invest/3865",
   "2026-12-02-adnex-investors-briefing": "https://t.me/public12invest/3869",
   "2026-12-03-unioleo-ipo": "https://t.me/public12invest/3873",
-  "2026-12-08-ata-ipo": "https://t.me/public12invest/3883"
+  "2026-12-08-ata-ipo": "https://t.me/public12invest/3883",
+  "2026-12-09-skyechip-warrants": "https://t.me/public12invest/3887"
  },
  "photoRev": {
   "2026-11-18-wtk": 1,
@@ -184,6 +187,7 @@
   "news:2026-12-07": "📊 投票：美国芯片限制+AI 抛售，本周哪个最牵动马股？",
   "news:2026-12-08": "📊 投票：Lion Industries 拟以 RM394.9 million 卖掉闲置万津铁厂，你怎么看？",
   "post:2026-12-08-ata-ipo": "📊 投票：ATA 帮数据中心装冷气、电力和消防，你觉得它最大的看点是？",
-  "news:2026-12-09": "📊 投票：SCA Solutions 今天以 28 仙上市，你猜首日收盘会？"
+  "news:2026-12-09": "📊 投票：SCA Solutions 今天以 28 仙上市，你猜首日收盘会？",
+  "post:2026-12-09-skyechip-warrants": "📊 投票：同一只股有几只窝轮，你最先看哪一项来决定？"
  }
 }
