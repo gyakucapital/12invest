@@ -2,6 +2,133 @@
  "note": "每日马股速报。每天由排程任务根据公开新闻整理，摘要为 12Invest 自行撰写，每条附来源。",
  "days": [
   {
+   "date": "2026-12-11",
+   "title": "综指跌2.31点收1,536.48点；道指暴挫1,587点，财政部不为 AirAsia 12亿美元融资背书",
+   "market": {
+    "index": "FBM KLCI",
+    "date": "2026-12-10",
+    "close": "1,536.48",
+    "change": "-2.31（-0.15%）",
+    "breadth": "涨 389 / 跌 520 / 平 557",
+    "turnover": "27.2亿股，RM2.14 billion",
+    "note": "综指周四（12月10日）全天介于1,527.92至1,542.22点之间，收跌2.31点；区域股市在美联储升息后反弹，但本地市场未能跟上。IHH、Press Metal 及国油化学各跌10仙，合共拖累综指5.78点；马银行涨5仙至 RM10.00，MPI、安联马来西亚及丰隆工业则居涨幅榜前列。",
+    "source": {
+     "name": "Malay Mail（Bernama）",
+     "url": "https://www.malaymail.com/news/money/2026/12/10/bursa-malaysia-falls-for-second-day-as-selling-pressure-hits-heavyweight-stocks/246731"
+    }
+   },
+   "items": [
+    {
+     "tag": "环球",
+     "title": "美股全线重挫约3%，道指一夜跌1,586.58点",
+     "text": "美国11月消费者物价指数年增3.7%、核心年增2.9%，加上美联储前一天升息并暗示明年再升，以及AI融资疑虑，美股周四大跌：道指跌3.13%至49,148.59点，标普500指数跌2.91%至7,046.57点，纳指跌3.03%至23,334.34点；恐慌指数VIX升至26.23，Nvidia 在递交延迟的季报后走低。",
+     "tickers": [],
+     "source": {
+      "name": "Vista Partners",
+      "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "财政部：不为 AirAsia 12亿美元融资背书，政府优先考虑国家利益",
+     "text": "财政部在国会书面答复中表示，任何援助须衡量国家利益、财政能力及保护公帑，没有同意为 AirAsia 报道中的12亿美元融资（10亿美元再融资及2亿美元新资金）提供担保；即使介入，也只限于马来西亚航空业务，不包括国际航空公司或 Capital A 旗下实体。",
+     "tickers": [],
+     "source": {
+      "name": "Malay Mail",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/10/too-big-to-fail-putrajaya-draws-the-line-on-airasias-us12b-lifeline/246674"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "亚行上调大马今年经济增长预测至5.2%",
+     "text": "亚洲开发银行把大马2026年经济增长预测从4.9%上调至5.2%，2027年维持4.7%，两年通胀预测均为2.0%；大马今年首九个月经济增长5.6%，制造品出口增长37.6%。",
+     "tickers": [],
+     "source": {
+      "name": "Malay Mail",
+      "url": "https://www.malaymail.com/news/money/2026/12/10/strong-exports-ai-boom-lift-adbs-malaysia-growth-outlook-to-52pc-for-2026/246736"
+     }
+    },
+    {
+     "tag": "IPO",
+     "title": "Unioleo 今天抽签，KK Mart 下周一主板挂牌",
+     "text": "ACE 创业板新股 Unioleo（发售价20仙）今天（12月11日）进行抽签，12月22日上市。KK Mart 公众部分超额认购11.33倍，将于12月15日以每股55仙在主板挂牌，市值约 RM1.93 billion。",
+     "tickers": [
+      "UNIOLEO",
+      "KKMART"
+     ],
+     "source": {
+      "name": "iSaham",
+      "url": "https://www.isaham.my/ipo"
+     }
+    },
+    {
+     "tag": "合约",
+     "title": "Insights Analytics 获霹雳水务局首份合约",
+     "text": "Insights Analytics 获霹雳水务局（Lembaga Air Perak）颁发首份合约，以非侵入式压力波技术评估下霹雳一段12公里输水管的结构状况，现场测试定于明年1月25至30日，结果料4月出炉；公司未披露合约价值。这是其在砂拉越以外的第二份合约。",
+     "tickers": [],
+     "source": {
+      "name": "The Borneo Post",
+      "url": "https://www.theborneopost.com/2026/12/10/insights-analytics-secures-first-perak-water-pipeline-contract/"
+     }
+    },
+    {
+     "tag": "政策",
+     "title": "TNG eWallet 明年1月起向商家收0.5%手续费",
+     "text": "TNG eWallet 将从1月1日起向所有接受二维码付款的商家征收0.5%商家折扣率（MDR）；每月交易额 RM4,000 或以下的商家可获全额回扣，慈善团体及宗教场所豁免，商家不得把费用转嫁给顾客。",
+     "tickers": [],
+     "source": {
+      "name": "Malay Mail",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/10/sme-alert-tng-ewallet-to-start-charging-05pc-fee-from-january-1/246709"
+     }
+    }
+   ],
+   "en": {
+    "title": "KLCI slips 2.31 points to 1,536.48; Dow plunges 1,587 points, MOF won't back AirAsia's US$1.2b financing",
+    "note": "The KLCI traded between 1,527.92 and 1,542.22 on Thursday (Dec 10) and closed 2.31 points lower, failing to follow the regional rebound after the Fed hike. IHH, Press Metal and Petronas Chemicals each fell 10 sen, together cutting 5.78 points from the index; Maybank rose 5 sen to RM10.00, while MPI, Allianz Malaysia and Hong Leong Industries were among the top gainers.",
+    "items": [
+     {
+      "tagEn": "Global",
+      "title": "US stocks tumble about 3%, Dow sheds 1,586.58 points",
+      "text": "November CPI at 3.7% year on year (core 2.9%), a Fed that hiked a day earlier and signalled more in 2027, and AI funding worries sent US stocks sharply lower on Thursday: the Dow fell 3.13% to 49,148.59, the S&P 500 lost 2.91% to 7,046.57 and the Nasdaq dropped 3.03% to 23,334.34. The VIX rose to 26.23 and Nvidia fell after filing its delayed quarterly report."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "MOF won't guarantee AirAsia's US$1.2 billion financing, puts national interest first",
+      "text": "In a written parliamentary reply, the Finance Ministry said any support must weigh the national interest, fiscal capacity and the protection of public funds, and did not agree to guarantee AirAsia's reported US$1.2 billion financing (US$1 billion refinancing plus US$200 million in new money). Any intervention would be limited to the Malaysian airline, not the international carriers or Capital A entities."
+     },
+     {
+      "tagEn": "Market",
+      "title": "ADB raises Malaysia's 2026 growth forecast to 5.2%",
+      "text": "The Asian Development Bank raised its 2026 growth forecast for Malaysia to 5.2% from 4.9% and kept 2027 at 4.7%, with inflation seen at 2.0% in both years. Malaysia grew 5.6% in the first nine months of 2026, with manufactured exports up 37.6%."
+     },
+     {
+      "tagEn": "IPO",
+      "title": "Unioleo balloting today, KK Mart lists on Main Market on Monday",
+      "text": "ACE Market-bound Unioleo (offer price 20 sen) holds its balloting today (Dec 11) ahead of its Dec 22 listing. KK Mart, whose public portion was oversubscribed 11.33 times, lists on the Main Market on Dec 15 at 55 sen a share, for a market value of about RM1.93 billion."
+     },
+     {
+      "tagEn": "Contract",
+      "title": "Insights Analytics wins first Lembaga Air Perak contract",
+      "text": "Insights Analytics won its first contract from Lembaga Air Perak to assess the structural condition of a 12km water pipeline in Hilir Perak using non-invasive pressure-wave testing. Field tests are set for Jan 25-30 next year with results expected in April; the contract value was not disclosed. It is the company's second contract outside Sarawak."
+     },
+     {
+      "tagEn": "Policy",
+      "title": "TNG eWallet to charge merchants 0.5% fee from January",
+      "text": "TNG eWallet will charge a 0.5% merchant discount rate on QR payments from Jan 1. Merchants with monthly TNG eWallet volume of RM4,000 or less get a full rebate, charities and places of worship are exempt, and merchants may not pass the fee on to customers."
+     }
+    ]
+   },
+   "poll": {
+    "question": "📊 投票：财政部不为 AirAsia 12亿美元融资背书，你觉得它最可能怎么过关？",
+    "options": [
+     "银行私人资金接手 🏦",
+     "大股东自己掏钱 💰",
+     "卖资产瘦身 ✂️",
+     "政府最后还是出手 🏛️"
+    ]
+   }
+  },
+  {
    "date": "2026-12-10",
    "title": "综指连跌七天挫8.51点收1,538.79点；美联储升息并暗示明年再升，Zetrix AI 股息案今天过堂",
    "market": {
