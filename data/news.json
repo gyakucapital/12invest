@@ -2,6 +2,209 @@
  "note": "每日马股速报。每天由排程任务根据公开新闻整理，摘要为 12Invest 自行撰写，每条附来源。",
  "days": [
   {
+   "kind": "weekly",
+   "date": "2026-12-12",
+   "title": "马股本周重挫50.57点收1,531.84点、九连跌；美联储升息、美股暴跌，财政部不为 AirAsia 融资背书",
+   "market": {
+    "index": "FBM KLCI",
+    "range": "12月7日–12月11日",
+    "close": "1,531.84",
+    "change": "-50.57（-3.20%）",
+    "note": "综指本周五个交易日全线收低，周五再跌4.64点收1,531.84点，连跌九天，较上周五的1,582.41点累计下挫50.57点；AI投资可持续性疑虑、美联储升息并暗示明年再升，以及周四美股暴跌，令银行、公用事业等权值股持续承压。周五区域股市同步走低，日经及Kospi分别重挫3.76%及5.36%，本地跌股以616对330远多于涨股。",
+    "source": {
+     "name": "Malay Mail（Bernama）",
+     "url": "https://www.malaymail.com/news/money/2026/12/11/bursa-malaysia-ends-lower-in-line-with-regional-peers/246874"
+    }
+   },
+   "items": [
+    {
+     "tag": "IPO",
+     "title": "本周新股：SCA首日收跌8.9%，Unioleo获1.16倍超购，KK Mart周一挂牌",
+     "text": "SCA Solutions 周三（12月9日）登陆 ACE 市场，以23仙开盘，终场收25.5仙，较28仙发售价低8.93%。EMPG 公众部分获1.54倍超购，12月21日上市；Unioleo（20仙）公众部分获1.16倍超购，12月22日挂牌；KK Mart 获11.33倍超购后以53仙终价于12月15日登陆主板。Advance Technologies Asia 本周推出每股23仙的 ACE 市场新股，12月28日截止申购，2027年1月11日上市。",
+     "tickers": [
+      "SCA",
+      "EMPG",
+      "UNIOLEO",
+      "KKMART",
+      "ADVANCE"
+     ],
+     "source": {
+      "name": "Dagang News",
+      "url": "https://www.dagangnews.com/article/terkini/ipo-unioleo-holdings-terlebih-langgan-116-kali-menjelang-penyenaraian-di-pasaran-ace-bursa-malaysia-79232"
+     }
+    },
+    {
+     "tag": "环球",
+     "title": "美联储年内第二次升息，美国通胀3.7%触发美股重挫",
+     "text": "美联储周三升息25个基点至4.00%至4.25%，点阵图显示2027年至少再升两次。周四美国11月消费者物价指数年增3.7%，加上AI融资疑虑，道指单日挫1,586.58点或3.13%，纳指跌3.03%。",
+     "tickers": [],
+     "source": {
+      "name": "VistaPGlobal",
+      "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "财政部不为 AirAsia 12亿美元融资提供担保",
+     "text": "财政部在国会书面答复指出，没有同意为 AirAsia 报道中的12亿美元融资（10亿美元再融资及2亿美元新资金）提供担保，任何援助须考量国家利益与财政能力；即使介入，也仅限马来西亚航空业务，不涵盖国际航空公司或 Capital A 旗下实体。",
+     "tickers": [],
+     "source": {
+      "name": "Malay Mail",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/10/too-big-to-fail-putrajaya-draws-the-line-on-airasias-us12b-lifeline/246674"
+     }
+    },
+    {
+     "tag": "合约",
+     "title": "Vantris Energy 联营公司获巴西国油 RM1.78 billion 合约",
+     "text": "Vantris Energy 与 Paratus Energy Services 各持一半的 Seagems Offshore，获巴西国家石油公司颁发4.27亿美元（约 RM1.78 billion）的铺管支援船合约，以 Seagems Jade 船提供海底工程服务，为期四年，约2028年1月起执行。",
+     "tickers": [
+      "VANTNRG"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/08/vantris-jv-bags-rm178bil-pipe-laying-support-contract-in-brazil"
+     }
+    },
+    {
+     "tag": "合约",
+     "title": "WCT 获 RM388.4 million 南北大道柔佛段扩宽工程；QL 颁发 RM332.9 million 食品园合约",
+     "text": "WCT 取得价值 RM388.4 million 的南北大道柔佛路段扩宽工程，本月动工，工期36个月。QL Resources 则为霹雳 QL InnoFood Park 颁发 RM332.9 million 建筑合约，属集团 RM1.3 billion 扩张计划的一部分。",
+     "tickers": [
+      "WCT",
+      "QL"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/07/trading-ideas-yinson-batu-kawan-lion-wct-ql-zetrix-capital-a-airasia-privasia-ptt-nexg-orkim-permaju-kk-mart-hb-global"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "Lion Industries 拟以 RM394.9 million 脱售闲置万津铁厂",
+     "text": "Lion Industries 建议以 RM394.9 million 现金出售位于万津的闲置炼铁厂，预计带来约 RM332.4 million 一次性收益，交易仍待股东批准。",
+     "tickers": [
+      "LIONIND"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/07/trading-ideas-yinson-batu-kawan-lion-wct-ql-zetrix-capital-a-airasia-privasia-ptt-nexg-orkim-permaju-kk-mart-hb-global"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "马交所入禀法庭，追讨 Zetrix AI 未派的 RM105.2 million 股息",
+     "text": "马交所起诉 Zetrix AI 及其股票过户处子公司，指每股2.89仙、原定11月23日派发的股息未付，涉及50个股东户口共 RM105.2 million，并寻求法庭下令两个工作日内付款；该股报5仙，今年来累跌93.8%。",
+     "tickers": [
+      "ZETRIX",
+      "BURSA"
+     ],
+     "source": {
+      "name": "The Edge Malaysia",
+      "url": "https://theedgemalaysia.com/node/828971"
+     }
+    },
+    {
+     "tag": "扩张",
+     "title": "Proton 明年产能扩大50%，2027年销量目标27万辆",
+     "text": "DRB-HICOM 持股50.1%的宝腾，丹绒马林厂将于2027年首季暂停升级，年产能由25万辆扩大50%；今年头11个月售出202,668辆，2027年目标27万辆，未来五年计划再投资 RM5 billion。",
+     "tickers": [
+      "DRBHCOM"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/proton-to-raise-production-capacity-by-50-next-year"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "Sime Darby 推 DRIVE29 计划，目标2029财年核心净利 RM2 billion",
+     "text": "Sime Darby 的三年计划 DRIVE29 目标在2029财年取得 RM2 billion 核心净利及10%核心股本回酬率（2026财年为 RM1.55 billion 及8%），并将变现部分产业及非核心资产，每年资本开销控制在 RM1 billion 以下。",
+     "tickers": [
+      "SIME"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/sime-darby-banks-on-drive29-to-boost-returns"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "亚行上调大马今年经济增长预测至5.2%",
+     "text": "亚洲开发银行把大马2026年经济增长预测由4.9%上调至5.2%，2027年维持4.7%；大马首九个月经济增长5.6%，制造品出口增长37.6%。",
+     "tickers": [],
+     "source": {
+      "name": "Malay Mail",
+      "url": "https://www.malaymail.com/news/money/2026/12/10/strong-exports-ai-boom-lift-adbs-malaysia-growth-outlook-to-52pc-for-2026/246736"
+     }
+    }
+   ],
+   "en": {
+    "title": "KLCI slumps 50.57 points this week to 1,531.84 in a nine-day losing streak; Fed hikes and Wall Street tumbles, MOF won't back AirAsia financing",
+    "note": "The KLCI fell in all five sessions this week, losing another 4.64 points on Friday to 1,531.84 for a ninth straight decline, down 50.57 points from the previous Friday's 1,582.41. Worries over the sustainability of AI investment, a Fed hike with signals of more next year and Thursday's Wall Street rout kept heavyweights such as banks and utilities under pressure. Regional markets also fell on Friday, with the Nikkei and Kospi down 3.76% and 5.36%, and local decliners outnumbered gainers 616 to 330.",
+    "items": [
+     {
+      "tagEn": "IPO",
+      "title": "IPO round-up: SCA closes 8.9% below IPO price on debut; Unioleo 1.16 times oversubscribed; KK Mart lists Monday",
+      "text": "SCA Solutions debuted on the ACE Market on Wednesday (9 December), opening at 23 sen and closing at 25.5 sen, 8.93% below its 28 sen offer price. EMPG's public portion was 1.54 times oversubscribed ahead of its 21 December listing; Unioleo (20 sen) was 1.16 times oversubscribed and lists on 22 December; KK Mart, 11.33 times oversubscribed, lists on the Main Market on 15 December at a final price of 53 sen. Advance Technologies Asia launched its 23 sen ACE Market IPO this week, closing on 28 December and listing on 11 January 2027."
+     },
+     {
+      "tagEn": "Global",
+      "title": "Fed makes second hike of the year; 3.7% US inflation sends Wall Street tumbling",
+      "text": "The Federal Reserve raised rates by 25 basis points to 4.00%–4.25% on Wednesday, with the dot plot pointing to at least two more hikes in 2027. On Thursday, November US CPI rose 3.7% year on year and, with AI funding worries, the Dow fell 1,586.58 points or 3.13% while the Nasdaq dropped 3.03%."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Finance Ministry will not guarantee AirAsia's US$1.2 billion financing",
+      "text": "In a written parliamentary reply, the Finance Ministry said it has not agreed to guarantee AirAsia's reported US$1.2 billion financing (US$1 billion refinancing plus US$200 million of new money), adding any help must weigh national interest and fiscal capacity, and would cover only Malaysian aviation operations, not international airlines or Capital A entities."
+     },
+     {
+      "tagEn": "Contracts",
+      "title": "Vantris Energy JV wins RM1.78 billion Petrobras contract",
+      "text": "Seagems Offshore, owned 50:50 by Vantris Energy and Paratus Energy Services, won a US$427 million (about RM1.78 billion) four-year pipe-laying support vessel contract from Petrobras for the Seagems Jade, starting around January 2028."
+     },
+     {
+      "tagEn": "Contracts",
+      "title": "WCT wins RM388.4 million NSE widening job; QL awards RM332.9 million food park contract",
+      "text": "WCT secured an RM388.4 million contract to widen the Johor stretch of the North-South Expressway, starting this month with a 36-month completion period. QL Resources awarded an RM332.9 million construction contract for QL InnoFood Park in Perak, part of its RM1.3 billion expansion plan."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Lion Industries to sell idle Banting iron plant for RM394.9 million",
+      "text": "Lion Industries proposed to sell its idle ironmaking plant in Banting for RM394.9 million cash, expecting a one-off gain of about RM332.4 million, subject to shareholder approval."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Bursa sues Zetrix AI over RM105.2 million unpaid dividend",
+      "text": "Bursa Malaysia sued Zetrix AI and its share registrar unit over the unpaid 2.89 sen dividend due on 23 November, involving RM105.2 million across 50 shareholder accounts, seeking a court order for payment within two working days; the stock trades at 5 sen, down 93.8% this year."
+     },
+     {
+      "tagEn": "Expansion",
+      "title": "Proton to lift capacity 50% next year, targets 270,000 sales in 2027",
+      "text": "Proton, 50.1% owned by DRB-HICOM, will pause its Tanjung Malim plant in 1Q2027 for an upgrade that raises annual capacity from 250,000 units by 50%; it sold 202,668 cars in the first 11 months, targets 270,000 in 2027 and plans another RM5 billion of investment over five years."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Sime Darby unveils DRIVE29, targeting RM2 billion core profit in FY2029",
+      "text": "Sime Darby's three-year DRIVE29 plan targets RM2 billion core net profit and a 10% core ROE in FY2029 (FY2026: RM1.55 billion and 8%), monetising some property and non-core assets while keeping annual capex below RM1 billion."
+     },
+     {
+      "tagEn": "Market",
+      "title": "ADB raises Malaysia's 2026 growth forecast to 5.2%",
+      "text": "The Asian Development Bank raised Malaysia's 2026 GDP growth forecast to 5.2% from 4.9% and kept 2027 at 4.7%; the economy grew 5.6% in the first nine months, with manufactured exports up 37.6%."
+     }
+    ]
+   },
+   "poll": {
+    "question": "📊 投票：综指九连跌、一周跌50点，你的组合这周表现如何？",
+    "options": [
+     "跑赢综指，稳住了 💪",
+     "跟综指差不多 😐",
+     "比综指还惨 😭",
+     "空仓看戏中 🍿"
+    ]
+   }
+  },
+  {
    "date": "2026-12-11",
    "title": "综指跌2.31点收1,536.48点；道指暴挫1,587点，财政部不为 AirAsia 12亿美元融资背书",
    "market": {
