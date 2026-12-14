@@ -2,6 +2,155 @@
  "note": "每日马股速报。每天由排程任务根据公开新闻整理，摘要为 12Invest 自行撰写，每条附来源。",
  "days": [
   {
+   "date": "2026-12-15",
+   "title": "综指跌8.17点收1,523.67点、十连跌；KK Mart 今日主板挂牌，Infomina 获 RM240 million 政府云合约",
+   "market": {
+    "index": "FBM KLCI",
+    "date": "2026-12-14",
+    "close": "1,523.67",
+    "change": "-8.17（-0.53%）",
+    "breadth": "涨 317 / 跌 380 / 平 698",
+    "turnover": "22.3亿股，RM1.73 billion",
+    "note": "综指周一（12月14日）高开3.58点至1,535.42点后掉头，全天介于1,520.51至1,535.42点之间，终场跌8.17点，连跌十天；区域股市普遍走高，但外资持续抛售，加上综指下周扩容至50只成份股引发机构调整组合，压抑买气。大马银行跌7仙至 RM9.93，大众银行跌5仙至 RM4.43，国能跌8仙至 RM12.42；MPI 涨56仙至 RM34.64，领涨全场，Press Metal 则跌27仙至 RM6.06。",
+    "source": {
+     "name": "Malay Mail",
+     "url": "https://www.malaymail.com/news/money/2026/12/14/bursa-malaysia-falls-for-10th-straight-session-ahead-of-fbm-klcis-expansion-to-50-stocks/247192"
+    }
+   },
+   "items": [
+    {
+     "tag": "IPO",
+     "title": "KK Mart 今天主板挂牌，最终发售价53仙",
+     "text": "便利店集团 KK Mart 今天在主板上市，最终发售价定为每股53仙（比散户申购价55仙低2仙，差额退还申购者），以35亿股扩大股本计市值约 RM1.86 billion。公司通过发售2.1亿股新股筹得 RM111.3 million，公众部分获11.33倍超购。",
+     "tickers": [
+      "KKMART"
+     ],
+     "source": {
+      "name": "Business Today",
+      "url": "https://www.businesstoday.com.my/2026/12/04/kk-mart-prices-ipo-at-rm0-53-sen-values-company-at-rm1-86-billion/"
+     }
+    },
+    {
+     "tag": "合约",
+     "title": "Infomina 获数码部 RM240.45 million 政府云合约",
+     "text": "IT 基础设施服务商 Infomina 获数码部颁发价值 RM240.45 million、为期51个月的合约，为公共领域数据中心（PDSA）的政府云 MyGovCloud@PDSA 建设云可用区，扩充三个据点的运算容量并加强灾难复原。公司表示，自2026年9月以来新合约及续约总额约 RM357.3 million。Infomina 周一涨9仙至 RM1.85。",
+     "tickers": [
+      "INFOM"
+     ],
+     "source": {
+      "name": "The Sun（Bernama）",
+      "url": "https://thesun.my/business/infomina-bags-rm240-45-million-contract-to-strengthen-governments-cloud-infrastructure/"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "综指12月21日扩容至50只，20只新成份股先纳入一半权重",
+     "text": "富时大马交易所综合指数将于下周一（12月21日）从30只扩大至50只成份股，原有30只全数保留；20只新成份股包括 Eco-Shop、KPJ、Top Glove、ViTrox、Inari、IJM、Westports、联合种植及 Sime Darby 等，首阶段只纳入一半权重，其余在2027年6月检讨时落实。扩容后成份股约占主板市值70.5%（原为58.8%）。",
+     "tickers": [
+      "ABMB",
+      "DIALOG",
+      "ECOSHOP",
+      "FRONTKN",
+      "GASMSIA",
+      "IGBREIT",
+      "IJM",
+      "INARI",
+      "KPJ",
+      "MCEMENT",
+      "MPI",
+      "QL",
+      "SIME",
+      "SIMEPROP",
+      "SUNCON",
+      "TIMECOM",
+      "TOPGLOV",
+      "UTDPLT",
+      "VITROX",
+      "WPRTS"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/04/bursa-names-20-new-fbm-klci-constituents"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "外资上周净卖 RM631.5 million，分析员预计本周综指在1,510至1,540点间波动",
+     "text": "乐天证券（Rakuten Trade）指出，外资上周净流出 RM631.5 million，主要抛售银行、工业及种植股；大马股市未跟随区域反弹，显示买盘信心薄弱。该行维持本周综指交投区间于1,510至1,540点，偏向谨慎。",
+     "tickers": [],
+     "source": {
+      "name": "Malay Mail",
+      "url": "https://www.malaymail.com/news/money/2026/12/14/bursa-malaysia-falls-for-10th-straight-session-ahead-of-fbm-klcis-expansion-to-50-stocks/247192"
+     }
+    },
+    {
+     "tag": "环球",
+     "title": "美股周一早盘升势消失，三大指数各跌约1%",
+     "text": "美股周一早盘一度上涨，最终标普500指数跌81.59点（-1.2%）至6,984.58点，道指跌494.33点（-1%）至48,499.55点，纳指跌279.21点（-1.2%）至23,308.75点。银行股领跌，市场担心高利率拖慢经济；美国10年期国债收益率回落至4.86%，本周将公布批发通胀及零售销售数据。",
+     "tickers": [],
+     "source": {
+      "name": "AP（Yahoo Finance）",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
+     }
+    },
+    {
+     "tag": "环球",
+     "title": "日韩股市周一走高，布兰特原油持稳于84.78美元",
+     "text": "受半导体股带动，日经225指数周一涨1.9%，韩国 Kospi 涨1.3%；布兰特原油收在每桶84.78美元，仅涨1美分，上周五曾跌至四个月低位。",
+     "tickers": [],
+     "source": {
+      "name": "AP（96.1 BBB）",
+      "url": "https://www.961bbb.com/2026/12/14/the-closing-bell-us-stocks-sink-after-an-early-gain-quickly-evaporates/"
+     }
+    }
+   ],
+   "en": {
+    "title": "KLCI falls 8.17 points to 1,523.67, a 10th straight loss; KK Mart debuts on the Main Market today, Infomina wins RM240 million government cloud contract",
+    "note": "The KLCI opened 3.58 points higher at 1,535.42 on Monday (Dec 14) but reversed, trading between 1,520.51 and 1,535.42 before closing 8.17 points down, its 10th losing day in a row. Most regional markets rose, but continued foreign selling and institutional repositioning ahead of next week's expansion of the index to 50 stocks weighed. Maybank fell 7 sen to RM9.93, Public Bank 5 sen to RM4.43 and Tenaga 8 sen to RM12.42; MPI led gainers, up 56 sen to RM34.64, while Press Metal fell 27 sen to RM6.06.",
+    "items": [
+     {
+      "tagEn": "IPO",
+      "title": "KK Mart lists on the Main Market today at a final price of 53 sen",
+      "text": "Convenience store chain KK Mart lists on the Main Market today at a final price of 53 sen a share (2 sen below the 55-sen retail application price, with the difference refunded), giving a market value of about RM1.86 billion on 3.5 billion enlarged shares. It raised RM111.3 million from 210 million new shares, and the public portion was oversubscribed 11.33 times."
+     },
+     {
+      "tagEn": "Contract",
+      "title": "Infomina wins RM240.45 million government cloud contract from the Digital Ministry",
+      "text": "IT infrastructure provider Infomina won a 51-month, RM240.45 million contract from the Digital Ministry to build a Cloud Availability Zone for the MyGovCloud@PDSA government cloud at the Public Sector Data Centre, expanding computing capacity at all three sites and strengthening disaster recovery. It says new contracts and renewals since September 2026 total about RM357.3 million. The stock rose 9 sen to RM1.85 on Monday."
+     },
+     {
+      "tagEn": "Market",
+      "title": "KLCI expands to 50 stocks on Dec 21, with 20 newcomers entering at half weight",
+      "text": "The FBM KLCI grows from 30 to 50 constituents next Monday (Dec 21), keeping all 30 existing members. The 20 additions include Eco-Shop, KPJ, Top Glove, ViTrox, Inari, IJM, Westports, United Plantations and Sime Darby; they enter at 50% of their weight, with the rest phased in at the June 2027 review. The expanded index covers about 70.5% of Main Market capitalisation, up from 58.8%."
+     },
+     {
+      "tagEn": "Market",
+      "title": "Foreigners net sold RM631.5 million last week; analyst sees KLCI at 1,510–1,540 this week",
+      "text": "Rakuten Trade said foreign investors were net sellers of RM631.5 million last week, mainly in banking, industrial and plantation stocks, and that Bursa's failure to join the regional rebound points to weak buying conviction. It keeps a cautious 1,510–1,540 trading range for the KLCI this week."
+     },
+     {
+      "tagEn": "Global",
+      "title": "Wall Street gives up early gains, major indices fall about 1%",
+      "text": "US stocks erased a morning rally on Monday: the S&P 500 fell 81.59 points (-1.2%) to 6,984.58, the Dow 494.33 points (-1%) to 48,499.55 and the Nasdaq 279.21 points (-1.2%) to 23,308.75. Banks led the decline on worries that high rates will slow the economy; the 10-year Treasury yield eased to 4.86%, with wholesale inflation and retail sales data due this week."
+     },
+     {
+      "tagEn": "Global",
+      "title": "Japan and Korea rise on Monday; Brent steady at US$84.78",
+      "text": "Chip stocks lifted Japan's Nikkei 225 by 1.9% and South Korea's Kospi by 1.3% on Monday. Brent crude settled at US$84.78 a barrel, up one cent, after touching a four-month low on Friday."
+     }
+    ]
+   },
+   "poll": {
+    "question": "📊 投票：KK Mart 今天上市，你平时多常光顾 KK Mart？",
+    "options": [
+     "几乎每天都去 🏪",
+     "一周几次 🛒",
+     "路过才进去 🚶",
+     "很少或从不 🙅"
+    ]
+   }
+  },
+  {
    "date": "2026-12-14",
    "title": "综指跌4.64点收1,531.84点、九连跌；GPS 囊括77席蝉联砂州政权，Chin Hin 发 RM365 million 献购 Fiamma",
    "market": {
