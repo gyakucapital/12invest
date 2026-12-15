@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-15",
  "note": "Malaysian IPO calendar. Dates are Malaysia time from prospectus / company press releases / news. Keep every entry sourced.",
  "ipos": [
   {
@@ -577,7 +577,7 @@
     "https://www.businesstoday.com.my/2026/11/26/kk-mart-launches-ipo-at-rm0-55-sen-targets-dec-15-main-market-listing/",
     "https://ipomalaysia.com/ipo/kkmart"
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "code": "5360",
    "ballot": "2026-12-04",
    "result": {
@@ -585,8 +585,10 @@
     "final": 0.53,
     "sources": [
      "https://www.dagangnews.com/article/terkini/ipo-kk-mart-terlebih-langgan-1133-kali-harga-akhir-ditetapkan-pada-53-sen-sesaham-78883",
-     "https://theedgemalaysia.com/node/828533"
-    ]
+     "https://theedgemalaysia.com/node/828533",
+     "https://theedgemalaysia.com/node/829721"
+    ],
+    "open": 0.54
    }
   },
   {
@@ -610,7 +612,7 @@
     "https://mahersaham.com/blogs/empg-group-ipo-ace-market",
     "https://ipomalaysia.com/"
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "ballot": "2026-12-04",
    "code": "0488",
    "result": {
@@ -641,7 +643,7 @@
     "https://www.isaham.my/stock/unioleo/profile",
     "https://www.isaham.my/ipo/insights/unioleo-holdings-berhad"
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "code": "0489",
    "result": {
     "oversub": 1.16,
@@ -671,7 +673,7 @@
     "https://www.isaham.my/ipo/insights/advance-technologies-asia-berhad",
     "https://www.isaham.my/stock/advance/profile"
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-15",
    "code": "0490"
   }
  ]
