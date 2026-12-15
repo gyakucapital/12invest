@@ -2,6 +2,154 @@
  "note": "每日马股速报。每天由排程任务根据公开新闻整理，摘要为 12Invest 自行撰写，每条附来源。",
  "days": [
   {
+   "date": "2026-12-16",
+   "title": "综指微跌1.07点收1,522.60点、十一连跌；Scientex 首季净利跌至 RM130.45 million，Magma 以 RM42 million 售怡保酒店予杨忠礼",
+   "market": {
+    "index": "FBM KLCI",
+    "date": "2026-12-15",
+    "close": "1,522.60",
+    "change": "-1.07（-0.07%）",
+    "breadth": "涨 407 / 跌 477 / 平 530",
+    "turnover": "25.1亿股，RM2.11 billion",
+    "note": "综指周二（12月15日）以1,523.49点微跌开出，全天介于1,519.95至1,529.46点，尾盘部分重量股回扬收窄跌幅，终场跌1.07点，连跌第11天；全球半导体股再遭抛售，韩国、台湾及日本股市收低。Press Metal 涨10仙至 RM6.16，CelcomDigi 涨5仙至 RM2.34，99 Speed Mart 涨6仙至 RM3.20；PPB 跌29仙至 RM8.11，UWC 跌16仙至 RM5.40，国能跌12仙至 RM12.30。乐天证券指出，12月外资累计净流出接近 RM1 billion，综指已处超卖区，本周交投区间维持在1,520至1,550点。",
+    "source": {
+     "name": "Malay Mail",
+     "url": "https://www.malaymail.com/news/money/2026/12/15/bursa-malaysia-ends-flat-as-late-buying-in-heavyweights-cushions-losses/247306"
+    }
+   },
+   "items": [
+    {
+     "tag": "业绩",
+     "title": "Scientex 首季净利跌8.7%至 RM130.45 million，产业业务入账延后",
+     "text": "Scientex 截至10月杪的2027财年首季净利为 RM130.45 million，低于去年同期的 RM142.91 million；营业额 RM1.17 billion，略高于去年同期的 RM1.16 billion。包装业务营收增5.4%至 RM662.5 million，但产业业务营收跌4.6%至 RM502.6 million，主因南部项目完工证明（CCC）审批时间拉长，延后营收入账。",
+     "tickers": [
+      "SCIENTX"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/15/scientex039s-net-profit-dips-to-rm13045mil-in-1q"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "Magma 以 RM42 million 把 Impiana 怡保酒店售予杨忠礼机构旗下公司",
+     "text": "Magma Group 旗下子公司与杨忠礼机构间接独资子公司 Hotel 25 签署有条件买卖协议，以 RM42 million 现金脱售拥有200间客房的 Impiana Hotel Ipoh，预计录得约 RM5.97 million 净亏损。该酒店于2018年以总投资 RM57.23 million 购入，截至2025年杪账面值为 RM46.67 million；公司表示脱售旨在精简资产、减债及充实营运资金。",
+     "tickers": [
+      "MAGMA",
+      "YTL"
+     ],
+     "source": {
+      "name": "Business Today",
+      "url": "https://www.businesstoday.com.my/2026/12/14/magma-to-dispose-impiana-hotel-ipoh-to-ytl-for-rm42-million-expects-rm6-million-loss/"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "外资周一净卖 RM245 million，本地机构与散户接盘",
+     "text": "周一（12月14日）外资机构净卖出 RM245 million 大马股票，本地机构及散户分别净买入 RM154 million 和 RM91 million。交易员认为综指有机会出现技术性反弹，但整体情绪仍偏谨慎。",
+     "tickers": [],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/15/fbm-klci-extends-losing-streak-to-11th-session-amid-regional-sell-off"
+     }
+    },
+    {
+     "tag": "IPO",
+     "title": "KK Mart 挂牌首日收55.5仙，成交量全场最高",
+     "text": "KK Mart 周二上市首日收在55.5仙，比最终发售价53仙高2.5仙（+4.72%），共有2.3241亿股易手，成为全场最活跃股项。",
+     "tickers": [
+      "KKMART"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/15/fbm-klci-extends-losing-streak-to-11th-session-amid-regional-sell-off"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "联昌研究：铝供应趋紧，Press Metal 核心净利料年复合增长11%",
+     "text": "联昌研究预计铝平均售价在2026财年达每公吨3,350美元高位，2027及2028财年分别小幅回落至3,300美元和3,250美元；Press Metal 2025至2028财年核心净利年复合增长率料达11%，核心净利率由2025财年的13%提高至14%至16%。该行认为市场对2027年铝供应过剩的担忧被高估。",
+     "tickers": [
+      "PMETAL"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/15/press-metal-to-ride-on-tightening-aluminium-supply"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "综指12月21日扩容至50只，分析员看本周在1,520至1,550点整固",
+     "text": "综指上周累跌3.2%至1,531.8点，外资净卖 RM632 million，抛售集中在金融、工业及种植股。分析员预计综指在1,520至1,550点间整固，12月21日扩容至50只成份股及年底调整组合或带来资金流动；本周焦点包括欧洲、英国及日本央行议息，以及美国通胀和零售销售数据。",
+     "tickers": [],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/15/market-volatility-expected-to-persist-amid-uncertainty"
+     }
+    },
+    {
+     "tag": "环球",
+     "title": "亚股周二普跌，台股挫2.5%、韩股跌2.36%",
+     "text": "区域股市周二受科技股拖累走低：台湾加权指数跌2.5%至36,102.06点，韩国 Kospi 跌2.36%至5,010.04点，恒生指数跌0.92%，日经225指数跌0.83%。令吉兑美元贬0.18%至4.1803；布兰特原油跌0.17%至每桶84.64美元。",
+     "tickers": [],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/15/fbm-klci-extends-losing-streak-to-11th-session-amid-regional-sell-off"
+     }
+    }
+   ],
+   "en": {
+    "title": "KLCI slips 1.07 points to 1,522.60, an 11th straight loss; Scientex's 1Q net profit falls to RM130.45 million, Magma sells Ipoh hotel to YTL for RM42 million",
+    "note": "The KLCI opened slightly lower at 1,523.49 on Tuesday (Dec 15) and traded between 1,519.95 and 1,529.46; late buying in some heavyweights pared losses, and it closed 1.07 points down, its 11th losing day in a row. Renewed selling in global semiconductor stocks weighed, with South Korea, Taiwan and Japan closing lower. Press Metal rose 10 sen to RM6.16, CelcomDigi 5 sen to RM2.34 and 99 Speed Mart 6 sen to RM3.20; PPB fell 29 sen to RM8.11, UWC 16 sen to RM5.40 and Tenaga 12 sen to RM12.30. Rakuten Trade said December's cumulative net foreign outflow is approaching RM1 billion, the index is oversold, and it keeps a 1,520–1,550 range for the week.",
+    "items": [
+     {
+      "tagEn": "Results",
+      "title": "Scientex's 1Q net profit falls 8.7% to RM130.45 million as property revenue is deferred",
+      "text": "Scientex's net profit for 1QFY2027 (quarter ended October) was RM130.45 million, down from RM142.91 million a year earlier, on revenue of RM1.17 billion versus RM1.16 billion. Packaging revenue rose 5.4% to RM662.5 million, while property revenue fell 4.6% to RM502.6 million as longer CCC approval timelines for southern projects delayed revenue recognition."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Magma sells Impiana Hotel Ipoh to a YTL Corp unit for RM42 million",
+      "text": "A Magma Group subsidiary signed a conditional deal to sell the 200-room Impiana Hotel Ipoh for RM42 million cash to Hotel 25, an indirect wholly owned unit of YTL Corp, and expects a net loss of about RM5.97 million. The hotel was bought in 2018 for a total investment of RM57.23 million and carried at RM46.67 million at end-2025; Magma said the sale streamlines its assets, cuts borrowings and strengthens working capital."
+     },
+     {
+      "tagEn": "Market",
+      "title": "Foreigners net sold RM245 million on Monday as local institutions and retail bought",
+      "text": "Foreign institutions were net sellers of RM245 million of Malaysian equities on Monday (Dec 14), while local institutions and retail investors were net buyers of RM154 million and RM91 million. Dealers see room for a technical rebound but sentiment remains cautious."
+     },
+     {
+      "tagEn": "IPO",
+      "title": "KK Mart closes its debut at 55.5 sen as the most active stock",
+      "text": "KK Mart closed its first trading day on Tuesday at 55.5 sen, 2.5 sen (4.72%) above its 53-sen final offer price, with 232.41 million shares traded, the most of any stock."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "CIMB: tightening aluminium supply to lift Press Metal's core earnings 11% a year",
+      "text": "CIMB Research expects average aluminium prices to peak at US$3,350 per tonne in FY26, easing to US$3,300 in FY27 and US$3,250 in FY28, and forecasts an 11% FY25–FY28 core net profit CAGR for Press Metal with core margins of 14–16%, up from 13% in FY25. It considers concerns about a 2027 aluminium surplus overstated."
+     },
+     {
+      "tagEn": "Market",
+      "title": "KLCI expands to 50 stocks on Dec 21; analysts see consolidation at 1,520–1,550",
+      "text": "The KLCI fell 3.2% last week to 1,531.8 as foreigners net sold RM632 million, mainly financial, industrial and plantation stocks. Analysts expect consolidation between 1,520 and 1,550, with the Dec 21 expansion to 50 constituents and year-end rebalancing possibly driving flows; this week's focus includes ECB, BoE and BoJ rate decisions and US inflation and retail sales data."
+     },
+     {
+      "tagEn": "Global",
+      "title": "Asian markets fall on Tuesday; Taiwan down 2.5%, Korea down 2.36%",
+      "text": "Regional markets fell on Tuesday led by tech: Taiwan's Taiex dropped 2.5% to 36,102.06, Korea's Kospi 2.36% to 5,010.04, the Hang Seng 0.92% and the Nikkei 225 0.83%. The ringgit weakened 0.18% to 4.1803 per US dollar, and Brent crude slipped 0.17% to US$84.64 a barrel."
+     }
+    ]
+   },
+   "poll": {
+    "question": "📊 投票：Magma 以 RM42 million 卖掉怡保酒店，比当年投资少了约26%，你怎么看？",
+    "options": [
+     "先减债，卖得好 💰",
+     "卖得太便宜了 😬",
+     "杨忠礼捡到便宜 🏨",
+     "两边都划算 🤝"
+    ]
+   }
+  },
+  {
    "date": "2026-12-15",
    "title": "综指跌8.17点收1,523.67点、十连跌；KK Mart 今日主板挂牌，Infomina 获 RM240 million 政府云合约",
    "market": {
