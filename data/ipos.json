@@ -586,9 +586,12 @@
     "sources": [
      "https://www.dagangnews.com/article/terkini/ipo-kk-mart-terlebih-langgan-1133-kali-harga-akhir-ditetapkan-pada-53-sen-sesaham-78883",
      "https://theedgemalaysia.com/node/828533",
-     "https://theedgemalaysia.com/node/829721"
+     "https://theedgemalaysia.com/node/829721",
+     "https://www.thestar.com.my/business/business-news/2026/12/15/fbm-klci-extends-losing-streak-to-11th-session-amid-regional-sell-off",
+     "https://www.malaymail.com/news/money/2026/12/15/bursa-malaysia-ends-flat-as-late-buying-in-heavyweights-cushions-losses/247306"
     ],
-    "open": 0.54
+    "open": 0.54,
+    "close": 0.555
    }
   },
   {
