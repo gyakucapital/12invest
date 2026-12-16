@@ -2,6 +2,175 @@
  "note": "每日马股速报。每天由排程任务根据公开新闻整理，摘要为 12Invest 自行撰写，每条附来源。",
  "days": [
   {
+   "date": "2026-12-17",
+   "title": "综指跌9.92点收1,512.68点、十二连跌；文莱投资局 RM737 million 入股 Hibiscus，Pentamaster 研究赴台上市",
+   "market": {
+    "index": "FBM KLCI",
+    "date": "2026-12-16",
+    "close": "1,512.68",
+    "change": "-9.92（-0.65%）",
+    "breadth": "涨 382 / 跌 580 / 平 473",
+    "turnover": "24.7亿股，RM2.21 billion",
+    "note": "综指周三（12月16日）以1,517.94点低开，全天介于1,507.67至1,520.04点，终场跌9.92点，跌穿乐天证券原先设定的1,520点支撑，连跌第12天。市场忧虑全球经济与利率前景，外资持续卖压、缺乏买盘催化剂，加上下周一综指扩容至50只前机构调整持股，拖累大市。马银行跌7仙至 RM9.85，大众银行跌6仙至 RM4.36，国能跌12仙至 RM12.18；Kelington 逆市涨30仙至 RM7.64。",
+    "source": {
+     "name": "Malay Mail",
+     "url": "https://www.malaymail.com/news/money/2026/12/16/bursa-malaysia-ends-lower-as-external-headwinds-dampen-recovery-prospects/247445"
+    }
+   },
+   "items": [
+    {
+     "tag": "企业动态",
+     "title": "文莱投资局子公司以 RM737.43 million 入股 Hibiscus，认购价溢价77.5%",
+     "text": "Hibiscus Petroleum 获文莱投资局（BIA）间接子公司 Mahkota Meridian 以每股 RM3 认购新股（RM116.43 million）及最多 RM621 million 可转换可赎回优先股，较12月11日收市价 RM1.69 溢价77.5%；全数转换后对方将持有扩大后股本的25%。所得款项将投入与另一 BIA 子公司各占50%、总额约 RM1.47 billion 的合资公司，在文莱收购及开发上游油气资产，交易目标在2027年上半年完成。",
+     "tickers": [
+      "HIBISCS"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/14/hibiscus-petroleum-secures-rm737mil-strategic-investment-from-bia-subsidiary"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "Pentamaster 考虑把旗下 ATE 及工厂自动化业务送往台湾上市",
+     "text": "Pentamaster 正研究让旗下自动测试设备（ATE）及工厂自动化方案（FAS）子公司，在台湾证券交易所主板另行挂牌，目前尚未公布规模细节。",
+     "tickers": [
+      "PENTA"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/17/pentamaster-mulls-taiwan-listing-for-ate-unit"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "Harn Len 与 Scope 联手以 RM107.57 million 购入香港中环服务式公寓",
+     "text": "Harn Len 与 Scope Industries 将共同收购一栋位于香港中环、楼高14层的服务式公寓物业，总价 RM107.57 million。",
+     "tickers": [
+      "HARNLEN",
+      "SCOPE"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/17/harn-len-scope-buy-hk-asset"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "Signature Alliance 拟以 RM75 million 向丰隆工业购八打灵再也工业地",
+     "text": "Signature Alliance Group 建议向 Hong Leong Industries 收购一块位于八打灵再也、面积7.59英亩的租赁工业地，作价 RM75 million。",
+     "tickers": [
+      "HLIND"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/17/signature-alliance-in-pj-land-buy"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "FCW 以 RM29 million 脱售 Federal Telecommunications 全部股权",
+     "text": "FCW Holdings 旗下 FCW Industries 将所持 Federal Telecommunications 的全部股权售予 Antara Serasi，作价 RM29 million。",
+     "tickers": [
+      "FCW"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/17/fcw-sells-ftsb-stake-for-rm29mil"
+     }
+    },
+    {
+     "tag": "业绩",
+     "title": "Cypark 次季连续第二个季度盈利，委任新集团董事经理",
+     "text": "Cypark 截至10月31日的2027财年次季再度录得盈利，主要由工程、采购、建筑及试运行（EPCC）业务带动，同时宣布委任新的集团董事经理。",
+     "tickers": [
+      "CYPARK"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/17/cypark-posts-second-consecutive-quarterly-profit-names-new-group-md"
+     }
+    },
+    {
+     "tag": "业绩",
+     "title": "Scientex 首季放缓，回教银行研究下调未来三年盈利预测",
+     "text": "Scientex 首季表现疲弱后，手上仍有 RM2.1 billion 未入账产业销售；BIMB 研究以利润率受压为由，下调其未来三个财年的盈利预测。",
+     "tickers": [
+      "SCIENTX"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/17/margin-squeeze-drags-scientex"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "12月外资累计净卖 RM1.38 billion，乐天证券下调综指区间至1,500至1,530点",
+     "text": "乐天证券指出外资净流出约 RM395 million，12月至今累计净卖出 RM1.38 billion，外资抛售加速是主要隐忧；该行把本周余下交易日的综指区间修订为1,500至1,530点，1,500点为下一个关键支撑。综指将于下周一（12月21日）扩容至50只成份股。",
+     "tickers": [],
+     "source": {
+      "name": "Malay Mail",
+      "url": "https://www.malaymail.com/news/money/2026/12/16/bursa-malaysia-ends-lower-as-external-headwinds-dampen-recovery-prospects/247445"
+     }
+    }
+   ],
+   "en": {
+    "title": "KLCI falls 9.92 points to 1,512.68, a 12th straight loss; Brunei Investment Agency puts RM737 million into Hibiscus, Pentamaster studies Taiwan listing",
+    "note": "The KLCI opened lower at 1,517.94 on Wednesday (Dec 16), traded between 1,507.67 and 1,520.04 and closed 9.92 points down, breaking Rakuten Trade's earlier 1,520 support for a 12th losing day in a row. Worries over the global economy and rates, persistent foreign selling, a lack of buying catalysts and institutional repositioning ahead of next Monday's expansion of the index to 50 stocks weighed. Maybank fell 7 sen to RM9.85, Public Bank 6 sen to RM4.36 and Tenaga 12 sen to RM12.18; Kelington bucked the trend, up 30 sen to RM7.64.",
+    "items": [
+     {
+      "tagEn": "Corporate",
+      "title": "Brunei Investment Agency unit invests RM737.43 million in Hibiscus at a 77.5% premium",
+      "text": "Mahkota Meridian, an indirect subsidiary of the Brunei Investment Agency, will subscribe for new Hibiscus Petroleum shares (RM116.43 million) and up to RM621 million of convertible redeemable preference shares at RM3 each, a 77.5% premium to the Dec 11 close of RM1.69; on full conversion it would hold 25% of the enlarged share capital. The proceeds go into a 50:50 joint venture with another BIA unit, pooling about RM1.47 billion to acquire and develop upstream oil and gas assets in Brunei, with completion targeted for 1H2027."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Pentamaster weighs Taiwan listing for its ATE and factory automation units",
+      "text": "Pentamaster is considering a separate Main Board listing on the Taiwan Stock Exchange for its automated test equipment (ATE) and factory automation solutions (FAS) subsidiaries; no size details have been disclosed."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Harn Len and Scope to buy Hong Kong serviced apartment block for RM107.57 million",
+      "text": "Harn Len and Scope Industries will jointly acquire a 14-storey serviced apartment property in Central, Hong Kong, for RM107.57 million."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Signature Alliance to buy PJ industrial land from Hong Leong Industries for RM75 million",
+      "text": "Signature Alliance Group proposes to buy a 7.59-acre leasehold industrial parcel in Petaling Jaya from Hong Leong Industries for RM75 million."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "FCW sells its entire Federal Telecommunications stake for RM29 million",
+      "text": "FCW Industries, a unit of FCW Holdings, is selling its entire stake in Federal Telecommunications to Antara Serasi for RM29 million."
+     },
+     {
+      "tagEn": "Results",
+      "title": "Cypark posts a second straight quarterly profit, names new group MD",
+      "text": "Cypark stayed profitable in 2QFY2027 (quarter ended Oct 31), driven by its EPCC segment, and announced a new group managing director."
+     },
+     {
+      "tagEn": "Results",
+      "title": "BIMB Research cuts Scientex forecasts after a slow first quarter",
+      "text": "Scientex still has RM2.1 billion of unbilled property sales after a weak first quarter; BIMB Research cut its earnings forecasts for the next three financial years on margin pressure."
+     },
+     {
+      "tagEn": "Market",
+      "title": "December foreign net selling reaches RM1.38 billion; Rakuten lowers KLCI range to 1,500–1,530",
+      "text": "Rakuten Trade said net foreign outflows were about RM395 million, taking December's cumulative net selling to RM1.38 billion, and that accelerating foreign selling is the main concern. It revised its KLCI range for the rest of the week to 1,500–1,530, with 1,500 the next key support. The index expands to 50 constituents next Monday (Dec 21)."
+     }
+    ]
+   },
+   "poll": {
+    "question": "📊 投票：综指十二连跌之际，今天哪一则新闻最吸引你？",
+    "options": [
+     "BIA 溢价77.5%入股 Hibiscus 🛢️",
+     "Pentamaster 研究赴台上市 🇹🇼",
+     "Harn Len、Scope 买香港公寓 🏙️",
+     "外资12月净卖 RM1.38b 💸"
+    ]
+   }
+  },
+  {
    "date": "2026-12-16",
    "title": "综指微跌1.07点收1,522.60点、十一连跌；Scientex 首季净利跌至 RM130.45 million，Magma 以 RM42 million 售怡保酒店予杨忠礼",
    "market": {
