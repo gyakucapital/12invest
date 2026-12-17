@@ -2,6 +2,139 @@
  "note": "每日马股速报。每天由排程任务根据公开新闻整理，摘要为 12Invest 自行撰写，每条附来源。",
  "days": [
   {
+   "date": "2026-12-18",
+   "title": "综指微跌1.04点收1,511.64点、延续跌势；雀巢大马以 RM1.8 billion 出售冰淇淋业务，拟派特别股息",
+   "market": {
+    "index": "FBM KLCI",
+    "date": "2026-12-17",
+    "close": "1,511.64",
+    "change": "-1.04（-0.07%）",
+    "breadth": "涨 460 / 跌 435 / 平 512",
+    "turnover": "24.5亿股，RM1.84 billion",
+    "note": "综指周四（12月17日）以1,514.99点高开，全天介于1,510.88至1,515.43点，终场微跌1.04点。尾盘买盘及区域情绪改善一度提振，但成交清淡、外资持续卖压及年底假期令市场缺乏信心，机构也在综指扩容前调整持股；整体市场涨多于跌。马银行涨8仙至 RM9.93，大众银行涨2仙至 RM4.38，联昌国际跌4仙至 RM7.08，IHH 跌15仙至 RM7.08。",
+    "source": {
+     "name": "Malay Mail",
+     "url": "https://www.malaymail.com/news/money/2026/12/17/bursa-malaysia-ends-lower-as-weak-participation-offsets-late-buying/247576"
+    }
+   },
+   "items": [
+    {
+     "tag": "企业动态",
+     "title": "雀巢大马以 RM1.8 billion 把冰淇淋业务卖给 Froneri，拟派约 RM1.18 billion 特别股息",
+     "text": "Nestle（Malaysia）于12月17日签约，将旗下冰淇淋业务以 RM1.8 billion 现金售予 Froneri，高于 PwC Capital 给出的 RM1.01 billion 至 RM1.17 billion 估值；预计脱售收益约 RM1.18 billion，扣除开销后净得约 RM1.58 billion。公司计划派发约 RM1.18 billion 特别股息，另以 RM398.1 million 偿债，负债率将从1.37倍降至0.68倍；交易属关联交易，须获独立股东批准，目标在2027财年第三季完成。",
+     "tickers": [
+      "NESTLE"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/18/nestle-malaysia-exits-ice-cream-business"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "Yinson 派1仙中期股息，MISC 等联合献购者私有化价调低至 RM2.49",
+     "text": "由 MISC、林汉荣及雇员公积金局为最终联合献购者的财团，把 Yinson 私有化计划的每股作价调整为 RM2.49，原因是 Yinson 宣布派发每股1仙单层中期股息，而股息权益日早于计划生效日，股东可保留该股息；其他条款维持不变。",
+     "tickers": [
+      "YINSON",
+      "MISC"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/17/misc-joint-offerors-lower-yinson-takeover-offer-to-rm249-per-share"
+     }
+    },
+    {
+     "tag": "业绩",
+     "title": "MyNews 末季营业额增10.6%，净利微降至 RM5.18 million",
+     "text": "MyNews 末季营业额从 RM229.09 million 增至 RM253.33 million，但受产品组合及促销影响，毛利率微降0.2个百分点至38.2%，净利从 RM5.27 million 降至 RM5.18 million。全年净利 RM13.13 million，低于上财年的 RM17.84 million；营业额则增至 RM969.49 million。集团带着715家门市进入2027财年。",
+     "tickers": [
+      "MYNEWS"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/17/mynews039-4q-net-profit-slides-to-rm518mil-on-lower-profit-margin"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "Takaful Malaysia 委任前 Prudential BSN Takaful 总裁 Azim Mithani 为集团总执行长",
+     "text": "Syarikat Takaful Malaysia Keluarga 委任 Azim Mithani 出任集团总执行长，2027年1月1日生效，接替任满五年的 Nor Azman Zainal；后者将担任集团顾问至2027年3月。Azim 拥有逾30年保险及伊斯兰保险经验，2009至2015年曾掌舵 Prudential BSN Takaful。",
+     "tickers": [
+      "TAKAFUL"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/17/takaful-malaysia-appoints-azim-mithani-as-new-group-ceo"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "PNB：今年获利主要来自环球股市，ASB 海外投资比重升至31.5%",
+     "text": "国民投资机构（PNB）表示，今年资本收益主要来自美国、台湾及韩国股市，固定收益回酬持平或微跌，本地股则提供稳定股息。截至11月，ASB 投资组合中本地股占48.8%、环球股18.1%、固定收益16.1%；海外投资比重从2025年12月的26.4%升至31.5%。",
+     "tickers": [],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/17/pnb-says-global-public-equities-contribute-most-of-its-gains-despite-challenging-year"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "综指下周一扩容至50只成份股，乐天证券料本周守1,500至1,530点",
+     "text": "综指将于下周一（12月21日）扩容至50只成份股，机构调整持股或带来间歇性波动。乐天证券维持综指本周余下交易日1,500至1,530点的区间预测，在外资卖压缓和、买盘回升前保持谨慎。",
+     "tickers": [],
+     "source": {
+      "name": "Malay Mail",
+      "url": "https://www.malaymail.com/news/money/2026/12/17/bursa-malaysia-ends-lower-as-weak-participation-offsets-late-buying/247576"
+     }
+    }
+   ],
+   "en": {
+    "title": "KLCI edges down 1.04 points to 1,511.64; Nestle Malaysia sells ice cream business for RM1.8 billion, plans special dividend",
+    "note": "The KLCI opened higher at 1,514.99 on Thursday (Dec 17), traded between 1,510.88 and 1,515.43 and closed 1.04 points lower. Late buying and better regional sentiment helped, but thin participation, persistent foreign selling and year-end holidays sapped conviction, while institutions repositioned ahead of the index expansion; gainers outnumbered losers. Maybank rose 8 sen to RM9.93 and Public Bank 2 sen to RM4.38, while CIMB fell 4 sen to RM7.08 and IHH 15 sen to RM7.08.",
+    "items": [
+     {
+      "tagEn": "Corporate",
+      "title": "Nestle Malaysia sells its ice cream business to Froneri for RM1.8 billion, plans a special dividend of about RM1.18 billion",
+      "text": "Nestle (Malaysia) signed on Dec 17 to sell its ice cream business to Froneri for RM1.8 billion in cash, above PwC Capital's RM1.01 billion to RM1.17 billion valuation. The expected gain is about RM1.18 billion and net proceeds about RM1.58 billion after expenses. It plans a special dividend of about RM1.18 billion and to repay RM398.1 million of borrowings, cutting gearing to 0.68 times from 1.37 times. As a related-party deal it needs independent shareholders' approval, with completion targeted in the third quarter of FY27."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Yinson pays a 1 sen interim dividend; MISC-led offerors trim privatisation price to RM2.49",
+      "text": "The consortium whose ultimate offerors are MISC, Lim Han Weng and the EPF has adjusted its Yinson privatisation price to RM2.49 a share, because Yinson declared a 1 sen single-tier interim dividend with an entitlement date before the scheme takes effect, so shareholders keep it. Other terms are unchanged."
+     },
+     {
+      "tagEn": "Results",
+      "title": "MyNews 4Q revenue up 10.6%, net profit slips to RM5.18 million",
+      "text": "MyNews' fourth-quarter revenue rose to RM253.33 million from RM229.09 million, but gross margin dipped 0.2 percentage points to 38.2% on product mix and promotions, and net profit eased to RM5.18 million from RM5.27 million. Full-year net profit was RM13.13 million versus RM17.84 million, on revenue of RM969.49 million. It enters FY27 with 715 outlets."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Takaful Malaysia names former Prudential BSN Takaful CEO Azim Mithani as group CEO",
+      "text": "Syarikat Takaful Malaysia Keluarga has appointed Azim Mithani as group CEO from Jan 1, 2027, succeeding Nor Azman Zainal after his five-year tenure; Nor Azman stays as adviser until March 2027. Azim has over 30 years in insurance and takaful and led Prudential BSN Takaful from 2009 to 2015."
+     },
+     {
+      "tagEn": "Market",
+      "title": "PNB: global equities drove most of this year's gains; ASB's overseas share rises to 31.5%",
+      "text": "Permodalan Nasional Bhd said this year's capital gains came mainly from US, Taiwan and South Korean equities, while fixed income returns were flat to slightly negative and domestic stocks provided steady dividends. As of November, ASB held 48.8% in domestic equities, 18.1% in global equities and 16.1% in fixed income; its overseas share rose to 31.5% from 26.4% in December 2025."
+     },
+     {
+      "tagEn": "Market",
+      "title": "KLCI expands to 50 stocks next Monday; Rakuten Trade sees 1,500 to 1,530 this week",
+      "text": "The FBM KLCI expands to 50 constituents next Monday (Dec 21), and institutional repositioning may add intermittent volatility. Rakuten Trade keeps its 1,500 to 1,530 range for the rest of the week and stays cautious until foreign selling eases and buying returns."
+     }
+    ]
+   },
+   "poll": {
+    "question": "📊 投票：雀巢大马卖冰淇淋业务套现 RM1.8 billion，你最在意哪一点？",
+    "options": [
+     "约 RM1.18 billion 特别股息 💰",
+     "负债率减半 📉",
+     "以后少了雀巢冰淇淋 🍦",
+     "交易还要等到2027年 ⏳"
+    ]
+   }
+  },
+  {
    "date": "2026-12-17",
    "title": "综指跌9.92点收1,512.68点、十二连跌；文莱投资局 RM737 million 入股 Hibiscus，Pentamaster 研究赴台上市",
    "market": {
