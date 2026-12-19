@@ -38,7 +38,8 @@
   "2026-12-03-unioleo-ipo",
   "2026-12-08-ata-ipo",
   "2026-12-09-skyechip-warrants",
-  "2026-12-14-orkim-ipo-one-year"
+  "2026-12-14-orkim-ipo-one-year",
+  "2026-12-19-transfer-cap-cybersecurity"
  ],
  "news": [
   "2026-11-03",
@@ -153,7 +154,8 @@
   "news:2026-12-16",
   "news:2026-12-17",
   "news:2026-12-18",
-  "weekly:2026-12-19"
+  "weekly:2026-12-19",
+  "post:2026-12-19-transfer-cap-cybersecurity"
  ],
  "links": {
   "2026-11-14-senfong": "https://t.me/public12invest/3799",
@@ -181,7 +183,8 @@
   "2026-12-03-unioleo-ipo": "https://t.me/public12invest/3873",
   "2026-12-08-ata-ipo": "https://t.me/public12invest/3883",
   "2026-12-09-skyechip-warrants": "https://t.me/public12invest/3887",
-  "2026-12-14-orkim-ipo-one-year": "https://t.me/public12invest/3897"
+  "2026-12-14-orkim-ipo-one-year": "https://t.me/public12invest/3897",
+  "2026-12-19-transfer-cap-cybersecurity": "https://t.me/public12invest/3909"
  },
  "photoRev": {
   "2026-11-18-wtk": 1,
@@ -219,6 +222,7 @@
   "news:2026-12-16": "📊 投票：Magma 以 RM42 million 卖掉怡保酒店，比当年投资少了约 26%，你怎么看？",
   "news:2026-12-17": "📊 投票：综指十二连跌之际，今天哪一则新闻最吸引你？",
   "news:2026-12-18": "📊 投票：雀巢大马卖冰淇淋业务套现 RM1.8 billion，你最在意哪一点？",
-  "weekly:2026-12-19": "📊 投票：综指周一扩容至 50 只，20 只新成份股中你最想追踪哪一只？"
+  "weekly:2026-12-19": "📊 投票：综指周一扩容至 50 只，20 只新成份股中你最想追踪哪一只？",
+  "post:2026-12-19-transfer-cap-cybersecurity": "📊 投票：单笔转账卡在 RM1 万，对你影响多大？"
  }
 }
