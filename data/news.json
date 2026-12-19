@@ -2,6 +2,220 @@
  "note": "每日马股速报。每天由排程任务根据公开新闻整理，摘要为 12Invest 自行撰写，每条附来源。",
  "days": [
   {
+   "kind": "weekly",
+   "date": "2026-12-19",
+   "title": "马股本周跌15.36点收1,516.48点、周五终结13连跌；雀巢大马 RM1.8 billion 出售冰淇淋业务",
+   "market": {
+    "index": "FBM KLCI",
+    "range": "12月14日–12月18日",
+    "close": "1,516.48",
+    "change": "-15.36（-1.00%）",
+    "note": "综指周一至周四连跌四天、一度跌穿1,510点，外资持续净卖、成交清淡及机构在综指扩容前调整持股是主要压力；周五尾盘权值股买盘涌现，综指涨4.84点收1,516.48点，终结13连跌，但全周仍较上周五的1,531.84点下跌15.36点。周五成交额增至 RM3.38 billion，跌股以461对405略多于涨股，乐天证券认为目前断言情绪明显好转仍言之过早。",
+    "source": {
+     "name": "Bernama",
+     "url": "https://bernama.com/en/market/news.php?id=2649678"
+    }
+   },
+   "items": [
+    {
+     "tag": "IPO",
+     "title": "本周新股：KK Mart 首日收55.5仙，高于53仙终价；EMPG、Unioleo 下周登场",
+     "text": "KK Mart 周二（12月15日）登陆主板，首日收55.5仙，较最终发售价53仙高4.72%，以2.3241亿股成交量成为全场最活跃股；该股公众部分曾获11.33倍超购。ACE 市场新股 EMPG（28仙，公众部分超购1.54倍）及 Unioleo（20仙，超购1.16倍）分别在12月21日及22日挂牌，Advance Technologies Asia（23仙）则开放申购至12月28日，2027年1月11日上市。",
+     "tickers": [
+      "KKMART",
+      "EMPG",
+      "UNIOLEO",
+      "ADVANCE"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/15/fbm-klci-extends-losing-streak-to-11th-session-amid-regional-sell-off"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "雀巢大马 RM1.8 billion 出售冰淇淋业务予 Froneri，拟派约 RM1.18 billion 特别股息",
+     "text": "Nestle（Malaysia）把冰淇淋业务以 RM1.8 billion 现金卖给 Froneri，作价高于独立估值 RM1.01 billion 至 RM1.17 billion，预计录得约 RM1.18 billion 脱售收益。公司拟以等额派发特别股息，并动用 RM398.1 million 偿债，交易属关联交易，须获独立股东批准。",
+     "tickers": [
+      "NESTLE"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/18/nestle-malaysia-exits-ice-cream-business"
+     }
+    },
+    {
+     "tag": "能源",
+     "title": "文莱投资局子公司斥 RM737.43 million 入股 Hibiscus，认购价溢价77.5%",
+     "text": "文莱投资局（BIA）间接子公司以每股 RM3 认购 Hibiscus Petroleum 新股及可转换可赎回优先股，总额最高 RM737.43 million，较12月11日收市价 RM1.69 溢价77.5%，全数转换后将持股25%。资金将投入与另一 BIA 子公司合组的合资公司，在文莱收购及开发上游油气资产。",
+     "tickers": [
+      "HIBISCS"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/14/hibiscus-petroleum-secures-rm737mil-strategic-investment-from-bia-subsidiary"
+     }
+    },
+    {
+     "tag": "合约",
+     "title": "Infomina 获数码部 RM240.45 million 政府云合约",
+     "text": "Infomina 获数码部颁发为期51个月、价值 RM240.45 million 的合约，为 MyGovCloud@PDSA 政府云建设云可用区，扩充三个据点的运算容量及灾难复原能力。公司指出，今年9月以来新合约及续约累计约 RM357.3 million。",
+     "tickers": [
+      "INFOM"
+     ],
+     "source": {
+      "name": "The Sun（Bernama）",
+      "url": "https://thesun.my/business/infomina-bags-rm240-45-million-contract-to-strengthen-governments-cloud-infrastructure/"
+     }
+    },
+    {
+     "tag": "业绩",
+     "title": "Scientex 首季净利跌8.7%至 RM130.45 million，产业入账延后",
+     "text": "Scientex 2027财年首季净利从 RM142.91 million 降至 RM130.45 million，营业额则微增至 RM1.17 billion。包装业务营收增5.4%，但产业业务营收跌4.6%，主因南部项目完工证明审批拖长，令营收延后入账。",
+     "tickers": [
+      "SCIENTX"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/15/scientex039s-net-profit-dips-to-rm13045mil-in-1q"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "Yinson 派1仙中期股息，MISC 等献购者把私有化价调至 RM2.49",
+     "text": "Yinson 宣布派发每股1仙中期股息，由于权益日早于私有化计划生效日，MISC、林汉荣及雇员公积金局等联合献购者把每股作价相应调整为 RM2.49，股东可保留该股息，其余条款不变。",
+     "tickers": [
+      "YINSON",
+      "MISC"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/17/misc-joint-offerors-lower-yinson-takeover-offer-to-rm249-per-share"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "Magma 以 RM42 million 把怡保 Impiana 酒店卖给杨忠礼机构旗下公司",
+     "text": "Magma Group 将拥有200间客房的 Impiana Hotel Ipoh 以 RM42 million 现金售予杨忠礼机构间接子公司，预计录得约 RM5.97 million 净亏损；该酒店2018年总投资 RM57.23 million。公司称脱售可精简资产、减债及补充营运资金。",
+     "tickers": [
+      "MAGMA",
+      "YTL"
+     ],
+     "source": {
+      "name": "Business Today",
+      "url": "https://www.businesstoday.com.my/2026/12/14/magma-to-dispose-impiana-hotel-ipoh-to-ytl-for-rm42-million-expects-rm6-million-loss/"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "Pentamaster 研究把 ATE 及工厂自动化业务送往台湾上市",
+     "text": "Pentamaster 正评估让旗下自动测试设备（ATE）及工厂自动化方案子公司在台湾证券交易所主板另行挂牌，规模等细节尚未公布。",
+     "tickers": [
+      "PENTA"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/17/pentamaster-mulls-taiwan-listing-for-ate-unit"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "综指周一扩容至50只成份股，12月外资累计净卖 RM1.38 billion",
+     "text": "富时大马综指将于12月21日从30只扩至50只成份股，Eco-Shop、KPJ、Top Glove、ViTrox、Inari、IJM、Westports、联合种植及 Sime Darby 等20只新成份股首阶段先纳入一半权重。乐天证券指出，12月至今外资累计净卖出 RM1.38 billion，机构在扩容前调整持股令本周波动加剧。",
+     "tickers": [
+      "ECOSHOP",
+      "KPJ",
+      "TOPGLOV",
+      "VITROX",
+      "INARI",
+      "IJM",
+      "WPRTS",
+      "UTDPLT",
+      "SIME"
+     ],
+     "source": {
+      "name": "Malay Mail",
+      "url": "https://www.malaymail.com/news/money/2026/12/16/bursa-malaysia-ends-lower-as-external-headwinds-dampen-recovery-prospects/247445"
+     }
+    },
+    {
+     "tag": "环球",
+     "title": "日本央行升息至1.50%，欧洲央行前一天同步升息",
+     "text": "日本央行周五把利率上调25个基点至1.50%，欧洲央行前一天也采取同样动作；美国10年期国债收益率徘徊在5.0%附近，布兰特原油约每桶89美元。华尔街科技股带动的涨势令周五亚洲主要股市普遍走高。",
+     "tickers": [],
+     "source": {
+      "name": "Bernama",
+      "url": "https://bernama.com/en/market/news.php?id=2649678"
+     }
+    }
+   ],
+   "en": {
+    "title": "KLCI falls 15.36 points this week to 1,516.48, snapping a 13-day losing streak on Friday; Nestle Malaysia sells ice cream business for RM1.8 billion",
+    "note": "The KLCI fell for four straight sessions from Monday to Thursday, briefly dipping below 1,510, weighed by persistent foreign selling, thin trading and institutional repositioning ahead of the index expansion. Late buying in heavyweights on Friday lifted it 4.84 points to 1,516.48, ending a 13-day losing streak, but the index was still down 15.36 points from the previous Friday's 1,531.84. Friday's turnover rose to RM3.38 billion with decliners edging gainers 461 to 405, and Rakuten Trade said it is premature to call a meaningful improvement in sentiment.",
+    "items": [
+     {
+      "tagEn": "IPO",
+      "title": "IPO round-up: KK Mart closes at 55.5 sen on debut, above its 53 sen final price; EMPG and Unioleo list next week",
+      "text": "KK Mart debuted on the Main Market on Tuesday (Dec 15) and closed at 55.5 sen, 4.72% above its 53 sen final price, the most active stock with 232.41 million shares traded; its public portion had been oversubscribed 11.33 times. ACE Market IPOs EMPG (28 sen, public portion 1.54 times oversubscribed) and Unioleo (20 sen, 1.16 times) list on Dec 21 and Dec 22, while Advance Technologies Asia (23 sen) takes applications until Dec 28 ahead of its Jan 11, 2027 listing."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Nestle Malaysia sells its ice cream business to Froneri for RM1.8 billion, plans a special dividend of about RM1.18 billion",
+      "text": "Nestle (Malaysia) is selling its ice cream business to Froneri for RM1.8 billion in cash, above the independent valuation of RM1.01 billion to RM1.17 billion, for an expected gain of about RM1.18 billion. It plans a special dividend of the same size and to repay RM398.1 million of borrowings; as a related-party deal it needs independent shareholders' approval."
+     },
+     {
+      "tagEn": "Energy",
+      "title": "Brunei Investment Agency unit invests up to RM737.43 million in Hibiscus at a 77.5% premium",
+      "text": "An indirect subsidiary of the Brunei Investment Agency (BIA) will subscribe for new Hibiscus Petroleum shares and convertible redeemable preference shares at RM3 each, up to RM737.43 million in total, a 77.5% premium to the RM1.69 close on Dec 11, giving it 25% after full conversion. The funds go into a joint venture with another BIA unit to acquire and develop upstream oil and gas assets in Brunei."
+     },
+     {
+      "tagEn": "Contract",
+      "title": "Infomina wins RM240.45 million government cloud contract from the Digital Ministry",
+      "text": "Infomina won a 51-month, RM240.45 million contract from the Digital Ministry to build cloud availability zones for the MyGovCloud@PDSA government cloud, expanding computing capacity and disaster recovery at three sites. It said new contracts and renewals since September total about RM357.3 million."
+     },
+     {
+      "tagEn": "Results",
+      "title": "Scientex 1Q net profit falls 8.7% to RM130.45 million as property billings are delayed",
+      "text": "Scientex's FY2027 first-quarter net profit fell to RM130.45 million from RM142.91 million, while revenue edged up to RM1.17 billion. Packaging revenue rose 5.4% but property revenue fell 4.6%, as longer approval times for completion certificates in the south delayed revenue recognition."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Yinson declares a 1 sen interim dividend; MISC-led offerors adjust privatisation price to RM2.49",
+      "text": "Yinson declared a 1 sen interim dividend. Because its entitlement date falls before the privatisation takes effect, the joint offerors including MISC, Lim Han Weng and EPF adjusted the offer to RM2.49 per share, letting shareholders keep the dividend; other terms are unchanged."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Magma sells Impiana Hotel Ipoh to a YTL Corp unit for RM42 million",
+      "text": "Magma Group is selling the 200-room Impiana Hotel Ipoh to an indirect YTL Corp subsidiary for RM42 million in cash, expecting a net loss of about RM5.97 million; it invested RM57.23 million in the hotel in 2018. The company said the sale streamlines assets, cuts debt and adds working capital."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Pentamaster studies a Taiwan listing for its ATE and factory automation units",
+      "text": "Pentamaster is evaluating a separate listing of its automated test equipment (ATE) and factory automation solutions subsidiaries on the Taiwan Stock Exchange main board; size and other details have not been disclosed."
+     },
+     {
+      "tagEn": "Market",
+      "title": "KLCI expands to 50 constituents on Monday; December net foreign selling reaches RM1.38 billion",
+      "text": "The FBM KLCI expands from 30 to 50 constituents on Dec 21, with the 20 new members, including Eco-Shop, KPJ, Top Glove, ViTrox, Inari, IJM, Westports, United Plantations and Sime Darby, entering at half weight first. Rakuten Trade said net foreign selling in December so far totals RM1.38 billion, and institutional repositioning ahead of the expansion added to this week's volatility."
+     },
+     {
+      "tagEn": "Global",
+      "title": "Bank of Japan hikes to 1.50%, a day after the ECB raised rates",
+      "text": "The Bank of Japan raised its rate by 25 basis points to 1.50% on Friday, a day after a similar move by the European Central Bank; the US 10-year yield hovered near 5.0% and Brent was around US$89 a barrel. A tech-led Wall Street rally lifted most major Asian markets on Friday."
+     }
+    ]
+   },
+   "poll": {
+    "question": "📊 投票：综指周一扩容至50只，20只新成份股中你最想追踪哪一只？",
+    "options": [
+     "Eco-Shop 🛒",
+     "Top Glove 🧤",
+     "ViTrox 🔬",
+     "Westports 🚢"
+    ]
+   }
+  },
+  {
    "date": "2026-12-18",
    "title": "综指微跌1.04点收1,511.64点、延续跌势；雀巢大马以 RM1.8 billion 出售冰淇淋业务，拟派特别股息",
    "market": {
