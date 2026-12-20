@@ -2,6 +2,162 @@
  "note": "每日马股速报。每天由排程任务根据公开新闻整理，摘要为 12Invest 自行撰写，每条附来源。",
  "days": [
   {
+   "date": "2026-12-21",
+   "title": "综指周五涨4.84点收1,516.48点、终结13连跌；今起扩容至50只成份股，EMPG 登陆 ACE 市场",
+   "market": {
+    "index": "FBM KLCI",
+    "date": "2026-12-18",
+    "close": "1,516.48",
+    "change": "+4.84（+0.32%）",
+    "breadth": "涨 405 / 跌 461 / 平 529",
+    "turnover": "29.8亿股，RM3.38 billion",
+    "note": "综指周五（12月18日）高开2.18点后一度下探1,503.45点，尾盘部分权值股买盘涌现，以全天最高点收市，终结13连跌。成交额从前一天的 RM1.84 billion 增至 RM3.38 billion，乐天证券认为部分反映机构在综指扩容前调整持股，但跌股仍多于涨股，现在断言情绪好转言之过早。国油化学涨19仙至 RM3.71，Press Metal 涨10仙至 RM6.22，马银行跌4仙至 RM9.89。",
+    "source": {
+     "name": "FMT（Bernama）",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/18/bursa-malaysia-snaps-13-day-losing-streak-on-late-buying"
+    }
+   },
+   "items": [
+    {
+     "tag": "IPO",
+     "title": "EMPG 今天登陆 ACE 市场，发售价28仙；Unioleo 明天接力",
+     "text": "EMPG Group 今天（12月21日）在 ACE 市场挂牌，发售价28仙，公众部分获1.54倍超购，以发售价计市值约 RM169.7 million。另一只 ACE 新股 Unioleo（20仙，公众部分超购1.16倍）则在明天（12月22日）上市。",
+     "tickers": [
+      "EMPG",
+      "UNIOLEO"
+     ],
+     "source": {
+      "name": "Business Today",
+      "url": "https://www.businesstoday.com.my/2026/12/07/empg-group-ipo-receives-modest-1-54-times-subscription/"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "综指今起扩容至50只成份股，周五成交额跳升至 RM3.38 billion",
+     "text": "富时大马综指今天起从30只扩大至50只成份股，Eco-Shop、KPJ、Top Glove、ViTrox、Inari、IJM、Westports、联合种植及 Sime Darby 等新成份股首阶段先纳入一半权重。周五全场成交量29.8亿股、成交额 RM3.38 billion，较周四的 RM1.84 billion 大增，分析员指部分来自机构调整持股。",
+     "tickers": [
+      "ECOSHOP",
+      "KPJ",
+      "TOPGLOV",
+      "VITROX",
+      "INARI",
+      "IJM",
+      "WPRTS",
+      "UTDPLT",
+      "SIME"
+     ],
+     "source": {
+      "name": "FMT（Bernama）",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/18/bursa-malaysia-snaps-13-day-losing-streak-on-late-buying"
+     }
+    },
+    {
+     "tag": "能源",
+     "title": "Eden 与 Sunview 结盟，探讨在关丹格宾发展太阳能及储能项目",
+     "text": "Eden Inc 与 Sunview Group 签署策略联盟，在双方同意的地段合作开发配备电池储能系统（BESS）的太阳能光伏电站，瞄准 CRESS 等再生能源计划。Eden 集团与关联公司在关丹格宾共拥有约307.561公顷工业地，是考虑地点之一；电价及合约等商业条款将按个别项目另行议定。",
+     "tickers": [
+      "EDEN",
+      "SUNVIEW"
+     ],
+     "source": {
+      "name": "Bernama",
+      "url": "https://www.bernamabiz.com/news.php?id=2649764"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "Bursa 起诉 Zetrix AI 一案今天开审，股价周五跌12.5%",
+     "text": "Zetrix AI 宣布，马交所证券（Bursa Malaysia Securities）对其提起的法律诉讼，聆讯日期从12月22日提前至今天（12月21日），文告未披露诉讼细节。Zetrix 周五跌0.5仙至3.5仙，成交量2.49亿股，为全场最活跃股。",
+     "tickers": [
+      "ZETRIX"
+     ],
+     "source": {
+      "name": "i3investor（Bursa 文告）",
+      "url": "https://klse.i3investor.com/web/announcement/detail/2128406"
+     }
+    },
+    {
+     "tag": "政策",
+     "title": "国行：网络威胁下金融体系依然稳健，存款安全无虞",
+     "text": "国家银行周日表示，金融体系保持稳健，金融机构资本及流动性充足；部分数码银行及支付服务或出现暂时调整或中断，但不应被视为存款安全出现问题。国行要求金融机构及时通知客户并提供提款机、分行等替代渠道。",
+     "tickers": [],
+     "source": {
+      "name": "Bernama",
+      "url": "https://www.bernamabiz.com/news.php?id=2650278"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "国际货币基金：大马今年增长5.4%，2027年放缓至4.6%",
+     "text": "IMF 完成第四条款磋商后预测，大马经济今年增长5.4%，明年在出口强劲增长后放缓至约4.6%，2027年通胀约2%。财政赤字预计从2025年占国内生产总值3.7%降至今年约3.6%，2028年起降至3.0%。",
+     "tickers": [],
+     "source": {
+      "name": "Bernama",
+      "url": "https://www.bernamabiz.com/news.php?id=2649761"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "令吉上周兑美元微跌至4.1820，圣诞假期周交投料清淡",
+     "text": "令吉上周五兑美元收4.1820/1870，比前一周的4.1700/1750走软，但兑英镑、欧元及新元走强。Bank Muamalat 首席经济学家预计令吉本周在4.16至4.17之间偏强交易，并指国行2027年首季可能升息；圣诞节令本周交易日减少。",
+     "tickers": [],
+     "source": {
+      "name": "Bernama",
+      "url": "https://www.bernamabiz.com/news.php?id=2649854"
+     }
+    }
+   ],
+   "en": {
+    "title": "KLCI rises 4.84 points to 1,516.48 on Friday, ending a 13-day losing streak; index expands to 50 constituents today as EMPG debuts on the ACE Market",
+    "note": "The KLCI opened 2.18 points higher on Friday (Dec 18), dipped to 1,503.45, then closed at the day's high on late buying in selected heavyweights, ending a 13-session losing streak. Turnover jumped to RM3.38 billion from RM1.84 billion on Thursday, which Rakuten Trade partly attributed to institutional repositioning ahead of the index expansion, but decliners still outnumbered gainers and it said it is premature to call a recovery in sentiment. Petronas Chemicals rose 19 sen to RM3.71, Press Metal 10 sen to RM6.22, while Maybank fell 4 sen to RM9.89.",
+    "items": [
+     {
+      "tagEn": "IPO",
+      "title": "EMPG lists on the ACE Market today at 28 sen; Unioleo follows tomorrow",
+      "text": "EMPG Group debuts on the ACE Market today (Dec 21) at an offer price of 28 sen, after its public portion was oversubscribed 1.54 times, for a market value of about RM169.7 million at the IPO price. Fellow ACE newcomer Unioleo (20 sen, public portion 1.16 times oversubscribed) lists tomorrow (Dec 22)."
+     },
+     {
+      "tagEn": "Market",
+      "title": "KLCI expands to 50 constituents from today; Friday turnover jumps to RM3.38 billion",
+      "text": "The FBM KLCI grows from 30 to 50 constituents from today, with new members such as Eco-Shop, KPJ, Top Glove, ViTrox, Inari, IJM, Westports, United Plantations and Sime Darby entering at half weight in the first phase. Friday's market volume was 2.98 billion shares worth RM3.38 billion, well above Thursday's RM1.84 billion, which an analyst partly linked to institutional repositioning."
+     },
+     {
+      "tagEn": "Energy",
+      "title": "Eden and Sunview form alliance to explore solar and battery storage projects in Gebeng, Kuantan",
+      "text": "Eden Inc and Sunview Group signed a strategic alliance to develop solar PV plants with battery energy storage systems (BESS) on mutually agreed land, targeting renewable schemes such as CRESS. Eden's group and a related company own about 307.561 hectares of industrial land in Gebeng, Kuantan, one of the sites under consideration; tariffs and contract terms will be agreed project by project."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Bursa's suit against Zetrix AI heard today; shares fell 12.5% on Friday",
+      "text": "Zetrix AI said the hearing of the legal action brought against it by Bursa Malaysia Securities has been brought forward to today (Dec 21) from Dec 22; the filing gave no details of the suit. Zetrix fell 0.5 sen to 3.5 sen on Friday on 249 million shares, the most actively traded counter."
+     },
+     {
+      "tagEn": "Policy",
+      "title": "BNM: financial system remains sound amid cyber threats, deposits are safe",
+      "text": "Bank Negara Malaysia said on Sunday the financial system remains sound, with institutions holding strong capital and liquidity. Some digital banking and payment services may see temporary adjustments or disruptions, which should not be mistaken for concerns over deposit safety; banks must keep customers informed and offer alternatives such as ATMs and branches."
+     },
+     {
+      "tagEn": "Market",
+      "title": "IMF sees Malaysia growing 5.4% this year, moderating to 4.6% in 2027",
+      "text": "After its Article IV consultation, the IMF projected Malaysia's economy to grow 5.4% this year and about 4.6% next year following exceptionally strong export growth, with inflation around 2% in 2027. The fiscal deficit is expected to ease from 3.7% of GDP in 2025 to about 3.6% this year and 3.0% from 2028."
+     },
+     {
+      "tagEn": "Market",
+      "title": "Ringgit edges lower to 4.1820 against the US dollar; thin holiday week ahead",
+      "text": "The ringgit closed Friday at 4.1820/1870 against the US dollar, weaker than 4.1700/1750 a week earlier, but firmer against the pound, euro and Singapore dollar. Bank Muamalat's chief economist expects it to trade positively at 4.16–4.17 this week and flagged a possible OPR hike in the first quarter of 2027; Christmas shortens the trading week."
+     }
+    ]
+   },
+   "poll": {
+    "question": "📊 投票：EMPG 今天以28仙登陆 ACE 市场，你猜首日收盘会？",
+    "options": [
+     "高过 28 仙 📈",
+     "刚好 28 仙 ➖",
+     "跌破 28 仙 📉"
+    ]
+   }
+  },
+  {
    "kind": "weekly",
    "date": "2026-12-19",
    "title": "马股本周跌15.36点收1,516.48点、周五终结13连跌；雀巢大马 RM1.8 billion 出售冰淇淋业务",
