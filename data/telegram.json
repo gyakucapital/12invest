@@ -81,7 +81,8 @@
   "2026-12-16",
   "2026-12-17",
   "2026-12-18",
-  "weekly-2026-12-19"
+  "weekly-2026-12-19",
+  "2026-12-21"
  ],
  "polls": [
   "post:2026-11-05-ioipgreit",
@@ -157,7 +158,8 @@
   "news:2026-12-18",
   "weekly:2026-12-19",
   "post:2026-12-19-transfer-cap-cybersecurity",
-  "post:2026-12-20-malaysia-insurance-industry"
+  "post:2026-12-20-malaysia-insurance-industry",
+  "news:2026-12-21"
  ],
  "links": {
   "2026-11-14-senfong": "https://t.me/public12invest/3799",
@@ -227,6 +229,7 @@
   "news:2026-12-18": "📊 投票：雀巢大马卖冰淇淋业务套现 RM1.8 billion，你最在意哪一点？",
   "weekly:2026-12-19": "📊 投票：综指周一扩容至 50 只，20 只新成份股中你最想追踪哪一只？",
   "post:2026-12-19-transfer-cap-cybersecurity": "📊 投票：单笔转账卡在 RM1 万，对你影响多大？",
-  "post:2026-12-20-malaysia-insurance-industry": "📊 投票：你的保单是跟哪一类公司买的？"
+  "post:2026-12-20-malaysia-insurance-industry": "📊 投票：你的保单是跟哪一类公司买的？",
+  "news:2026-12-21": "📊 投票：EMPG 今天以 28 仙登陆 ACE 市场，你猜首日收盘会？"
  }
 }
