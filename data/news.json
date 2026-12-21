@@ -2,6 +2,181 @@
  "note": "每日马股速报。每天由排程任务根据公开新闻整理，摘要为 12Invest 自行撰写，每条附来源。",
  "days": [
   {
+   "date": "2026-12-22",
+   "title": "综指扩容首日跌6.81点收1,509.67点；Bursa 告 Zetrix 追讨股息案1月4日宣判，Unioleo 今上市",
+   "market": {
+    "index": "FBM KLCI",
+    "date": "2026-12-21",
+    "close": "1,509.67",
+    "change": "-6.81（-0.45%）",
+    "breadth": "涨 261 / 跌 695 / 平 417",
+    "turnover": "21.8亿股，RM1.99 billion",
+    "note": "综指扩容至50只成份股首日（12月21日）低开后全天在1,502.75至1,511.79点之间徘徊，银行权值股再遭抛售，加上缺乏买盘及国内政治发展，终场跌6.81点。成交额从周五的 RM3.38 billion 降至 RM1.99 billion；乐天证券指周五尾盘反弹属机构调整持股、为时短暂，外资持续抛售，预计综指本周在1,490至1,520点间波动。马银行跌4仙至 RM9.85，国能跌4仙至 RM12.10，大众银行跌5仙至 RM4.35。",
+    "source": {
+     "name": "The Star（Bernama）",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/21/bursa-malaysia-ends-lower-amid-cautious-sentiment"
+    }
+   },
+   "items": [
+    {
+     "tag": "企业动态",
+     "title": "Bursa 追讨 Zetrix AI 未派股息案，法庭1月4日宣判",
+     "text": "Zetrix AI 周一文告指，马交所证券（Bursa Malaysia Securities）就未派发的2025财年每股2.89仙股息起诉该公司及股票登记处一案，法庭将于1月4日作出裁决；截至11月23日仍有约 RM105.2 million 股息未付。Zetrix 周一跌0.5仙（14.29%）至3仙，市值约 RM255.06 million。",
+     "tickers": [
+      "ZETRIX"
+     ],
+     "source": {
+      "name": "The Edge",
+      "url": "https://theedgemalaysia.com/node/830592"
+     }
+    },
+    {
+     "tag": "IPO",
+     "title": "Unioleo 今天登陆 ACE 市场；EMPG 首日开盘平发售价",
+     "text": "废轮胎回收商 Unioleo 今天（12月22日）以每股20仙在 ACE 市场挂牌。昨天上市的 EMPG 以发售价28仙开盘，市值约 RM169.68 million；公司表示已敲定100个新寄卖专柜中的30个，并从 RM34.05 million 上市所得中拨出 RM25 million 扩展零售网络。",
+     "tickers": [
+      "UNIOLEO",
+      "EMPG"
+     ],
+     "source": {
+      "name": "KLSE Screener（The Edge）",
+      "url": "https://www.klsescreener.com/v2/news/view/1844411/EMPG_secures_30_new_consignment_counters_under_retail_expansion_plan"
+     }
+    },
+    {
+     "tag": "能源",
+     "title": "Sunview 瞄准 CRESS 计划下 1GW 太阳能及储能项目",
+     "text": "Sunview Group 计划在 CRESS 计划下发展最高 1GW 太阳能及 500MW／2,000MWh 电池储能，Crewstone International 以非约束性信函表示可提供最多 RM1 billion 股权支持。合作伙伴包括 Eden Inc，后者提供关丹格宾约760英亩土地。",
+     "tickers": [
+      "SUNVIEW",
+      "EDEN"
+     ],
+     "source": {
+      "name": "M+ Online（Mplus Market Pulse）",
+      "url": "https://klse.i3investor.com/web/blog/detail/MplusOnline/2026-12-21-story-h503261813-Mplus_Market_Pulse_21_Dec_2026"
+     }
+    },
+    {
+     "tag": "合约",
+     "title": "Datasonic 旗下 RM140 million 内政部 iKad 合约延长24个月",
+     "text": "Datasonic 子公司 Datasonic Technologies 获内政部把价值 RM140 million 的 iKad 合约延长24个月至2029年4月30日，子公司须相应延长 RM2.33 million 履约保证金。",
+     "tickers": [
+      "DSONIC"
+     ],
+     "source": {
+      "name": "M+ Online（Mplus Market Pulse）",
+      "url": "https://klse.i3investor.com/web/blog/detail/MplusOnline/2026-12-21-story-h503261813-Mplus_Market_Pulse_21_Dec_2026"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "Bina Puri 建议附加股，每5股配2股、指示价20仙",
+     "text": "Bina Puri 建议以每5股配2股、指示价20仙发售附加股，可筹 RM41.99 million 至 RM74.58 million，属于 RM343.98 million 负债重组计划的一部分；其中 RM21.67 million 用于偿还债权人，最多 RM50.44 million 作营运资金，原定的免费凭单 C 已取消。",
+     "tickers": [
+      "BPURI"
+     ],
+     "source": {
+      "name": "M+ Online（Mplus Market Pulse）",
+      "url": "https://klse.i3investor.com/web/blog/detail/MplusOnline/2026-12-21-story-h503261813-Mplus_Market_Pulse_21_Dec_2026"
+     }
+    },
+    {
+     "tag": "业绩",
+     "title": "MCE 首季净利减半；ICT Zone 第三季净利增29%",
+     "text": "MCE Holdings 截至10月31日的2027财年首季净利按年跌49.6%至 RM2.11 million，营业额则增22.8%至 RM48.52 million。ICT Zone Asia 2027财年第三季净利按年增29.3%至 RM5.69 million，营业额 RM54.09 million，未宣布派息。",
+     "tickers": [
+      "MCEHLDG",
+      "ICTZONE"
+     ],
+     "source": {
+      "name": "M+ Online（Mplus Market Pulse）",
+      "url": "https://klse.i3investor.com/web/blog/detail/MplusOnline/2026-12-21-story-h503261813-Mplus_Market_Pulse_21_Dec_2026"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "MGB 与 Talam Transform 终止沙登发展联营",
+     "text": "MGB 子公司 Prisma Kasturi 已签署终止契约，结束与 Talam Transform 在沙登武吉沙登花园约16.5英亩土地的联营发展，该项目连同 Kandis Permai 的总发展值为 RM861.35 million。",
+     "tickers": [
+      "MGB",
+      "TALAMT"
+     ],
+     "source": {
+      "name": "M+ Online（Mplus Market Pulse）",
+      "url": "https://klse.i3investor.com/web/blog/detail/MplusOnline/2026-12-21-story-h503261813-Mplus_Market_Pulse_21_Dec_2026"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "Pos Malaysia 航空子公司获大马银行最多 RM30 million 融资",
+     "text": "Pos Malaysia 子公司 Pos Aviation 获 AmBank (M) 提供最多 RM30 million 多项贸易融资额度，年限及利率未披露。",
+     "tickers": [
+      "POS",
+      "AMBANK"
+     ],
+     "source": {
+      "name": "M+ Online（Mplus Market Pulse）",
+      "url": "https://klse.i3investor.com/web/blog/detail/MplusOnline/2026-12-21-story-h503261813-Mplus_Market_Pulse_21_Dec_2026"
+     }
+    }
+   ],
+   "en": {
+    "title": "KLCI falls 6.81 points to 1,509.67 on first day of 50-stock index; court to rule Jan 4 in Bursa's Zetrix dividend suit as Unioleo lists today",
+    "note": "On its first day as a 50-stock index (Dec 21), the KLCI opened lower and traded between 1,502.75 and 1,511.79, closing down 6.81 points as heavyweight banks faced renewed selling amid thin buying interest and domestic political developments. Turnover fell to RM1.99 billion from RM3.38 billion on Friday; Rakuten Trade said Friday's late rally, driven by institutional rebalancing, was short-lived, with foreign selling persisting, and sees the index between 1,490 and 1,520 this week. Maybank fell 4 sen to RM9.85, Tenaga 4 sen to RM12.10 and Public Bank 5 sen to RM4.35.",
+    "items": [
+     {
+      "tagEn": "Corporate",
+      "title": "Court to rule on Jan 4 in Bursa's suit against Zetrix AI over unpaid dividends",
+      "text": "Zetrix AI said on Monday the court will decide on Jan 4 in Bursa Malaysia Securities' suit against the company and its share registrar over the unpaid FY2025 dividend of 2.89 sen per share; about RM105.2 million was still owed as at Nov 23. The stock fell 0.5 sen (14.29%) to 3 sen on Monday, for a market value of about RM255.06 million."
+     },
+     {
+      "tagEn": "IPO",
+      "title": "Unioleo debuts on the ACE Market today; EMPG opened flat at its IPO price",
+      "text": "Waste-tyre recycler Unioleo lists on the ACE Market today (Dec 22) at 20 sen a share. EMPG, which listed yesterday, opened at its 28 sen offer price for a market value of about RM169.68 million; it says it has secured 30 of 100 planned new consignment counters and set aside RM25 million of its RM34.05 million IPO proceeds for retail expansion."
+     },
+     {
+      "tagEn": "Energy",
+      "title": "Sunview targets up to 1GW of solar and storage under CRESS",
+      "text": "Sunview Group plans up to 1GW of solar and 500MW/2,000MWh of battery storage under the CRESS scheme, with Crewstone International indicating up to RM1 billion of equity support in a non-binding letter. Partners include Eden Inc, which offered about 760 acres in Gebeng, Kuantan."
+     },
+     {
+      "tagEn": "Contract",
+      "title": "Datasonic unit's RM140 million iKad contract extended by 24 months",
+      "text": "Datasonic Technologies won a 24-month extension of its RM140 million iKad contract with the Home Affairs Ministry, now running to April 30, 2029, and must extend its RM2.33 million performance bond accordingly."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Bina Puri proposes 2-for-5 rights issue at an indicative 20 sen",
+      "text": "Bina Puri proposes a two-for-five rights issue at an indicative 20 sen to raise RM41.99 million to RM74.58 million, as part of a RM343.98 million liabilities restructuring; RM21.67 million goes to creditors and up to RM50.44 million to working capital, while the planned free Warrants C have been dropped."
+     },
+     {
+      "tagEn": "Results",
+      "title": "MCE's 1Q profit halves; ICT Zone's 3Q profit rises 29%",
+      "text": "MCE Holdings' net profit for 1QFY2027 (to Oct 31) fell 49.6% year-on-year to RM2.11 million even as revenue rose 22.8% to RM48.52 million. ICT Zone Asia's 3QFY2027 net profit rose 29.3% to RM5.69 million on revenue of RM54.09 million, with no dividend declared."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "MGB and Talam Transform end Serdang joint venture",
+      "text": "MGB unit Prisma Kasturi signed a deed terminating its joint venture with Talam Transform over about 16.5 acres in Taman Bukit Serdang; the project, together with Kandis Permai's, had a combined GDV of RM861.35 million."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Pos Malaysia's aviation unit gets up to RM30 million financing from AmBank",
+      "text": "Pos Aviation secured up to RM30 million in multi-trade financing facilities from AmBank (M); tenure and rates were not disclosed."
+     }
+    ]
+   },
+   "poll": {
+    "question": "📊 投票：Bursa 告 Zetrix 追讨 RM105.2 million 股息，1月4日宣判，你猜结局？",
+    "options": [
+     "法庭下令限期派息 ⚖️",
+     "再拖一阵、另有安排 ⏳",
+     "回教债信托人介入搅局 🔄",
+     "这只股我不碰 🙈"
+    ]
+   }
+  },
+  {
    "date": "2026-12-21",
    "title": "综指周五涨4.84点收1,516.48点、终结13连跌；今起扩容至50只成份股，EMPG 登陆 ACE 市场",
    "market": {
