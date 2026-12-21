@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "note": "Malaysian IPO calendar. Dates are Malaysia time from prospectus / company press releases / news. Keep every entry sourced.",
  "ipos": [
   {
@@ -616,7 +616,7 @@
     "https://mahersaham.com/blogs/empg-group-ipo-ace-market",
     "https://ipomalaysia.com/"
    ],
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "ballot": "2026-12-04",
    "code": "0488",
    "result": {
@@ -624,8 +624,10 @@
     "sources": [
      "https://www.max-infos.com/2026/12/07/ipo-empg-group-berhad-terlebih-langgan-1-54-kali-sedia-disenarai-di-pasaran-ace-21-disember/",
      "https://www.businesstoday.com.my/2026/12/07/empg-group-ipo-receives-modest-1-54-times-subscription/",
-     "https://www.isaham.my/ipo"
-    ]
+     "https://www.isaham.my/ipo",
+     "https://www.dagangnews.com/article/terkini/saham-empg-group-dibuka-28-sen-pada-penampilan-sulung-di-pasaran-ace-79647"
+    ],
+    "open": 0.28
    }
   },
   {
@@ -649,7 +651,7 @@
     "https://www.isaham.my/stock/unioleo/profile",
     "https://www.isaham.my/ipo/insights/unioleo-holdings-berhad"
    ],
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "code": "0489",
    "result": {
     "oversub": 0.16,
@@ -683,7 +685,7 @@
     "https://www.isaham.my/ipo",
     "https://www.klsescreener.com/v2/ipos"
    ],
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "code": "0490"
   }
  ]
