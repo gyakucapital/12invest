@@ -82,7 +82,8 @@
   "2026-12-17",
   "2026-12-18",
   "weekly-2026-12-19",
-  "2026-12-21"
+  "2026-12-21",
+  "2026-12-22"
  ],
  "polls": [
   "post:2026-11-05-ioipgreit",
@@ -159,7 +160,8 @@
   "weekly:2026-12-19",
   "post:2026-12-19-transfer-cap-cybersecurity",
   "post:2026-12-20-malaysia-insurance-industry",
-  "news:2026-12-21"
+  "news:2026-12-21",
+  "news:2026-12-22"
  ],
  "links": {
   "2026-11-14-senfong": "https://t.me/public12invest/3799",
@@ -230,6 +232,7 @@
   "weekly:2026-12-19": "📊 投票：综指周一扩容至 50 只，20 只新成份股中你最想追踪哪一只？",
   "post:2026-12-19-transfer-cap-cybersecurity": "📊 投票：单笔转账卡在 RM1 万，对你影响多大？",
   "post:2026-12-20-malaysia-insurance-industry": "📊 投票：你的保单是跟哪一类公司买的？",
-  "news:2026-12-21": "📊 投票：EMPG 今天以 28 仙登陆 ACE 市场，你猜首日收盘会？"
+  "news:2026-12-21": "📊 投票：EMPG 今天以 28 仙登陆 ACE 市场，你猜首日收盘会？",
+  "news:2026-12-22": "📊 投票：Bursa 告 Zetrix 追讨 RM105.2 million 股息，1 月 4 日宣判，你猜结局？"
  }
 }
