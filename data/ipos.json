@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "note": "Malaysian IPO calendar. Dates are Malaysia time from prospectus / company press releases / news. Keep every entry sourced.",
  "ipos": [
   {
@@ -616,7 +616,7 @@
     "https://mahersaham.com/blogs/empg-group-ipo-ace-market",
     "https://ipomalaysia.com/"
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "ballot": "2026-12-04",
    "code": "0488",
    "result": {
@@ -625,9 +625,13 @@
      "https://www.max-infos.com/2026/12/07/ipo-empg-group-berhad-terlebih-langgan-1-54-kali-sedia-disenarai-di-pasaran-ace-21-disember/",
      "https://www.businesstoday.com.my/2026/12/07/empg-group-ipo-receives-modest-1-54-times-subscription/",
      "https://www.isaham.my/ipo",
-     "https://www.dagangnews.com/article/terkini/saham-empg-group-dibuka-28-sen-pada-penampilan-sulung-di-pasaran-ace-79647"
+     "https://www.dagangnews.com/article/terkini/saham-empg-group-dibuka-28-sen-pada-penampilan-sulung-di-pasaran-ace-79647",
+     "https://www.europesays.com/us/1271010/",
+     "https://www.theborneopost.com/2026/12/21/empg-group-makes-ace-market-debut-at-rm0-28-per-share/",
+     "https://kiosknews.app/article/cd02d89732084d94"
     ],
-    "open": 0.28
+    "open": 0.28,
+    "close": 0.23
    }
   },
   {
@@ -651,15 +655,17 @@
     "https://www.isaham.my/stock/unioleo/profile",
     "https://www.isaham.my/ipo/insights/unioleo-holdings-berhad"
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "code": "0489",
    "result": {
     "oversub": 0.16,
     "sources": [
      "https://www.dagangnews.com/article/terkini/ipo-unioleo-holdings-terlebih-langgan-116-kali-menjelang-penyenaraian-di-pasaran-ace-bursa-malaysia-79232",
      "https://www.businesstoday.com.my/2026/12/11/ace-market-bound-unioleo-records-ipo-subscription-rate-of-1-16-times/",
-     "https://www.isaham.my/ipo"
-    ]
+     "https://www.isaham.my/ipo",
+     "https://www.isaham.my/stock/unioleo/profile"
+    ],
+    "open": 0.175
    }
   },
   {
@@ -685,7 +691,7 @@
     "https://www.isaham.my/ipo",
     "https://www.klsescreener.com/v2/ipos"
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "code": "0490"
   }
  ]
