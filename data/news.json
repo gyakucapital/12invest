@@ -2,6 +2,169 @@
  "note": "每日马股速报。每天由排程任务根据公开新闻整理，摘要为 12Invest 自行撰写，每条附来源。",
  "days": [
   {
+   "date": "2026-12-23",
+   "title": "银行股带动综指涨16.65点收1,526.32点；LAC Med 获 RM25.7 million 心导管室合约",
+   "market": {
+    "index": "FBM KLCI",
+    "date": "2026-12-22",
+    "close": "1,526.32",
+    "change": "+16.65（+1.10%）",
+    "breadth": "涨 400 / 跌 499 / 平 442",
+    "turnover": "23.2亿股，RM1.87 billion",
+    "note": "综指周二（12月22日）低开于1,506.30点后，在金融权值股逢低买盘带动下反弹，全天介于1,504.22至1,528.08点，逆区域跌势收高16.65点。不过下跌股多于上涨股，乐天证券指买盘主要集中在少数权值股，市场情绪仍脆弱，并把本周综指波动区间上调至1,500至1,530点。成交额从周一的 RM1.99 billion 降至 RM1.87 billion。",
+    "source": {
+     "name": "Free Malaysia Today（Bernama）",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/22/bursa-s-key-index-rebounds-on-bargain-hunting-in-financial-stocks"
+    }
+   },
+   "items": [
+    {
+     "tag": "大市",
+     "title": "银行权值股领涨，马银行重返 RM10",
+     "text": "马银行周二涨15仙至 RM10.00，联昌国际涨11仙至 RM7.19，大众银行涨7仙至 RM4.42，国能涨8仙至 RM12.18，IHH 涨6仙至 RM7.06；金融服务指数涨242.92点。但富马中型股指数跌62.84点、ACE 指数跌35.15点至4,606.02点，涨势集中在大型股。",
+     "tickers": [
+      "MAYBANK",
+      "CIMB",
+      "PBBANK",
+      "TENAGA",
+      "IHH"
+     ],
+     "source": {
+      "name": "Free Malaysia Today（Bernama）",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/22/bursa-s-key-index-rebounds-on-bargain-hunting-in-financial-stocks"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "雀巢、石油气、种植股走高；MPI、云顶、杨忠礼电力回落",
+     "text": "雀巢涨84仙至 RM99.02，国油气体涨56仙至 RM18.14，吉隆坡甲洞与联合种植各涨42仙至 RM20.68 和 RM29.02，云顶种植涨33仙至 RM4.85，种植指数涨107.62点。跌幅榜上，MPI 跌24仙至 RM32.14，云顶跌20仙至 RM1.34，杨忠礼电力跌17仙至 RM3.31。",
+     "tickers": [
+      "NESTLE",
+      "PETGAS",
+      "KLK",
+      "UTDPLT",
+      "GENP",
+      "MPI",
+      "GENTING",
+      "YTLPOWR"
+     ],
+     "source": {
+      "name": "Free Malaysia Today（Bernama）",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/22/bursa-s-key-index-rebounds-on-bargain-hunting-in-financial-stocks"
+     }
+    },
+    {
+     "tag": "合约",
+     "title": "LAC Med 旗下子公司获 RM25.7 million 心导管室合约",
+     "text": "LAC Med 子公司 LAC Medical Supplies 与本地医疗项目伙伴合作，获颁约 RM25.7 million 合约，为哥打巴鲁 Raja Perempuan Zainab II 医院及马六甲医院建置两间侵入性心脏导管室，预定2028年移交、内部目标2027年完成。公司今年获得的合约已超过 RM220 million，订单达 RM341.2 million 新高。",
+     "tickers": [
+      "LACMED"
+     ],
+     "source": {
+      "name": "UMonline（Head Topics）",
+      "url": "https://my.headtopics.com/news/lac-med-secures-rm25-7-million-contract-to-equip-two-90949530"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "外资持股比率徘徊17.8%，今年前11个月净卖 RM7.1 billion",
+     "text": "外资持股占大马股市市值比率11月为17.8%，接近10月17.7%的纪录低点；外国机构今年首11个月净卖出 RM7.1 billion 大马股票，2025年则净卖 RM22.5 billion。报道指政局不明朗令外资观望，TA 证券认为相关消息较可能压抑而非打乱大市。",
+     "tickers": [],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/22/foreign-funds-skirt-bursa-malaysia-as-political-uncertainty-continues"
+     }
+    },
+    {
+     "tag": "环球",
+     "title": "美国收紧对华芯片出口，亚洲科技股再受压",
+     "text": "亚洲股市周二多数下跌，美国收紧对中国的芯片出口限制令科技股再遭抛售。乐天证券提醒，AI 开支疑虑、美国高利率及中东地缘紧张仍是风险；本地科技股方面，MPI 当天跌24仙。",
+     "tickers": [
+      "MPI"
+     ],
+     "source": {
+      "name": "Free Malaysia Today（Bernama）",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/22/bursa-s-key-index-rebounds-on-bargain-hunting-in-financial-stocks"
+     }
+    },
+    {
+     "tag": "IPO",
+     "title": "Unioleo 上市首日以17.5仙开盘，低于20仙发售价",
+     "text": "废轮胎回收商 Unioleo 周二登陆 ACE 市场，开盘价17.5仙，较20仙发售价低2.5仙；其公众部分认购仅超额0.16倍（认购1.16倍）。",
+     "tickers": [
+      "UNIOLEO"
+     ],
+     "source": {
+      "name": "isaham",
+      "url": "https://www.isaham.my/stock/unioleo/profile"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "Zetrix 再跌至2.5仙，成交量居首",
+     "text": "Zetrix AI 周二跌0.5仙至2.5仙，为全场最活跃股之一；马交所证券追讨其未派股息一案将于1月4日宣判。同列最活跃股的顶级手套跌2仙至77仙。",
+     "tickers": [
+      "ZETRIX",
+      "TOPGLOV"
+     ],
+     "source": {
+      "name": "Free Malaysia Today（Bernama）",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/22/bursa-s-key-index-rebounds-on-bargain-hunting-in-financial-stocks"
+     }
+    }
+   ],
+   "en": {
+    "title": "Banks lift KLCI 16.65 points to 1,526.32; LAC Med wins RM25.7 million cardiac lab contract",
+    "note": "The KLCI opened lower at 1,506.30 on Tuesday (Dec 22) but rebounded on bargain-hunting in financial heavyweights, trading between 1,504.22 and 1,528.08 and closing up 16.65 points against a mostly weaker region. Losers still outnumbered gainers; Rakuten Trade said buying was largely confined to selected heavyweights and sentiment remains fragile, and raised its weekly KLCI range to 1,500–1,530. Turnover eased to RM1.87 billion from RM1.99 billion on Monday.",
+    "items": [
+     {
+      "tagEn": "Market",
+      "title": "Bank heavyweights lead; Maybank back at RM10",
+      "text": "Maybank rose 15 sen to RM10.00, CIMB 11 sen to RM7.19, Public Bank 7 sen to RM4.42, Tenaga 8 sen to RM12.18 and IHH 6 sen to RM7.06; the financial services index gained 242.92 points. The FBM Mid Cap fell 62.84 points and the FBM ACE 35.15 points to 4,606.02, showing gains were concentrated in big caps."
+     },
+     {
+      "tagEn": "Market",
+      "title": "Nestle, Petronas Gas and planters gain; MPI, Genting and YTL Power slip",
+      "text": "Nestle rose 84 sen to RM99.02, Petronas Gas 56 sen to RM18.14, KLK and United Plantations 42 sen each to RM20.68 and RM29.02, and Genting Plantations 33 sen to RM4.85; the plantation index added 107.62 points. On the losing side, MPI fell 24 sen to RM32.14, Genting 20 sen to RM1.34 and YTL Power 17 sen to RM3.31."
+     },
+     {
+      "tagEn": "Contract",
+      "title": "LAC Med unit wins RM25.7 million cardiac catheterisation lab contract",
+      "text": "LAC Med's subsidiary LAC Medical Supplies, with a local healthcare project partner, won a contract of about RM25.7 million to equip two invasive cardiology labs at Hospital Raja Perempuan Zainab II in Kota Bharu and Hospital Melaka, with handover scheduled for 2028 and an internal completion target of 2027. Contract wins this year exceed RM220 million and its order book is a record RM341.2 million."
+     },
+     {
+      "tagEn": "Market",
+      "title": "Foreign shareholding hovers at 17.8%; net foreign selling of RM7.1 billion in 11 months",
+      "text": "Foreign ownership was 17.8% of Bursa's market capitalisation in November, near October's record low of 17.7%. Foreign institutions sold a net RM7.1 billion of Malaysian equities in the first 11 months of 2026, after RM22.5 billion in 2025. Political uncertainty is keeping foreign funds on the sidelines, though TA Securities expects headlines to cap rather than derail the market."
+     },
+     {
+      "tagEn": "Global",
+      "title": "Tighter US chip curbs on China weigh on Asian tech",
+      "text": "Asian markets were mostly lower on Tuesday as tighter US chip export restrictions on China triggered renewed selling in tech stocks. Rakuten Trade flagged AI spending concerns, higher US interest rates and Middle East tensions as risks; locally, MPI fell 24 sen."
+     },
+     {
+      "tagEn": "IPO",
+      "title": "Unioleo opens at 17.5 sen on debut, below its 20 sen IPO price",
+      "text": "Waste-tyre recycler Unioleo listed on the ACE Market on Tuesday and opened at 17.5 sen, 2.5 sen below its 20 sen offer price; its public portion was oversubscribed by just 0.16 times (1.16 times subscribed)."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Zetrix slides to 2.5 sen, among the most active",
+      "text": "Zetrix AI fell 0.5 sen to 2.5 sen on Tuesday, among the most actively traded counters; the court will rule on Jan 4 in Bursa Malaysia Securities' suit over its unpaid dividend. Top Glove, also among the most active, fell 2 sen to 77 sen."
+     }
+    ]
+   },
+   "poll": {
+    "question": "📊 投票：综指昨天大涨16.65点，但跌股（499）比涨股（400）多，你怎么解读？",
+    "options": [
+     "银行权值股独撑大局 🏦",
+     "年底橱窗粉饰行情 🎄",
+     "真反弹的开始 🚀",
+     "只是跌深技术反弹 🔄"
+    ]
+   }
+  },
+  {
    "date": "2026-12-22",
    "title": "综指扩容首日跌6.81点收1,509.67点；Bursa 告 Zetrix 追讨股息案1月4日宣判，Unioleo 今上市",
    "market": {
