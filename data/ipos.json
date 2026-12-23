@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "note": "Malaysian IPO calendar. Dates are Malaysia time from prospectus / company press releases / news. Keep every entry sourced.",
  "ipos": [
   {
@@ -655,7 +655,7 @@
     "https://www.isaham.my/stock/unioleo/profile",
     "https://www.isaham.my/ipo/insights/unioleo-holdings-berhad"
    ],
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "code": "0489",
    "result": {
     "oversub": 0.16,
@@ -663,9 +663,13 @@
      "https://www.dagangnews.com/article/terkini/ipo-unioleo-holdings-terlebih-langgan-116-kali-menjelang-penyenaraian-di-pasaran-ace-bursa-malaysia-79232",
      "https://www.businesstoday.com.my/2026/12/11/ace-market-bound-unioleo-records-ipo-subscription-rate-of-1-16-times/",
      "https://www.isaham.my/ipo",
-     "https://www.isaham.my/stock/unioleo/profile"
+     "https://www.isaham.my/stock/unioleo/profile",
+     "https://rates.my/ipo",
+     "https://berita.rtm.gov.my/niaga/senarai-berita-niaga/senarai-artikel/saham-unioleo-susut-12-5-pada-hari-pertama-penyenaraian/",
+     "https://www.dagangnews.com/article/terkini/syarikat-kitar-semula-tayar-terpakai-unioleo-mulakan-penampilan-di-pasaran-ace-pada-harga-175-sen-79727"
     ],
-    "open": 0.175
+    "open": 0.175,
+    "close": 0.175
    }
   },
   {
@@ -691,7 +695,7 @@
     "https://www.isaham.my/ipo",
     "https://www.klsescreener.com/v2/ipos"
    ],
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "code": "0490"
   }
  ]
