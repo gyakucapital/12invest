@@ -413,7 +413,7 @@
     "https://www.thestar.com.my/business/business-news/2026/10/28/impact-capital-holdings-launches-ipo-prospectus",
     "https://www.klsescreener.com/v2/ipos"
    ],
-   "checked": "2026-11-25",
+   "checked": "2026-12-23",
    "code": "0483",
    "result": {
     "oversub": 139.69,
@@ -422,7 +422,10 @@
      "https://www.thestar.com.my/business/business-news/2026/11/13/impact-capital-ipo-oversubscribed-by-13969-times",
      "https://www.dagangnews.com/article/terkini/saham-impact-capital-dibuka-32-sen-premium-4545-pada-penampilan-sulung-di-pasaran-ace-78133",
      "https://theedgemalaysia.com/node/826974",
-     "https://rates.my/ipo/impact-capital-holdings"
+     "https://rates.my/ipo/impact-capital-holdings",
+     "https://www.thestar.com.my/business/business-news/2026/11/25/impact-capital-debuts-at-45-premium-on-ace-market",
+     "https://www.thestar.com.my/business/business-news/2026/11/24/impact-capital-opens-higher-on-ace-market-debut",
+     "https://www.businesstoday.com.my/2026/11/24/impact-capital-debuts-45-above-ipo-price/"
     ],
     "open": 0.32,
     "close": 0.225
@@ -481,7 +484,7 @@
     "https://www.dagangnews.com/article/terkini/yes-group-lancar-ipo-pada-harga-18-sen-sesaham-sasar-raih-rm25-juta-menjelang-penyenaraian-di-pasaran-ace-76990",
     "https://klse.i3investor.com/web/announcement/detail/2089745"
    ],
-   "checked": "2026-12-20",
+   "checked": "2026-12-23",
    "ballot": "2026-11-17",
    "code": "0485 (YES)",
    "result": {
@@ -491,7 +494,9 @@
      "https://www.dagangnews.com/article/terkini/saham-yes-group-dibuka-185-sen-pada-penampilan-sulung-di-pasaran-ace-78300",
      "https://freemalaysiatoday.com/category/business/2026/11/26/bursa-ends-higher-in-line-with-upbeat-regional-markets",
      "https://www.financialcontent.com/article/accwirecq-2026-11-26-yes-group-management-berhad-marks-new-chapter-with-successful-ace-market-listing",
-     "https://www.thestar.com.my/business/business-news/2026/11/17/yes-group-ipo-public-portion-subscribed-280-times-ahead-of-ace-market-debut"
+     "https://www.thestar.com.my/business/business-news/2026/11/17/yes-group-ipo-public-portion-subscribed-280-times-ahead-of-ace-market-debut",
+     "https://www.businesstoday.com.my/2026/11/26/yes-group-opens-2-78-above-ipo-price-in-ace-market-debut/",
+     "https://dealroom.co/news/175906-yes-group-raises-3-9m-in-muted-ace-market-debut/"
     ],
     "open": 0.185,
     "close": 0.18
@@ -515,7 +520,7 @@
     "Emits Berhad prospectus dated 6 November 2026",
     "https://www.klsescreener.com/v2/stocks/view/0486/emits-berhad"
    ],
-   "checked": "2026-12-02",
+   "checked": "2026-12-23",
    "code": "0486",
    "result": {
     "oversub": 6.43,
@@ -524,7 +529,8 @@
      "https://www.dagangnews.com/article/terkini/saham-emits-dibuka-165-sen-pada-penampilan-pertama-di-pasaran-ace-78550",
      "https://berita.rtm.gov.my/niaga/senarai-berita-niaga/senarai-artikel/dagangan-sulung-emits-bhd-di-pasaran-ace-bursa-malaysia/",
      "https://www.newsminimalist.com/articles/emits-shares-jump-156percent-on-ace-market-debut-13630ab6",
-     "https://urgent.news/2026/12/01/market-pulse-pm-dec-1-2026-watch"
+     "https://urgent.news/2026/12/01/market-pulse-pm-dec-1-2026-watch",
+     "https://www.thestar.com.my/business/business-news/2026/12/01/emits-rises-156-on-ace-market-debut"
     ],
     "open": 0.165,
     "close": 0.18
@@ -548,14 +554,16 @@
     "https://www.thestar.com.my/business/business-news/2026/11/18/sca-solutions-expects-to-raise-rm3192mil-from-ipo-for-business-expansion",
     "https://rates.my/ipo/sca-solutions"
    ],
-   "checked": "2026-12-09",
+   "checked": "2026-12-23",
    "code": "0487",
    "result": {
     "oversub": 2.67,
     "sources": [
      "https://www.dagangnews.com/article/terkini/ipo-sca-solutions-terlebih-langgan-267-kali-menjelang-penyenaraian-di-pasaran-ace-78531",
      "https://www.dagangnews.com/article/terkini/saham-sca-solutions-dibuka-23-sen-pada-penampilan-pertama-di-pasaran-ace-79046",
-     "https://www.thestar.com.my/business/business-news/2026/12/09/bursa-malaysia-sees-red-as-investors-brace-for-us-rate-hike"
+     "https://www.thestar.com.my/business/business-news/2026/12/09/bursa-malaysia-sees-red-as-investors-brace-for-us-rate-hike",
+     "https://www.businesstoday.com.my/2026/12/09/sca-solutions-closes-8-93-lower-after-weak-ace-market-debut/",
+     "https://www.businesstoday.com.my/2026/12/09/sca-solutions-opens-18-below-ipo-price-on-ace-market-debut/"
     ],
     "open": 0.23,
     "close": 0.255
@@ -578,7 +586,7 @@
     "https://www.businesstoday.com.my/2026/11/26/kk-mart-launches-ipo-at-rm0-55-sen-targets-dec-15-main-market-listing/",
     "https://ipomalaysia.com/ipo/kkmart"
    ],
-   "checked": "2026-12-15",
+   "checked": "2026-12-23",
    "code": "5360",
    "ballot": "2026-12-04",
    "result": {
@@ -589,7 +597,9 @@
      "https://theedgemalaysia.com/node/828533",
      "https://theedgemalaysia.com/node/829721",
      "https://www.thestar.com.my/business/business-news/2026/12/15/fbm-klci-extends-losing-streak-to-11th-session-amid-regional-sell-off",
-     "https://www.malaymail.com/news/money/2026/12/15/bursa-malaysia-ends-flat-as-late-buying-in-heavyweights-cushions-losses/247306"
+     "https://www.malaymail.com/news/money/2026/12/15/bursa-malaysia-ends-flat-as-late-buying-in-heavyweights-cushions-losses/247306",
+     "https://www.businesstoday.com.my/2026/12/15/kk-mart-shares-climb-4-72-on-bursa-debut-turnover-tops-232-million/",
+     "https://www.thestar.com.my/business/business-news/2026/12/15/kk-mart-debuts-at-54-sen-on-main-market"
     ],
     "open": 0.54,
     "close": 0.555
