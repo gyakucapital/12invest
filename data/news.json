@@ -2,6 +2,209 @@
  "note": "每日马股速报。每天由排程任务根据公开新闻整理，摘要为 12Invest 自行撰写，每条附来源。",
  "days": [
   {
+   "kind": "weekly",
+   "date": "2026-12-26",
+   "title": "圣诞短周综指涨31.04点收1,547.52点、三连升；Gadang 获 RM280 million 南北大道合约",
+   "market": {
+    "index": "FBM KLCI",
+    "range": "12月21日–12月24日",
+    "close": "1,547.52",
+    "change": "+31.04（+2.05%）",
+    "note": "综指周一在扩容至50只成份股首日跌6.81点，之后在银行、种植及医疗权值股买盘带动下连涨三天，周四（12月24日）再涨10.75点收1,547.52点，较上周五的1,516.48点上升31.04点；12月25日圣诞节休市，本周仅四个交易日。乐天证券指涨势主要来自年底窗口粉饰、集中在指数成份股，并非投资情绪全面好转，周四成交额仅 RM1.31 billion。",
+    "source": {
+     "name": "Malay Mail（Bernama）",
+     "url": "https://www.malaymail.com/news/money/2026/12/24/bursa-malaysia-wraps-up-christmas-eve-in-the-green-klci-rises-for-third-straight-session/248380"
+    }
+   },
+   "items": [
+    {
+     "tag": "IPO",
+     "title": "本周新股：EMPG、Unioleo 首日均跌破发售价；Advance Technologies 12月28日截止申购",
+     "text": "EMPG 周一（12月21日）登陆 ACE 市场，以发售价28仙开盘，首日收23仙，低于发售价17.9%；公众部分获1.54倍认购。Unioleo 周二挂牌，开盘及收市均为17.5仙，较20仙发售价低12.5%，公众部分认购1.16倍。下一只新股 Advance Technologies Asia（23仙）申购12月28日截止，12月30日抽签，2027年1月11日上市。",
+     "tickers": [
+      "EMPG",
+      "UNIOLEO",
+      "ADVANCE"
+     ],
+     "source": {
+      "name": "isaham",
+      "url": "https://www.isaham.my/ipo"
+     }
+    },
+    {
+     "tag": "合约",
+     "title": "Gadang 获 PLUS 颁 RM280.15 million 南北大道工程",
+     "text": "Gadang 获 PLUS 颁发 RM280.15 million 合约，在槟城 Juru 至 Sungai Dua 收费站之间的南北大道路段兴建主快车道及集散车道等工程，工期45个月，2027年1月8日动工，目标2030年10月7日完工。",
+     "tickers": [
+      "GADANG"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/23/gadang-bags-rm280mil-plus-highway-contract"
+     }
+    },
+    {
+     "tag": "合约",
+     "title": "MN Holdings 联营公司获国能两项高压电力工程，总值 RM160.99 million",
+     "text": "MN Holdings 子公司 MN Utilities Engineering 与 Pembinaan Tajri 组成的联营体（MN 持80%）获国能颁发两项合约，分别为柔佛士姑来275/132kV 输电总站修复首阶段（RM84.19 million，540天）及吉隆坡北区总站275kV 设备更换（RM76.8 million，730天）。MN 所占份额约 RM128.8 million，合约12月23日生效。",
+     "tickers": [
+      "MNHLDG",
+      "TENAGA"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/24/mn-holdings-secures-rm161mil-power-infrastructure-contracts-from-tnb"
+     }
+    },
+    {
+     "tag": "合约",
+     "title": "ETA Group 获大股东 RM175.93 million 工厂建筑合约，关联交易超出授权额度",
+     "text": "ETA Group 子公司获持股54.74%的大股东 ETA Industries 颁发三项设计兼建筑合约，总值 RM175.93 million，在雪州巴生甲抛兴建工厂及仓库，预计毛利约 RM8.38 million；同时把 RM167.55 million 分包予大股东旗下 ETA World。公司指出，建筑类经常性关联交易累计达 RM473.69 million，比股东通函估计的 RM70 million 高出576.7%。",
+     "tickers": [],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/24/eta-group-bags-rm17593mil-industrial-construction-contracts"
+     }
+    },
+    {
+     "tag": "合约",
+     "title": "Critical Holdings 子公司获 RM96.2 million 医疗科技厂无尘室合约",
+     "text": "Critical Holdings 子公司 Critical Engineering Solutions 获一家主板上市建筑公司颁发约 RM96.2 million 合约，为一座医疗科技制造厂建置无尘室生产楼层，预计2027年10月31日完成，料对2027及2028财年盈利有正面贡献。",
+     "tickers": [
+      "CHB"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/23/critical-holdings-secures-rm962mil-cleanroom-contracts"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "Sime Darby Property 两项收购获经济部批准，UNIRAZAK 大楼地段将重建",
+     "text": "Sime Darby Property 以 RM160 million 向国投公司（PNB）收购敦拉萨路 Wisma UNIRAZAK 的交易获经济部批准并已成为无条件，计划重建为发展总值约 RM900 million 的高档综合项目，目标2028年推出。另一项向 SD Guthrie 收购柔佛古来两幅永久地契土地、作价 RM418.5 million 的交易也获批准。",
+     "tickers": [
+      "SIMEPROP",
+      "SIMEPLT"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/24/sime-darby-property-secures-economy-ministry039s-approval-for-property-acquisitions"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "Warisan TC 以 RM20.02 million 脱售 Wacoal Malaysia 半数股权",
+     "text": "Warisan TC 把所持 Wacoal Malaysia 的50%股权以 RM20.02 million 现金卖给日本 Wacoal Corp，约为2003年入股成本 RM8 million 的2.5倍，预计2027财年录得约 RM10 million 脱售收益。所得中 RM15 million 用于偿还银行贷款，RM5 million 作营运资金。",
+     "tickers": [
+      "WARISAN"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/24/warisan-tc-exits-wacoal-malaysia-for-rm20mil"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "Bursa 追讨 Zetrix AI 未派股息案，法庭1月4日宣判",
+     "text": "马交所证券就 Zetrix AI 未派发的2025财年每股2.89仙股息起诉该公司及股票登记处，法庭将于1月4日裁决；截至11月23日仍有约 RM105.2 million 股息未付。Zetrix 周一跌至3仙，本周多次位列最活跃股。",
+     "tickers": [
+      "ZETRIX"
+     ],
+     "source": {
+      "name": "The Edge",
+      "url": "https://theedgemalaysia.com/node/830592"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "Bina Puri 建议5配2附加股，指示价20仙",
+     "text": "Bina Puri 建议以每5股配2股、指示价20仙发售附加股，可筹 RM41.99 million 至 RM74.58 million，属于 RM343.98 million 负债重组计划的一部分，其中 RM21.67 million 用于偿还债权人。",
+     "tickers": [
+      "BPURI"
+     ],
+     "source": {
+      "name": "M+ Online（Mplus Market Pulse）",
+      "url": "https://klse.i3investor.com/web/blog/detail/MplusOnline/2026-12-21-story-h503261813-Mplus_Market_Pulse_21_Dec_2026"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "外资持股比率徘徊17.8%，今年前11个月净卖 RM7.1 billion",
+     "text": "外资持股占大马股市市值比率11月为17.8%，接近10月17.7%的纪录低点；外国机构今年首11个月净卖出 RM7.1 billion，2025年全年则净卖 RM22.5 billion。报道指政局不明朗令外资持续观望。",
+     "tickers": [],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/22/foreign-funds-skirt-bursa-malaysia-as-political-uncertainty-continues"
+     }
+    }
+   ],
+   "en": {
+    "title": "KLCI gains 31.04 points to 1,547.52 in Christmas-shortened week, up three sessions in a row; Gadang wins RM280 million highway job",
+    "note": "The KLCI fell 6.81 points on Monday, its first day as a 50-stock index, then rose for three straight sessions on buying in banking, plantation and healthcare heavyweights, adding 10.75 points on Thursday (Dec 24) to close at 1,547.52, up 31.04 points from the previous Friday's 1,516.48. The market was shut on Dec 25 for Christmas. Rakuten Trade said the gains came mainly from year-end window dressing in index-linked stocks rather than a broad improvement in sentiment; Thursday's turnover was only RM1.31 billion.",
+    "items": [
+     {
+      "tagEn": "IPO",
+      "title": "This week's IPOs: EMPG and Unioleo both close below offer price on debut; Advance Technologies closes applications Dec 28",
+      "text": "EMPG listed on the ACE Market on Monday (Dec 21), opening at its 28 sen offer price and closing at 23 sen, 17.9% below it; its public portion was subscribed 1.54 times. Unioleo opened and closed at 17.5 sen on Tuesday, 12.5% below its 20 sen offer price, after a 1.16-times public subscription. Next up, Advance Technologies Asia (23 sen) closes applications on Dec 28, balloting is on Dec 30 and it lists on Jan 11, 2027."
+     },
+     {
+      "tagEn": "Contracts",
+      "title": "Gadang wins RM280.15 million PLUS highway job",
+      "text": "Gadang won a RM280.15 million PLUS contract to build main and collector-distributor lanes on the North-South Expressway between the Juru and Sungai Dua toll plazas in Penang. Work runs 45 months, starting Jan 8, 2027, with completion targeted for Oct 7, 2030."
+     },
+     {
+      "tagEn": "Contracts",
+      "title": "MN Holdings JV wins two TNB high-voltage jobs worth RM160.99 million",
+      "text": "A joint venture 80%-owned by MN Holdings' unit MN Utilities Engineering, with Pembinaan Tajri, won two TNB contracts: phase one of rehabilitating the 275/132kV Skudai main intake in Johor (RM84.19 million, 540 days) and replacing 275kV equipment at the Kuala Lumpur North main intake (RM76.8 million, 730 days). MN's share is about RM128.8 million; the contracts took effect Dec 23."
+     },
+     {
+      "tagEn": "Contracts",
+      "title": "ETA Group gets RM175.93 million factory contracts from its major shareholder, exceeding its related-party mandate",
+      "text": "An ETA Group unit won three design-and-build contracts worth RM175.93 million from 54.74% shareholder ETA Industries for factories and warehouses in Kapar, Klang, with an expected gross margin of about RM8.38 million, and subcontracted RM167.55 million to ETA Industries' unit ETA World. Recurrent related-party construction deals now total RM473.69 million, 576.7% above the RM70 million estimated in its shareholder circular."
+     },
+     {
+      "tagEn": "Contracts",
+      "title": "Critical Holdings unit wins RM96.2 million cleanroom contract for medtech plant",
+      "text": "Critical Holdings' unit Critical Engineering Solutions won a contract worth about RM96.2 million from a Main Market-listed builder to fit out cleanroom production floors at a medical technology plant. It is due for completion on Oct 31, 2027 and is expected to contribute positively to FY2027 and FY2028 earnings."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Sime Darby Property gets Economy Ministry nod for two acquisitions; UNIRAZAK site to be redeveloped",
+      "text": "Sime Darby Property's RM160 million purchase of Wisma UNIRAZAK on Jalan Tun Razak from PNB received Economy Ministry approval and is now unconditional; it plans a premium mixed-use redevelopment with an estimated GDV of RM900 million, targeted for launch in 2028. Its RM418.5 million purchase of two freehold parcels in Kulai, Johor, from SD Guthrie was also approved."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Warisan TC sells its 50% stake in Wacoal Malaysia for RM20.02 million",
+      "text": "Warisan TC is selling its 50% stake in Wacoal Malaysia to Japan's Wacoal Corp for RM20.02 million cash, about 2.5 times the RM8 million it paid in 2003, and expects a disposal gain of about RM10 million in FY2027. RM15 million will repay bank borrowings and RM5 million goes to working capital."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Court to rule on Jan 4 in Bursa's suit against Zetrix AI over unpaid dividend",
+      "text": "Bursa Malaysia Securities sued Zetrix AI and its share registrar over the unpaid FY2025 dividend of 2.89 sen a share; about RM105.2 million remained unpaid as of Nov 23, and the court will rule on Jan 4. Zetrix fell to 3 sen on Monday and was among the most active stocks during the week."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Bina Puri proposes two-for-five rights issue at indicative 20 sen",
+      "text": "Bina Puri proposed a rights issue of two shares for every five held at an indicative 20 sen, raising RM41.99 million to RM74.58 million as part of a RM343.98 million debt restructuring, with RM21.67 million going to creditors."
+     },
+     {
+      "tagEn": "Market",
+      "title": "Foreign shareholding hovers at 17.8%; net foreign selling of RM7.1 billion in first 11 months",
+      "text": "Foreign ownership of Bursa's market value was 17.8% in November, near October's record low of 17.7%. Foreign institutions sold a net RM7.1 billion of Malaysian shares in the first 11 months, after net selling of RM22.5 billion in 2025, with political uncertainty keeping them on the sidelines."
+     }
+    ]
+   },
+   "poll": {
+    "question": "📊 投票：本周四份大合约，你觉得哪一份最有看头？",
+    "options": [
+     "🛣️ Gadang RM280m 南北大道",
+     "🏭 ETA RM176m 巴生工厂",
+     "⚡ MN RM161m 国能变电站",
+     "🧪 Critical RM96m 无尘室"
+    ]
+   }
+  },
+  {
    "date": "2026-12-24",
    "title": "窗口粉饰推高综指10.45点收1,536.77点；Gadang 获 RM280 million PLUS 大道合约今早复牌",
    "market": {
