@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "note": "Malaysian IPO calendar. Dates are Malaysia time from prospectus / company press releases / news. Keep every entry sourced.",
  "ipos": [
   {
@@ -703,9 +703,10 @@
     "https://www.isaham.my/ipo/insights/advance-technologies-asia-berhad",
     "https://www.isaham.my/stock/advance/profile",
     "https://www.isaham.my/ipo",
-    "https://www.klsescreener.com/v2/ipos"
+    "https://www.klsescreener.com/v2/ipos",
+    "https://theedgemalaysia.com/node/830936"
    ],
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "code": "0490"
   }
  ]
