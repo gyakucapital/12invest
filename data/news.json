@@ -2,6 +2,145 @@
  "note": "每日马股速报。每天由排程任务根据公开新闻整理，摘要为 12Invest 自行撰写，每条附来源。",
  "days": [
   {
+   "date": "2026-12-28",
+   "title": "圣诞前夕综指涨10.75点收1,547.52点、三连升；Aquawalk 拟携泰企合建曼谷水族馆",
+   "market": {
+    "index": "FBM KLCI",
+    "date": "2026-12-24",
+    "close": "1,547.52",
+    "change": "+10.75（+0.70%）",
+    "breadth": "涨 444 / 跌 388 / 平 505",
+    "turnover": "23.3亿股，RM1.31 billion",
+    "note": "综指周四（12月24日）以1,538.31点开出，全天介于1,538.31至1,549.98点，收高10.75点，连续第三天上涨。乐天证券指买盘主要来自年底窗口粉饰及追踪指数的资金，集中在银行、医疗和种植股，中美延长贸易休战六个月也有助情绪；不过成交额从周三的 RM1.61 billion 降至 RM1.31 billion。12月25日圣诞节休市，今天恢复交易。",
+    "source": {
+     "name": "Bernama",
+     "url": "https://www.bernama.com/en/market/news.php?id=2651636"
+    }
+   },
+   "items": [
+    {
+     "tag": "大市",
+     "title": "银行及医疗权值股撑盘，马银行升破 RM10",
+     "text": "马银行涨14仙至 RM10.10，大众银行涨7仙至 RM4.52，联昌国际涨4仙至 RM7.30，IHH 涨10仙至 RM7.36，国能涨8仙至 RM12.38。富马顶层100指数涨73.81点至11,220.96点。",
+     "tickers": [
+      "MAYBANK",
+      "PBBANK",
+      "CIMB",
+      "IHH",
+      "TENAGA"
+     ],
+     "source": {
+      "name": "Bernama",
+      "url": "https://www.bernama.com/en/market/news.php?id=2651636"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "雀巢、吉隆坡甲洞领涨；联合种植回吐44仙",
+     "text": "雀巢涨70仙至 RM98.32，吉隆坡甲洞涨60仙至 RM21.74，马太平洋工业涨50仙至 RM32.50，安联马来西亚涨34仙至 RM18.44，丰隆金融涨22仙至 RM17.22；联合种植则跌44仙至 RM29.16。富马中型股指数涨89.65点，ACE 指数跌19.25点至4,565.29点。",
+     "tickers": [
+      "NESTLE",
+      "KLK",
+      "MPI",
+      "ALLIANZ",
+      "HLFG",
+      "UTDPLT"
+     ],
+     "source": {
+      "name": "Bernama",
+      "url": "https://www.bernama.com/en/market/news.php?id=2651636"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "新年假期缩短交易周，分析员料综指介于1,530至1,560点",
+     "text": "乐天证券料投资者本周会更挑选个股，综指介于1,530至1,560点；IPPFA 指出通胀、货币政策与企业盈利之间的平衡是焦点，高企的债券收益率正影响股市估值。上周12月综指期货涨45点至1,554.50点，周成交量增至58,320口。",
+     "tickers": [],
+     "source": {
+      "name": "Bernama",
+      "url": "https://www.bernama.com/en/market/news.php?id=2652010"
+     }
+    },
+    {
+     "tag": "IPO",
+     "title": "Advance Technologies Asia 今天截止申购，12月30日抽签",
+     "text": "Advance Technologies Asia 以每股23仙在 ACE 市场上市，按发售价计市值约 RM104.42 million；公众申购今天截止，12月30日抽签，2027年1月11日挂牌。",
+     "tickers": [
+      "ADVANCE"
+     ],
+     "source": {
+      "name": "isaham",
+      "url": "https://www.isaham.my/ipo"
+     }
+    },
+    {
+     "tag": "扩张",
+     "title": "Aquawalk 拟与泰企合资在曼谷开设水族馆",
+     "text": "Aquawalk Group 与泰国 Index Creative Village 及 Bangkok Mall Development 签署备忘录，拟在曼谷 Bangkok Mall 合建约1.6万平方米的水族馆，指示投资额约 RM178.6 million。合资公司资本约 RM89.3 million，Aquawalk 拟持60%，即约 RM53.6 million；集团已经营 Aquaria KLCC 及 Aquaria Phuket。",
+     "tickers": [],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/24/aquawalk-group-teams-up-with-thai-firms-for-proposed-bangkok-aquarium-project"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "棕油期货上周大涨，分析员料本周续偏强",
+     "text": "上周1月棕油期货涨 RM154 至每吨 RM4,539，3月合约涨 RM178 至 RM4,731。Iceberg X 交易员料本周介于 RM4,600 至 RM4,780；Fastmarkets 预计12月1至25日出口按月增10.5%，加上产量减少，12月库存料小幅下降。",
+     "tickers": [],
+     "source": {
+      "name": "Bernama",
+      "url": "https://bernama.com/en/market/news.php?id=2652013"
+     }
+    }
+   ],
+   "en": {
+    "title": "KLCI rises 10.75 points to 1,547.52 on Christmas Eve, a third straight gain; Aquawalk plans Bangkok aquarium with Thai partners",
+    "note": "The KLCI opened at 1,538.31 on Thursday (Dec 24), traded between 1,538.31 and 1,549.98 and closed up 10.75 points for a third straight gain. Rakuten Trade attributed the buying mainly to year-end window dressing and index-linked funds in banking, healthcare and plantation stocks, helped by the six-month extension of the US-China trade truce; turnover fell to RM1.31 billion from RM1.61 billion on Wednesday. The market was closed on Dec 25 for Christmas and reopens today.",
+    "items": [
+     {
+      "tagEn": "Market",
+      "title": "Banks and healthcare prop up the index; Maybank above RM10",
+      "text": "Maybank rose 14 sen to RM10.10, Public Bank 7 sen to RM4.52, CIMB 4 sen to RM7.30, IHH 10 sen to RM7.36 and Tenaga 8 sen to RM12.38. The FBM Top 100 gained 73.81 points to 11,220.96."
+     },
+     {
+      "tagEn": "Market",
+      "title": "Nestle and KLK lead gainers; United Plantations gives back 44 sen",
+      "text": "Nestle rose 70 sen to RM98.32, KLK 60 sen to RM21.74, Malaysian Pacific Industries 50 sen to RM32.50, Allianz Malaysia 34 sen to RM18.44 and Hong Leong Financial 22 sen to RM17.22, while United Plantations fell 44 sen to RM29.16. The FBM Mid Cap rose 89.65 points and the FBM ACE fell 19.25 points to 4,565.29."
+     },
+     {
+      "tagEn": "Market",
+      "title": "New Year holiday shortens the week; analysts see KLCI at 1,530–1,560",
+      "text": "Rakuten Trade expects investors to be more selective this week, with the index between 1,530 and 1,560. IPPFA said the balance between inflation, monetary policy and earnings is in focus, with elevated bond yields weighing on valuations. Last week the December KLCI futures contract rose 45 points to 1,554.50 on weekly volume of 58,320 lots."
+     },
+     {
+      "tagEn": "IPO",
+      "title": "Advance Technologies Asia closes applications today; ballot on Dec 30",
+      "text": "Advance Technologies Asia is offering shares at 23 sen for an ACE Market listing, a market value of about RM104.42 million at the IPO price. Public applications close today, balloting is on Dec 30 and listing on Jan 11, 2027."
+     },
+     {
+      "tagEn": "Expansion",
+      "title": "Aquawalk plans Bangkok aquarium joint venture with Thai firms",
+      "text": "Aquawalk Group signed an MOU with Thailand's Index Creative Village and Bangkok Mall Development to build a roughly 16,000 sq m aquarium at Bangkok Mall, with an indicative investment of about RM178.6 million. The JV's capital is about RM89.3 million, of which Aquawalk's proposed 60% is about RM53.6 million; the group already runs Aquaria KLCC and Aquaria Phuket."
+     },
+     {
+      "tagEn": "Market",
+      "title": "CPO futures jump last week; analysts see a firm bias this week",
+      "text": "January CPO futures rose RM154 last week to RM4,539 a tonne and March RM178 to RM4,731. An Iceberg X trader expects RM4,600–4,780 this week; Fastmarkets expects Dec 1–25 exports up 10.5% month on month and December stocks to edge lower on weaker output."
+     }
+    ]
+   },
+   "poll": {
+    "question": "📊 投票：Aquawalk 拟出资约 RM53.6 million 进军曼谷水族馆，你最关心哪一点？",
+    "options": [
+     "海外扩张风险 🌏",
+     "门票能不能回本 🐠",
+     "资金从哪里来 💰",
+     "先去 Aquaria KLCC 逛逛 🦈"
+    ]
+   }
+  },
+  {
    "kind": "weekly",
    "date": "2026-12-26",
    "title": "圣诞短周综指涨31.04点收1,547.52点、三连升；Gadang 获 RM280 million 南北大道合约",
