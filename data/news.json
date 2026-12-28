@@ -2,6 +2,150 @@
  "note": "每日马股速报。每天由排程任务根据公开新闻整理，摘要为 12Invest 自行撰写，每条附来源。",
  "days": [
   {
+   "date": "2026-12-29",
+   "title": "综指涨12.09点收1,559.61点、四连升；马银行新加坡网银遭网攻，138名客户被盗转",
+   "market": {
+    "index": "FBM KLCI",
+    "date": "2026-12-28",
+    "close": "1,559.61",
+    "change": "+12.09（+0.78%）",
+    "breadth": "涨 450 / 跌 493 / 平 435",
+    "turnover": "18.6亿股，RM1.33 billion",
+    "note": "综指周一（12月28日）全天介于1,542.07至1,560.16点，收高12.09点，连续第四天上涨，主要靠追踪指数的蓝筹股买盘撑起；不过跌股略多于涨股，成交额仅 RM1.33 billion。交易员认为年底窗口粉饰可延续涨势，但美国空袭古巴引发的地缘紧张及美国对华芯片出口管制或限制升幅；区域股市普遍下跌，令吉收在4.1628兑1美元。",
+    "source": {
+     "name": "The Star",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/28/fbm-klci-starts-final-trading-week-on-a-strong-note"
+    }
+   },
+   "items": [
+    {
+     "tag": "大市",
+     "title": "荷兰乳品、马太平洋工业领涨，丰隆银行、联昌国际撑盘",
+     "text": "荷兰乳品与马太平洋工业各涨80仙，分别收 RM30.30 及 RM33.30；丰隆银行涨46仙至 RM20.88，联昌国际涨22仙至 RM7.52，联合种植涨24仙至 RM29.40，CEPCO 涨24仙至 RM4.54，花莎尼涨22仙至 RM20.32。",
+     "tickers": [
+      "DLADY",
+      "MPI",
+      "HLBANK",
+      "CIMB",
+      "UTDPLT",
+      "CEPCO",
+      "F&N"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/28/fbm-klci-starts-final-trading-week-on-a-strong-note"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "雀巢、吉隆坡甲洞回吐，区域股市普遍走低",
+     "text": "雀巢跌48仙至 RM97.84，吉隆坡甲洞跌44仙至 RM21.30，丰隆金融跌22仙至 RM17。区域方面，韩国综指跌2.05%至5,139.09点，恒指跌1.38%至22,383.55点，日经225指数跌0.5%至59,947.27点。",
+     "tickers": [
+      "NESTLE",
+      "KLK",
+      "HLFG"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/28/fbm-klci-starts-final-trading-week-on-a-strong-note"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "马银行新加坡网银遭网攻，138名客户被盗转 S$227,000",
+     "text": "马银行指新加坡 Maybank2u SG 网银平台遭网络攻击，约1,160名客户受影响，其中138人共被盗转 S$227,000；该行12月24日发现异常后已暂停网银服务，并承诺赔偿受害客户。手机银行、银行卡及提款机服务照常，调查仍在进行。",
+     "tickers": [
+      "MAYBANK"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/28/singapore-cyber-breach-led-tounauthorised-transfers-says-maybank"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "YTL Power 旗下 Wessex Water 在英国或面临起诉",
+     "text": "YTL Power 旗下英国 Wessex Water 涉嫌非法排放污水及违反营运许可，可能在英格兰面临起诉；该公司约占集团营业额20%，目前未披露涉及金额。",
+     "tickers": [
+      "YTLPOWR"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/28/trading-ideas-ytl-power-capital-a-yinson-eta-aquawalk-mn-warisan-tc-ptt-synergy-mclean-mmcs-ci-pjbumi-prg-uzma-handal"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "Iconic Worldwide 将改列产业股，2027年1月11日生效",
+     "text": "Bursa 宣布把 Iconic Worldwide 从消费产品及服务领域（旅游、休闲及酒店）改列至产业领域，2027年1月11日生效；Bursa 指考虑了公司业务变化及核心业务对业绩的贡献，股票简称及代号不变。",
+     "tickers": [
+      "ICONIC"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/28/bursa-malaysia-reclassifies-iconic-worldwide-under-property-sector"
+     }
+    },
+    {
+     "tag": "IPO",
+     "title": "Advance Technologies Asia 申购已截止，明天抽签",
+     "text": "Advance Technologies Asia 以每股23仙在 ACE 市场上市，公众申购昨天截止，12月30日抽签，2027年1月11日挂牌。",
+     "tickers": [
+      "ADVANCE"
+     ],
+     "source": {
+      "name": "isaham",
+      "url": "https://www.isaham.my/ipo"
+     }
+    }
+   ],
+   "en": {
+    "title": "KLCI gains 12.09 points to 1,559.61 for a fourth straight rise; Maybank Singapore web banking hit by cyberattack, 138 customers lose funds",
+    "note": "The KLCI traded between 1,542.07 and 1,560.16 on Monday (Dec 28) and closed 12.09 points higher for a fourth straight gain, lifted by buying in index-linked blue chips, though losers slightly outnumbered gainers and turnover was only RM1.33 billion. Dealers said year-end window dressing could extend the rally, but geopolitical tension after a US strike on Cuba and US chip export curbs on China may cap gains. Regional markets mostly fell and the ringgit closed at 4.1628 to the US dollar.",
+    "items": [
+     {
+      "tagEn": "Market",
+      "title": "Dutch Lady and MPI lead gainers; Hong Leong Bank and CIMB support the index",
+      "text": "Dutch Lady and Malaysian Pacific Industries each rose 80 sen to RM30.30 and RM33.30 respectively; Hong Leong Bank gained 46 sen to RM20.88, CIMB 22 sen to RM7.52, United Plantations 24 sen to RM29.40, CEPCO 24 sen to RM4.54 and F&N 22 sen to RM20.32."
+     },
+     {
+      "tagEn": "Market",
+      "title": "Nestle and KLK slip as regional markets weaken",
+      "text": "Nestle fell 48 sen to RM97.84, KLK 44 sen to RM21.30 and Hong Leong Financial 22 sen to RM17. Regionally, the Kospi fell 2.05% to 5,139.09, the Hang Seng 1.38% to 22,383.55 and the Nikkei 225 0.5% to 59,947.27."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Maybank Singapore web banking hit by cyberattack; 138 customers lose S$227,000",
+      "text": "Maybank said its Maybank2u SG web banking platform was hit by a cyberattack affecting about 1,160 customers, 138 of whom suffered unauthorised transfers totalling S$227,000. It suspended web banking after detecting unusual activity on Dec 24 and will reimburse affected customers; mobile banking, cards and ATMs remain available while investigations continue."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "YTL Power's Wessex Water faces potential prosecution in England",
+      "text": "YTL Power's UK unit Wessex Water, about 20% of group revenue, may face prosecution in England over alleged illegal sewage discharges and operating permit breaches; no amount has been disclosed."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Iconic Worldwide to be reclassified as a property stock from Jan 11, 2027",
+      "text": "Bursa will move Iconic Worldwide from the consumer products and services sector (travel, leisure and hospitality) to the property sector effective Jan 11, 2027, citing changes in its business and its core business's contribution to results; its stock name and code are unchanged."
+     },
+     {
+      "tagEn": "IPO",
+      "title": "Advance Technologies Asia applications closed; ballot tomorrow",
+      "text": "Advance Technologies Asia is offering shares at 23 sen for an ACE Market listing; public applications closed yesterday, balloting is on Dec 30 and listing on Jan 11, 2027."
+     }
+    ]
+   },
+   "poll": {
+    "question": "📊 投票：马银行新加坡网银被黑，138人被盗转 S$227,000，你觉得最该怪谁？",
+    "options": [
+     "银行防护不够 🏦",
+     "用户安全意识 🔐",
+     "黑客太猖狂 🕵️",
+     "监管不够严 📜"
+    ]
+   }
+  },
+  {
    "date": "2026-12-28",
    "title": "圣诞前夕综指涨10.75点收1,547.52点、三连升；Aquawalk 拟携泰企合建曼谷水族馆",
    "market": {
