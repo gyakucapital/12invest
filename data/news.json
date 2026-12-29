@@ -2,6 +2,161 @@
  "note": "每日马股速报。每天由排程任务根据公开新闻整理，摘要为 12Invest 自行撰写，每条附来源。",
  "days": [
   {
+   "date": "2026-12-30",
+   "title": "综指涨16.88点收1,576.49点、五连升；首相宣布小型内阁改组",
+   "market": {
+    "index": "FBM KLCI",
+    "date": "2026-12-29",
+    "close": "1,576.49",
+    "change": "+16.88（+1.08%）",
+    "breadth": "涨 602 / 跌 317 / 平 462",
+    "turnover": "28.7亿股，RM1.82 billion",
+    "note": "综指周二（12月29日）全天介于1,558.65至1,578.37点，收高16.88点，连续第五天上涨，五天累计涨66.82点；涨股602家几乎是跌股的两倍，成交额增至 RM1.82 billion。Rakuten Trade 认为年底买盘及窗口粉饰持续推动大市，科技、建筑及公用事业股领涨，并把本周综指目标上调至1,570至1,600点；区域股市多数走高，布伦特原油约每桶91美元。",
+    "source": {
+     "name": "Malay Mail",
+     "url": "https://www.malaymail.com/news/money/2026/12/29/year-end-buying-lifts-bursa-malaysia-to-fifth-straight-day-of-gains/248893"
+    }
+   },
+   "items": [
+    {
+     "tag": "大市",
+     "title": "马太平洋工业、花莎尼领涨，马银行、国家能源撑盘",
+     "text": "马太平洋工业涨90仙至 RM34.20，花莎尼涨38仙至 RM20.70，UMS Integration 涨33仙至 RM5.57，砂拉越油棕涨26仙至 RM4.94；权值股方面，马银行涨20仙至 RM10.32，国家能源涨14仙至 RM12.54，联昌国际涨9仙至 RM7.61，大众银行涨2仙至 RM4.61。",
+     "tickers": [
+      "MPI",
+      "F&N",
+      "SOP",
+      "MAYBANK",
+      "TENAGA",
+      "CIMB",
+      "PBBANK"
+     ],
+     "source": {
+      "name": "Malay Mail",
+      "url": "https://www.malaymail.com/news/money/2026/12/29/year-end-buying-lifts-bursa-malaysia-to-fifth-straight-day-of-gains/248893"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "雀巢续跌，KESM 等小幅回吐",
+     "text": "雀巢跌16仙至 RM97.68，KESM 跌10仙至 RM3.80，Ralco 跌28仙至41仙，PJBumi 跌15仙至14仙。主要市场成交14.7亿股、值 RM1.62 billion，建筑股成交量居各领域之首，达5.99亿股。",
+     "tickers": [
+      "NESTLE",
+      "KESM"
+     ],
+     "source": {
+      "name": "Malay Mail",
+      "url": "https://www.malaymail.com/news/money/2026/12/29/year-end-buying-lifts-bursa-malaysia-to-fifth-straight-day-of-gains/248893"
+     }
+    },
+    {
+     "tag": "政策",
+     "title": "首相宣布小型内阁改组，Lukanisman 出任高教部长",
+     "text": "首相安华12月29日宣布小型内阁改组，Lukanisman Awang Sauni 出任高等教育部长，Fadillah Yusof、Lo Su Fui 及 Suhaili Abdul Rahman 也获委任；沙巴及砂拉越事务部长 Mustapha Sakmud 认为改组有助推动《1963年马来西亚协议》。",
+     "tickers": [],
+     "source": {
+      "name": "Malay Mail",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/29/cabinet-reshuffle-a-boost-for-ma63-gives-borneo-leaders-stronger-role-says-mustapha/248891"
+     }
+    },
+    {
+     "tag": "合约",
+     "title": "MN Holdings 获 TNB 柔佛变电站合约，值 RM77.3 million",
+     "text": "MN Holdings 旗下 MN Power Transmission 获国家能源颁发约 RM77.33 million 合约，负责柔佛 Sedenak North 275kV GIS 开关站，并为 K2 Sedenak 数据中心提供大宗供电，工期540天。",
+     "tickers": [
+      "MNHLDG",
+      "TENAGA"
+     ],
+     "source": {
+      "name": "TipRanks",
+      "url": "https://www.tipranks.com/news/company-announcements/mn-holdings-secures-rm77-33-million-540-day-tnb-contract-for-johor-switching-station"
+     }
+    },
+    {
+     "tag": "政策",
+     "title": "MediAsas 明年1月上路，逾60家私立医院改行 DRG 收费",
+     "text": "卫生部旗下 ProtectHealth 表示，国家私立医疗保险计划 MediAsas 第一阶段预计2027年1月展开，60家以上私立医院参与，采用按病例分组（DRG）付费，初期 DRG 与现有按项目收费各占一半；试点涉及10家医院及6家保险与伊斯兰保险业者。",
+     "tickers": [],
+     "source": {
+      "name": "Malay Mail",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/29/mediasas-rollout-to-introduce-new-billing-model-aimed-at-curbing-medical-cost-inflation/248873"
+     }
+    },
+    {
+     "tag": "环球",
+     "title": "美国 AI 芯片出口管制法案预计元旦生效",
+     "text": "美国国会上周通过 AI 芯片出口管制法案，特朗普表示既不签署也不否决，预计1月1日自动成为法律，中国记忆芯片商取得关键设备将更困难；五角大楼同时把长鑫存储（CXMT）移出涉军企业名单，中国外交部扬言反制。",
+     "tickers": [],
+     "source": {
+      "name": "Malay Mail",
+      "url": "https://www.malaymail.com/news/money/2026/12/29/off-the-blacklist-but-not-out-of-the-woods-chinas-biggest-memory-chipmaker-cxmt-faces-fresh-us-restrictions/248869"
+     }
+    },
+    {
+     "tag": "IPO",
+     "title": "Advance Technologies Asia 今天抽签，1月11日挂牌",
+     "text": "Advance Technologies Asia 以每股23仙在 ACE 市场上市，计划筹资约 RM23.84 million，今天（12月30日）进行公众申购抽签，2027年1月11日挂牌。",
+     "tickers": [
+      "ADVANCE"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/07/ace-market-bound-advance-technologies-asia-aims-to-raise-rm2384mil-from-ipo"
+     }
+    }
+   ],
+   "en": {
+    "title": "KLCI gains 16.88 points to 1,576.49 for a fifth straight rise; PM announces minor Cabinet reshuffle",
+    "note": "The KLCI traded between 1,558.65 and 1,578.37 on Tuesday (Dec 29) and closed 16.88 points higher for a fifth straight gain, bringing its five-day rise to 66.82 points. Gainers almost doubled losers and turnover rose to RM1.82 billion. Rakuten Trade said year-end buying and window dressing continued to support the market, led by technology, construction and utilities stocks, and raised its weekly KLCI target range to 1,570–1,600. Most regional markets rose, and Brent crude was around US$91 a barrel.",
+    "items": [
+     {
+      "tagEn": "Market",
+      "title": "MPI and F&N lead gainers; Maybank and Tenaga support the index",
+      "text": "Malaysian Pacific Industries rose 90 sen to RM34.20, F&N 38 sen to RM20.70, UMS Integration 33 sen to RM5.57 and Sarawak Oil Palms 26 sen to RM4.94. Among heavyweights, Maybank gained 20 sen to RM10.32, Tenaga 14 sen to RM12.54, CIMB 9 sen to RM7.61 and Public Bank 2 sen to RM4.61."
+     },
+     {
+      "tagEn": "Market",
+      "title": "Nestle extends losses; KESM and others slip",
+      "text": "Nestle fell 16 sen to RM97.68, KESM 10 sen to RM3.80, Ralco 28 sen to 41 sen and PJBumi 15 sen to 14 sen. Main Market volume was 1.47 billion shares worth RM1.62 billion, with construction the most actively traded sector at 599 million shares."
+     },
+     {
+      "tagEn": "Policy",
+      "title": "PM announces minor Cabinet reshuffle; Lukanisman named Higher Education Minister",
+      "text": "Prime Minister Anwar Ibrahim announced a minor Cabinet reshuffle on Dec 29, naming Lukanisman Awang Sauni Higher Education Minister, with Fadillah Yusof, Lo Su Fui and Suhaili Abdul Rahman also appointed. Sabah and Sarawak affairs minister Mustapha Sakmud said the changes would help advance MA63."
+     },
+     {
+      "tagEn": "Contract",
+      "title": "MN Holdings wins RM77.3 million TNB switching-station job in Johor",
+      "text": "MN Holdings' unit MN Power Transmission won a contract worth about RM77.33 million from Tenaga Nasional for a 275kV GIS switching station at Sedenak North, Johor, including bulk power supply to the K2 Sedenak data centre, to be completed in 540 days."
+     },
+     {
+      "tagEn": "Policy",
+      "title": "MediAsas starts in January with 60-plus private hospitals moving to DRG billing",
+      "text": "ProtectHealth, under the Health Ministry, said the first phase of the MediAsas national private health insurance scheme is expected to start in January 2027 with more than 60 private hospitals, using diagnosis-related group (DRG) payments split 50:50 with existing fee-for-service billing at launch. The pilot involved 10 hospitals and six insurance and takaful operators."
+     },
+     {
+      "tagEn": "Global",
+      "title": "US AI chip export-control law expected to take effect on New Year's Day",
+      "text": "The US Congress passed AI chip export-control legislation last week; Trump said he would neither sign nor veto it, so it is expected to become law on Jan 1, making it harder for Chinese memory chipmakers to obtain key equipment. The Pentagon meanwhile removed CXMT from its list of Chinese military-linked companies, while Beijing threatened countermeasures."
+     },
+     {
+      "tagEn": "IPO",
+      "title": "Advance Technologies Asia balloting today, listing on Jan 11",
+      "text": "Advance Technologies Asia, listing on the ACE Market at 23 sen a share to raise about RM23.84 million, holds its public-issue balloting today (Dec 30) and is scheduled to list on Jan 11, 2027."
+     }
+    ]
+   },
+   "poll": {
+    "question": "📊 投票：综指五连涨、累计涨66.82点，你猜明天（12月31日）2026年最后收盘落在？",
+    "options": [
+     "冲上 1,600 点 🚀",
+     "1,580–1,600 点 📈",
+     "1,560–1,580 点 ➖",
+     "跌回 1,560 以下 📉"
+    ]
+   }
+  },
+  {
    "date": "2026-12-29",
    "title": "综指涨12.09点收1,559.61点、四连升；马银行新加坡网银遭网攻，138名客户被盗转",
    "market": {
