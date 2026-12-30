@@ -42,7 +42,8 @@
   "2026-12-19-transfer-cap-cybersecurity",
   "2026-12-20-malaysia-insurance-industry",
   "2026-12-22-ghs-agm",
-  "2026-12-27-flat-rate-loan-banks"
+  "2026-12-27-flat-rate-loan-banks",
+  "2026-12-30-fake-target-honeypot"
  ],
  "news": [
   "2026-11-03",
@@ -177,7 +178,8 @@
   "post:2026-12-27-flat-rate-loan-banks",
   "news:2026-12-28",
   "news:2026-12-29",
-  "news:2026-12-30"
+  "news:2026-12-30",
+  "post:2026-12-30-fake-target-honeypot"
  ],
  "links": {
   "2026-11-14-senfong": "https://t.me/public12invest/3799",
@@ -209,7 +211,8 @@
   "2026-12-19-transfer-cap-cybersecurity": "https://t.me/public12invest/3909",
   "2026-12-20-malaysia-insurance-industry": "https://t.me/public12invest/3911",
   "2026-12-22-ghs-agm": "https://t.me/public12invest/3917",
-  "2026-12-27-flat-rate-loan-banks": "https://t.me/public12invest/3925"
+  "2026-12-27-flat-rate-loan-banks": "https://t.me/public12invest/3925",
+  "2026-12-30-fake-target-honeypot": "https://t.me/public12invest/3933"
  },
  "photoRev": {
   "2026-11-18-wtk": 1,
@@ -259,6 +262,7 @@
   "post:2026-12-27-flat-rate-loan-banks": "💳 投票：下次银行打来说 “利息只要 4%”，你会怎么回？",
   "news:2026-12-28": "📊 投票：Aquawalk 拟出资约 RM53.6 million 进军曼谷水族馆，你最关心哪一点？",
   "news:2026-12-29": "📊 投票：马银行新加坡网银被黑，138 人被盗转 S$227,000，你觉得最该怪谁？",
-  "news:2026-12-30": "📊 投票：综指五连涨、累计涨 66.82 点，你猜明天（12 月 31 日）2026 年最后收盘落在？"
+  "news:2026-12-30": "📊 投票：综指五连涨、累计涨 66.82 点，你猜明天（12 月 31 日）2026 年最后收盘落在？",
+  "post:2026-12-30-fake-target-honeypot": "🍯 投票：黑客闯进你的电脑，第一个会找到什么？"
  }
 }
