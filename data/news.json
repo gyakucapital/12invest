@@ -2,6 +2,180 @@
  "note": "每日马股速报。每天由排程任务根据公开新闻整理，摘要为 12Invest 自行撰写，每条附来源。",
  "days": [
   {
+   "date": "2026-12-31",
+   "title": "综指六连涨收1,582.98点；Inta Bina 获 Gamuda Land RM166 million 房屋合约",
+   "market": {
+    "index": "FBM KLCI",
+    "date": "2026-12-30",
+    "close": "1,582.98",
+    "change": "+6.49（+0.41%）",
+    "breadth": "涨 476 / 跌 429 / 平 474",
+    "turnover": "27.2亿股，RM1.76 billion",
+    "note": "综指周三（12月30日）低开3.91点后在1,570.37至1,582.98点之间上下拉锯，尾盘买盘推动下以全天最高点收市，涨6.49点，连续第六天走高；涨跌股数接近，成交额略降至 RM1.76 billion。Rakuten Trade 指盘中受获利了结拖累，年底机构调仓在收市前带动买气；区域股市涨跌互见，韩国半导体股走弱，香港与日本股市上扬。",
+    "source": {
+     "name": "Malay Mail",
+     "url": "https://www.malaymail.com/news/money/2026/12/30/bursa-makes-it-six-in-a-row-with-1600-points-in-sight/248978"
+    }
+   },
+   "items": [
+    {
+     "tag": "大市",
+     "title": "雀巢、丰隆银行领涨，联昌国际、国家能源撑盘",
+     "text": "雀巢涨 RM1.08 至 RM98.76，丰隆银行涨36仙至 RM21.26，联合种植涨30仙至 RM29.76，马太平洋工业涨24仙至 RM34.44，国油气体涨20仙至 RM18.28；权值股中联昌国际与国家能源各涨14仙，分别收 RM7.75 和 RM12.68，马银行则跌6仙至 RM10.26，IHH 跌10仙至 RM7.30。",
+     "tickers": [
+      "NESTLE",
+      "HLBANK",
+      "UTDPLT",
+      "MPI",
+      "PETGAS",
+      "CIMB",
+      "TENAGA",
+      "MAYBANK",
+      "IHH"
+     ],
+     "source": {
+      "name": "Malay Mail",
+      "url": "https://www.malaymail.com/news/money/2026/12/30/bursa-makes-it-six-in-a-row-with-1600-points-in-sight/248978"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "种植股 Chin Teck 领跌，ACE 指数逆市走低",
+     "text": "Chin Teck 跌35仙至 RM9.85，Lysaght 跌23仙至 RM2.25，Kotra 跌20仙至 RM3.20，Batu Kawan 跌20仙至 RM19.50，安联跌18仙至 RM18.50。主要市场成交13.7亿股、值 RM1.58 billion；FBM ACE 指数跌17.82点至4,554.20点。",
+     "tickers": [
+      "CHINTEK",
+      "ALLIANZ"
+     ],
+     "source": {
+      "name": "Malay Mail",
+      "url": "https://www.malaymail.com/news/money/2026/12/30/bursa-makes-it-six-in-a-row-with-1600-points-in-sight/248978"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "Rakuten 维持年底综指目标1,570至1,600点",
+     "text": "Rakuten Trade 对后市保持审慎乐观，维持年底综指目标区间1,570至1,600点，认为买气可能把指数推近1,600点；市场同时等待美联储会议纪要，寻找2027年货币政策线索。",
+     "tickers": [],
+     "source": {
+      "name": "Malay Mail",
+      "url": "https://www.malaymail.com/news/money/2026/12/30/bursa-makes-it-six-in-a-row-with-1600-points-in-sight/248978"
+     }
+    },
+    {
+     "tag": "合约",
+     "title": "Lianson Fleet 获 TNB 燃料子公司15年运煤租约",
+     "text": "Lianson Fleet 旗下 Regulus Offshore 于12月18日接受国家能源旗下 TNB Fuel Services 的中标函，以一艘约8万载重吨的新造巴拿马型散货船提供运煤服务，租期由2027年1月至2041年12月，预计共运载1,500万吨煤（每年约100万吨）；合约价值未披露。",
+     "tickers": [
+      "LFG",
+      "TENAGA"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/30/lianson-fleet-wins-15-year-tnb-contract"
+     }
+    },
+    {
+     "tag": "合约",
+     "title": "Inta Bina 获 Gamuda Land RM166.37 million 房屋合约",
+     "text": "Inta Bina 获 Gamuda Land (T12) 颁发 RM166.37 million 合约，在雪兰莪瓜拉冷岳 Gamuda Cove 兴建480间双层排屋，2027年1月动工。该公司本财年共获7份合约、总值约 RM835 million，未完成订单约 RM1.7 billion。",
+     "tickers": [
+      "INTA",
+      "GAMUDA"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/31/inta-bina-wins-housing-job-from-gamuda-land"
+     }
+    },
+    {
+     "tag": "业绩",
+     "title": "Insights Analytics 季度净利按季跌31.2%",
+     "text": "Insights Analytics 截至10月31日季度营收按季增59.4%至 RM54.27 million，主要来自水务科技业务的建筑服务；净利却按季跌31.2%至 RM6.35 million，因其他收入减少、营运开支增加。公司于2025年10月上市，没有按年比较数据。",
+     "tickers": [
+      "IAB"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/31/insights-analytics-profit-dips-312"
+     }
+    },
+    {
+     "tag": "环球",
+     "title": "沙特 Jazan 炼油厂一艘油轮遭无人机击中",
+     "text": "一艘利比里亚籍原油轮在沙特阿美 Jazan 炼油厂卸货时遭两架无人机击中，甲板起火，船员安全，未见环境影响；该炼油厂日处理能力40万桶原油，中东局势再度牵动油价情绪。",
+     "tickers": [],
+     "source": {
+      "name": "Free Malaysia Today",
+      "url": "https://freemalaysiatoday.com/category/world/2026/12/30/tanker-at-saudi-refinery-hit-by-drones"
+     }
+    },
+    {
+     "tag": "环球",
+     "title": "华为2026年销售额破1万亿元人民币",
+     "text": "华为轮值董事长徐直军在新年致辞中表示，公司2026年销售额达1万亿元人民币（约1,500亿美元），创新高，昇腾950 AI 芯片已规模化供货，2027年将聚焦 AI 及基础设施云服务。",
+     "tickers": [],
+     "source": {
+      "name": "Free Malaysia Today",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/30/huawei-touts-sales-record-and-massive-ai-chip-demand"
+     }
+    }
+   ],
+   "en": {
+    "title": "KLCI rises for a sixth day to 1,582.98; Inta Bina wins RM166 million housing job from Gamuda Land",
+    "note": "The KLCI opened 3.91 points lower on Wednesday (Dec 30) and swung between 1,570.37 and 1,582.98 before late buying lifted it to close at its intraday high, up 6.49 points for a sixth straight gain. Gainers and losers were roughly even and turnover eased to RM1.76 billion. Rakuten Trade said profit-taking weighed during the session while year-end institutional positioning drove buying into the close. Regional markets were mixed: South Korean chip stocks weakened, while Hong Kong and Japan rose.",
+    "items": [
+     {
+      "tagEn": "Market",
+      "title": "Nestle and Hong Leong Bank lead gainers; CIMB and Tenaga support the index",
+      "text": "Nestle rose RM1.08 to RM98.76, Hong Leong Bank 36 sen to RM21.26, United Plantations 30 sen to RM29.76, Malaysian Pacific Industries 24 sen to RM34.44 and Petronas Gas 20 sen to RM18.28. Among heavyweights, CIMB and Tenaga each gained 14 sen to RM7.75 and RM12.68, while Maybank fell 6 sen to RM10.26 and IHH 10 sen to RM7.30."
+     },
+     {
+      "tagEn": "Market",
+      "title": "Chin Teck leads decliners; ACE index slips against the trend",
+      "text": "Chin Teck fell 35 sen to RM9.85, Lysaght 23 sen to RM2.25, Kotra 20 sen to RM3.20, Batu Kawan 20 sen to RM19.50 and Allianz 18 sen to RM18.50. Main Market volume was 1.37 billion shares worth RM1.58 billion; the FBM ACE index fell 17.82 points to 4,554.20."
+     },
+     {
+      "tagEn": "Market",
+      "title": "Rakuten keeps year-end KLCI target at 1,570–1,600",
+      "text": "Rakuten Trade remains cautiously optimistic and keeps its year-end KLCI target range at 1,570–1,600, saying buying momentum could take the index closer to 1,600. Investors were also awaiting the US Federal Reserve's meeting minutes for clues on 2027 monetary policy."
+     },
+     {
+      "tagEn": "Contract",
+      "title": "Lianson Fleet wins 15-year coal shipping charter from TNB's fuel unit",
+      "text": "Lianson Fleet's unit Regulus Offshore accepted a letter of award on Dec 18 from TNB Fuel Services to provide coal shipping with a newly built Panamax bulk carrier of about 80,000 dwt, from January 2027 to December 2041. The charter covers an indicative 15 million tonnes of coal (about 1 million tonnes a year); its value was not disclosed."
+     },
+     {
+      "tagEn": "Contract",
+      "title": "Inta Bina wins RM166.37 million housing contract from Gamuda Land",
+      "text": "Inta Bina won an RM166.37 million contract from Gamuda Land (T12) to build 480 double-storey terrace houses at Gamuda Cove, Kuala Langat, Selangor, starting January 2027. It has won seven contracts worth about RM835 million this financial year, and its unbilled order book is about RM1.7 billion."
+     },
+     {
+      "tagEn": "Results",
+      "title": "Insights Analytics' quarterly net profit falls 31.2% q-o-q",
+      "text": "Insights Analytics' revenue for the quarter ended Oct 31 rose 59.4% quarter-on-quarter to RM54.27 million, driven by construction services in its water technology segment, but net profit fell 31.2% to RM6.35 million on lower other income and higher operating expenses. Listed in October 2025, it has no year-on-year comparison."
+     },
+     {
+      "tagEn": "Global",
+      "title": "Tanker hit by drones at Saudi Arabia's Jazan refinery",
+      "text": "A Liberian-flagged crude tanker was struck by two drones while discharging at Saudi Aramco's Jazan refinery, causing a fire on deck; the crew were safe and no environmental impact was found. The refinery processes 400,000 barrels of crude a day, keeping Middle East risk in focus for oil."
+     },
+     {
+      "tagEn": "Global",
+      "title": "Huawei's 2026 sales top 1 trillion yuan",
+      "text": "Huawei rotating chairman Eric Xu said in a new year's address that 2026 sales reached a record 1 trillion yuan (about US$150 billion), that its Ascend 950 AI chips are serving customers at scale, and that 2027 will focus on AI and infrastructure cloud services."
+     }
+    ]
+   },
+   "poll": {
+    "question": "📊 投票：Inta Bina 手握 RM1.7 billion 订单，再添 RM166 million 新合约，对它来说算？",
+    "options": [
+     "大单一张 🏗️",
+     "中规中矩 ➖",
+     "锦上添花而已 🍰"
+    ]
+   }
+  },
+  {
    "date": "2026-12-30",
    "title": "综指涨16.88点收1,576.49点、五连升；首相宣布小型内阁改组",
    "market": {
