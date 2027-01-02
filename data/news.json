@@ -2,6 +2,206 @@
  "note": "每日马股速报。每天由排程任务根据公开新闻整理，摘要为 12Invest 自行撰写，每条附来源。",
  "days": [
   {
+   "kind": "weekly",
+   "date": "2027-01-02",
+   "title": "新年短周综指涨53.64点收1,601.16点、七连升重返1,600点；ATA 新股获1.79倍认购",
+   "market": {
+    "index": "FBM KLCI",
+    "range": "12月28日–12月31日",
+    "close": "1,601.16",
+    "change": "+53.64（+3.47%）",
+    "note": "年底买盘及窗口粉饰集中在权值股，综指在只有四个交易日的短周天天收高，连涨纪录延长至七天。周四（12月31日）综指大涨18.18点收1,601.16点，较上周最后交易日（12月24日）的1,547.52点上升53.64点；12月25日圣诞节及1月1日元旦休市。",
+    "source": {
+     "name": "Bernama",
+     "url": "https://bernama.com/en/news.php?id=2653748"
+    }
+   },
+   "items": [
+    {
+     "tag": "大市",
+     "title": "综指七连涨收复1,600点，为2026年画下句点",
+     "text": "综指周四（12月31日）涨18.18点（+1.15%）至1,601.16点，重返1,600点心理关口，连续第七个交易日走高；12月综指期货同日涨10点至1,593点。周一至周三综指分别收1,559.61、1,576.49及1,582.98点，本周仅四个交易日。",
+     "tickers": [],
+     "source": {
+      "name": "Bernama",
+      "url": "https://bernama.com/en/news.php?id=2653748"
+     }
+    },
+    {
+     "tag": "IPO",
+     "title": "本周新股：ATA 公众部分获1.79倍认购，1月11日上市",
+     "text": "本周没有新股挂牌。Advance Technologies Asia（ATA，发售价23仙）12月30日抽签，公众部分共收到3,621份申请、认购6,341万股，超额认购1.79倍，其中土著部分2.48倍、其他公众部分1.11倍；私配部分已全数配售。按发售价计市值约 RM104.42 million，1月11日登陆 ACE 市场，将是2027年首只上市新股。",
+     "tickers": [
+      "ADVANCE"
+     ],
+     "source": {
+      "name": "The Edge",
+      "url": "https://theedgemalaysia.com/node/831488"
+     }
+    },
+    {
+     "tag": "大市",
+     "title": "2026年赢家输家：ViTrox 涨136%，Zetrix AI 跌97%",
+     "text": "截至12月29日，综指今年累计跌6.17%，年内高点为1月27日的1,771.25点。超大型股中 ViTrox 涨135.93%居首，Axiata 跌30.16%表现最差；云顶全年跌55.96%，Zetrix AI 更重挫96.91%。",
+     "tickers": [
+      "VITROX",
+      "GENTING",
+      "ZETRIX"
+     ],
+     "source": {
+      "name": "The Edge",
+      "url": "https://theedgemalaysia.com/node/831364"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "马银行新加坡网银遭网攻，138名客户被盗转 S$227,000",
+     "text": "马银行指新加坡 Maybank2u SG 网银平台遭网络攻击，约1,160名客户受影响，其中138人共被盗转 S$227,000；该行12月24日察觉异常后暂停网银服务，并承诺赔偿受害客户，手机银行、银行卡及提款机服务照常。",
+     "tickers": [
+      "MAYBANK"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/28/singapore-cyber-breach-led-tounauthorised-transfers-says-maybank"
+     }
+    },
+    {
+     "tag": "合约",
+     "title": "Inta Bina 获 Gamuda Land RM166.37 million 房屋合约",
+     "text": "Inta Bina 获 Gamuda Land (T12) 颁发 RM166.37 million 合约，在雪兰莪瓜拉冷岳 Gamuda Cove 兴建排屋；公司本财年已累计获7份合约、总值约 RM835 million，未完成订单约 RM1.7 billion。",
+     "tickers": [
+      "INTA",
+      "GAMUDA"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/31/inta-bina-wins-housing-job-from-gamuda-land"
+     }
+    },
+    {
+     "tag": "合约",
+     "title": "MN Holdings 再获国能 RM77.3 million 柔佛开关站合约",
+     "text": "MN Holdings 旗下 MN Power Transmission 获国家能源颁发约 RM77.33 million 合约，承建柔佛 Sedenak North 275kV GIS 开关站，为 K2 Sedenak 数据中心提供大宗供电，工期540天；上周该集团才获国能两项总值 RM160.99 million 的工程。",
+     "tickers": [
+      "MNHLDG",
+      "TENAGA"
+     ],
+     "source": {
+      "name": "TipRanks",
+      "url": "https://www.tipranks.com/news/company-announcements/mn-holdings-secures-rm77-33-million-540-day-tnb-contract-for-johor-switching-station"
+     }
+    },
+    {
+     "tag": "合约",
+     "title": "Lianson Fleet 获国能燃料子公司15年运煤租约",
+     "text": "Lianson Fleet 旗下 Regulus Offshore 接受国家能源旗下 TNB Fuel Services 的中标函，以一艘约8万载重吨新造巴拿马型散货船提供运煤服务，租期2027年1月至2041年12月，预计共运载1,500万吨煤；合约价值未披露。",
+     "tickers": [
+      "LFG",
+      "TENAGA"
+     ],
+     "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/30/lianson-fleet-wins-15-year-tnb-contract"
+     }
+    },
+    {
+     "tag": "企业动态",
+     "title": "Duopharma 签10年胰岛素代工合约，Pekat 子公司超越盈利保证",
+     "text": "Duopharma 与 Biocon Sdn Bhd 签订10年合约，为大马政府招标生产重组人胰岛素，合约价值未披露。Pekat 持股60%的 Apex Power Industry 在2024至2026财年累计税后盈利 RM54.99 million，高于 RM48 million 的盈利保证，RM28.8 million 保留款可获释放。",
+     "tickers": [],
+     "source": {
+      "name": "The Edge",
+      "url": "https://theedgemalaysia.com/node/831527"
+     }
+    },
+    {
+     "tag": "政策",
+     "title": "MediAsas 2027年1月起步，逾60家私立医院改行 DRG 收费",
+     "text": "卫生部旗下 ProtectHealth 表示，国家私立医疗保险计划 MediAsas 第一阶段预计2027年1月推出，60家以上私立医院参与，采用按病例分组（DRG）付费，初期 DRG 与现有按项目收费各占一半，试点涉及10家医院及6家保险与伊斯兰保险业者。",
+     "tickers": [],
+     "source": {
+      "name": "Malay Mail",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/29/mediasas-rollout-to-introduce-new-billing-model-aimed-at-curbing-medical-cost-inflation/248873"
+     }
+    },
+    {
+     "tag": "环球",
+     "title": "美国 AI 芯片出口管制法案元旦生效",
+     "text": "美国国会通过的 AI 芯片出口管制法案，在特朗普既不签署也不否决下预计1月1日自动成为法律，中国记忆芯片商取得关键设备将更困难；五角大楼同时把长鑫存储（CXMT）移出涉军企业名单，中国扬言反制。",
+     "tickers": [],
+     "source": {
+      "name": "Malay Mail",
+      "url": "https://www.malaymail.com/news/money/2026/12/29/off-the-blacklist-but-not-out-of-the-woods-chinas-biggest-memory-chipmaker-cxmt-faces-fresh-us-restrictions/248869"
+     }
+    }
+   ],
+   "en": {
+    "title": "KLCI gains 53.64 points to 1,601.16 in a four-day week, reclaiming 1,600 to end 2026; ATA IPO 1.79 times oversubscribed",
+    "note": "The KLCI rose every day of the holiday-shortened week on year-end buying and window dressing in index heavyweights, extending its winning streak to seven sessions. On Thursday (Dec 31) it jumped 18.18 points to 1,601.16, up 53.64 points from the previous week's close of 1,547.52 on Dec 24 (Bursa was shut on Dec 25 and Jan 1).",
+    "items": [
+     {
+      "tagEn": "Market",
+      "title": "KLCI rises seven sessions in a row to reclaim 1,600 and close out 2026",
+      "text": "The KLCI rose 18.18 points (+1.15%) to 1,601.16 on Thursday (Dec 31), back above the 1,600 mark and up for a seventh straight session; December KLCI futures gained 10 points to 1,593. From Monday to Wednesday the index closed at 1,559.61, 1,576.49 and 1,582.98. The week had only four trading days."
+     },
+     {
+      "tagEn": "IPO",
+      "title": "IPOs this week: ATA's public portion 1.79 times oversubscribed, lists on Jan 11",
+      "text": "No IPO listed this week. Advance Technologies Asia (ATA, 23 sen) balloted on Dec 30: the public portion drew 3,621 applications for 63.41 million shares, 1.79 times oversubscribed (Bumiputera 2.48 times, other public 1.11 times), and the private placement was fully taken up. Worth about RM104.42 million at the IPO price, it lists on the ACE Market on Jan 11 as the first IPO of 2027."
+     },
+     {
+      "tagEn": "Market",
+      "title": "2026 winners and losers: ViTrox up 136%, Zetrix AI down 97%",
+      "text": "As of Dec 29 the KLCI was down 6.17% for the year, with its 2026 high of 1,771.25 set on Jan 27. Among super-large caps, ViTrox led with a 135.93% gain and Axiata lagged with a 30.16% fall; Genting was down 55.96% and Zetrix AI slumped 96.91%."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Maybank Singapore online banking hit by cyberattack; 138 customers lose S$227,000",
+      "text": "Maybank said its Maybank2u SG online banking platform in Singapore was attacked, affecting about 1,160 customers, 138 of whom lost a total of S$227,000 in unauthorised transfers. It suspended online banking after spotting the problem on Dec 24 and will compensate affected customers; mobile banking, cards and ATMs are unaffected."
+     },
+     {
+      "tagEn": "Contracts",
+      "title": "Inta Bina wins RM166.37 million housing job from Gamuda Land",
+      "text": "Inta Bina won an RM166.37 million contract from Gamuda Land (T12) to build terrace houses at Gamuda Cove, Kuala Langat, Selangor. It has won seven jobs worth about RM835 million this financial year, and its order book stands at about RM1.7 billion."
+     },
+     {
+      "tagEn": "Contracts",
+      "title": "MN Holdings lands another TNB job: RM77.3 million Johor switching station",
+      "text": "MN Holdings' MN Power Transmission won an RM77.33 million TNB contract for the Sedenak North 275kV GIS switching station in Johor, supplying bulk power to the K2 Sedenak data centre, over 540 days. The group won two TNB jobs worth RM160.99 million the week before."
+     },
+     {
+      "tagEn": "Contracts",
+      "title": "Lianson Fleet wins 15-year coal shipping charter from TNB fuel unit",
+      "text": "Lianson Fleet's Regulus Offshore accepted a letter of award from TNB Fuel Services to carry coal with a newbuild Panamax bulk carrier of about 80,000 dwt from January 2027 to December 2041, moving about 15 million tonnes in all. The contract value was not disclosed."
+     },
+     {
+      "tagEn": "Corporate",
+      "title": "Duopharma signs 10-year insulin deal; Pekat unit beats profit guarantee",
+      "text": "Duopharma signed a 10-year contract with Biocon Sdn Bhd to make recombinant human insulin for Malaysian government tenders; the value was not disclosed. Pekat's 60%-owned Apex Power Industry made RM54.99 million in cumulative profit after tax over FY2024–FY2026, above its RM48 million guarantee, so RM28.8 million in retention can be released."
+     },
+     {
+      "tagEn": "Policy",
+      "title": "MediAsas starts January 2027 with 60-plus private hospitals on DRG billing",
+      "text": "ProtectHealth, under the Health Ministry, said the first phase of the MediAsas private healthcare insurance scheme is expected to start in January 2027 with more than 60 private hospitals using diagnosis-related group (DRG) payment, initially split half-and-half with fee-for-service billing; the pilot involves 10 hospitals and six insurers and takaful operators."
+     },
+     {
+      "tagEn": "Global",
+      "title": "US AI chip export control law takes effect on New Year's Day",
+      "text": "A US AI chip export control bill passed by Congress was expected to become law on Jan 1 without Trump signing or vetoing it, making it harder for Chinese memory chipmakers to get key equipment. The Pentagon also removed CXMT from its list of military-linked firms; China has threatened countermeasures."
+     }
+    ]
+   },
+   "poll": {
+    "question": "📊 投票：2026年马股赢家输家榜，哪一个最让你意外？",
+    "options": [
+     "🚀 ViTrox 涨 136%",
+     "🎰 云顶跌 56%",
+     "💥 Zetrix AI 跌 97%",
+     "📡 Axiata 跌 30%"
+    ]
+   }
+  },
+  {
    "date": "2026-12-31",
    "title": "综指六连涨收1,582.98点；Inta Bina 获 Gamuda Land RM166 million 房屋合约",
    "market": {
